@@ -31,5 +31,9 @@ pip install --break-system-packages -r .claude/skills/shorts-animados-claude/her
 - **ElevenLabs**: la voz la genera el usuario (regla de la skill). El archivo se sube aquí como `voice/original.mp3`.
 - **TubeLab**: investigación de nicho y videos que destacan en YouTube.
 
+## Créditos y arte autorizados (por el usuario, 2026-12-12)
+- Arte propio dibujado con código (PIL): autorizado.
+- ElevenLabs (imágenes) y Canva para arte del canal: autorizados. Avisar antes de algo caro (video generado, muchas variaciones) y nunca comprar créditos ni cambiar de plan.
+
 ## Guardar el trabajo
 El contenedor se borra. Todo lo que valga la pena se hace commit y push a la rama de trabajo.
