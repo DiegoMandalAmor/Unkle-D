@@ -54,6 +54,9 @@ El contenedor se borra. Todo lo que valga la pena se hace commit y push a la ram
 
 - **Nicho y promesa:** datos alucinantes, descubrimientos raros, ciencia y psicología, animales increíbles, historia rara, espacio y misterios. Reacción buscada: "¡¿ESPERA… QUÉ?!". Nombre del canal en inglés; voz y textos en español.
 - **Cambio de rumbo (2026-12-12, decisión del usuario):** Brainy y las mascotas quedan RETIRADOS (no le gustó cómo se ve Brainy). Desde ahora los datos los actúan **personajes stickman** (cabeza de bola blanca) con la skill `stickman-story-shorts`. Lo de abajo sobre mascotas queda solo como historial.
+- **Nico (protagonista stickman, aprobado 2026-12-12):** chico curioso, pelo castaño rizado, lentes redondos, sudadera amarilla mostaza, short azul marino, guantes blancos y tenis rojos. Hoja: `canal/stickman/host/candidatos/host_v1.png` (nodo ElevenLabs `7788zRqfx0nRp4m8thZW` en el flow `tzGQAvf7cl6gKy9D5YWL`).
+- **Narrador stickman:** Fernando Martinez (ElevenLabs, voice_id `dlGxemPxFMTY7iXagmOj`), la genera el usuario.
+- **Planes (comprobado 2026-12-12):** ElevenLabs es plan GRATIS (10.000 créditos al mes; quedaban 2.790; se renuevan el 2027-01-02) y el video con IA de ElevenLabs exige plan de pago. Higgsfield: plan gratis, 10 créditos. Con eso no alcanza para la skill stickman completa: revisar `account_get_usage` antes de generar.
 - **Estilo visual:** cartoon 2D moderno (contornos gruesos, colores vivos) con expresiones exageradas de cómic. Rasgos comunes: guantes blancos, tenis rojos, signos ¡! amarillos. Referencias en `canal/referencias/`.
 - **Mascotas** (en `canal/puppets/`; `hero` es el muñeco de ejemplo hasta tener las propias):
   | Mascota | Rol | Frase | Contenido |
