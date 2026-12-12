@@ -9,6 +9,6 @@ Estados: `1-TEMA ELEGIDO` → `2-GUION LISTO (esperando visto bueno y voz)` → 
 ## En curso
 | Video | Carpeta | Estado | Nota |
 |---|---|---|---|
-| ¿Qué pasaría si la Tierra dejara de girar de golpe? | `ESPANOL/tierra-gira-short` | 1-TEMA ELEGIDO | Ganó (34/35): catástrofe de planeta que se dibuja en 1 imagen, el formato que más retiene; muñeco `o_tierra` ya existe. Fuentes: Live Science, Space.com. |
+| ¿Qué pasaría si la Tierra dejara de girar de golpe? | `ESPANOL/tierra-gira-short` | 2-GUION LISTO (esperando visto bueno y voz) | Ganó (34/35): catástrofe de planeta que se dibuja en 1 imagen, el formato que más retiene; muñeco `o_tierra` ya existe. Fuentes: Live Science, Space.com. |
 
 ## Ya hechos (no repetir el tema)
