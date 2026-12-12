@@ -27,8 +27,11 @@ pip install --break-system-packages -r .claude/skills/shorts-animados-claude/her
 ```
 
 ## Conectores en esta sesión
-- **Higgsfield** aquí es **solo lectura**: no genera personajes, texturas ni modelos 3D. Alternativas: la biblioteca que ya trae la skill, dibujar con PIL, ElevenLabs (imágenes) o Canva.
-- **ElevenLabs**: la voz la genera el usuario (regla de la skill). El archivo se sube aquí como `voice/original.mp3`.
+- **Generador de imágenes principal: ElevenLabs con `gemini-3-pro-image`** (= Nano Banana Pro, el modelo exacto que pide `references/prompts.md`). Usar las mismas plantillas de prompts de la skill. Quitar fondo con `birefnet-v2-bg-removal`.
+- **Higgsfield** aquí es **solo lectura**. Solo haría falta el conector completo para modelos 3D de utilería grande (imagen → 3D). La utilería chica se hace en código.
+- **Google Flow / Gemini API:** no conectado (decisión 2026-12-12). Si más adelante se necesita Veo para videos largos, se añade una clave de Gemini API como secreto del entorno "unkle-d".
+- **Canva**: miniaturas y gráficos.
+- **ElevenLabs (voz)**: la voz la genera el usuario (regla de la skill). El archivo se sube aquí como `voice/original.mp3`.
 - **TubeLab**: investigación de nicho y videos que destacan en YouTube.
 
 ## Créditos y arte autorizados (por el usuario, 2026-12-12)
