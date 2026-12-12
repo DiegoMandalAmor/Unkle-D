@@ -4,7 +4,7 @@
 - **Gancho:** estás en una playa del ecuador y la Tierra frena: sales volando de lado a 1.670 km/h.
 - **Duración:** 1:00–1:05 (159 palabras).
 - **Gancho en pantalla:** "¿Y SI LA TIERRA|DEJA DE GIRAR?"
-- **Personaje:** Brainy (voz: Daniel Virgen). Muñeco del planeta: `canal/puppets/o_tierra`.
+- **Personaje:** Brainy (voz: Alqis). Muñeco del planeta: `canal/puppets/o_tierra`.
 - **Video relacionado en YouTube:** (ninguno todavía: primer short del canal)
 
 ## Guion (grabar esto)
@@ -25,7 +25,7 @@ Lo peor es el reloj. Un día duraría un año: seis meses de sol sin parar y sei
 
 Todo por algo que haces ahora: viajar a mil seiscientos setenta kilómetros por hora… sin moverte.
 
-**Notas para la voz (ElevenLabs, Daniel Virgen):** tono casual y rápido, como contándole algo increíble a un amigo; unas 4 palabras por segundo, sin pausas largas entre frases. Si sale lenta, sube un poco la velocidad en vez de recortar el guion. Guarda el resultado como `voice/original.mp3`.
+**Notas para la voz (ElevenLabs, Alqis):** tono casual y rápido, como contándole algo increíble a un amigo; unas 4 palabras por segundo, sin pausas largas entre frases. Si sale lenta, sube un poco la velocidad en vez de recortar el guion. Guarda el resultado como `voice/original.mp3`.
 
 ## Título
 ¿Qué pasaría si la Tierra dejara de GIRAR? 🌍

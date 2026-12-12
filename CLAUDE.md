@@ -62,6 +62,6 @@ El contenedor se borra. Todo lo que valga la pena se hace commit y push a la ram
   | Las tres | | | Reacciones |
 - **Brainy listo** (`canal/puppets/brainy`): capas cortadas con `_kit/herramientas/rig_mascota.py` (puppet.py slice no sirve para mascotas "cuerpo = cabeza") + 6 caras con `puppet.py faces`: happy, nervous, shocked, shouting, confused, neutral. **Usa siempre una cara** (empieza con `"face": "neutral"`): `head.png` conserva un trazo del brazo izquierdo y no debe verse. Las imágenes fuente están en `canal/puppets/brainy/candidatos/`. Brainy es más bajito que una persona (`height` ≈ 1.6): ajusta `headWidth` para que llene el cuadro.
 - **Coste real de ElevenLabs con referencia:** ~1.830 créditos por imagen (sale 1 imagen por llamada aunque se pidan 4).
-- **Voz de ElevenLabs (Brainy):** "Daniel Virgen" (voice_id `HtuGURxNnKjZKK6Reqa8`), acento latinoamericano neutro, voz para redes sociales; elegida el 2026-12-12. Professor Nuts y Poppy: voces pendientes.
+- **Voz de ElevenLabs (Brainy):** "Alqis – Excited, Friendly and Lively" (voice_id `XotCjwyXKZut9iYp5lQ8`), enérgica y alegre; elegida el 2026-12-12 tras el primer short (reemplaza a "Daniel Virgen"). Professor Nuts y Poppy: voces pendientes.
 - **Escenario 3D y PY:** ver la tabla de adaptaciones de arriba.
 - **Oficina:** `oficina/` (TABLERO, IDEAS, CALENDARIO, APRENDIZAJES). Agentes en `.claude/agents/`.
