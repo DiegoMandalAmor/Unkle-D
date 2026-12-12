@@ -1,0 +1,98 @@
+{
+ "version": 2,
+ "name": "o_solgrande",
+ "size": [
+  900,
+  900
+ ],
+ "feetY": 900,
+ "head": {
+  "center": [
+   450.0,
+   450.0
+  ],
+  "diameter": 900.0
+ },
+ "layers": {
+  "body": {
+   "file": "body.png",
+   "box": [
+    448,
+    896,
+    4,
+    4
+   ],
+   "pivot": [
+    450.0,
+    900
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    0,
+    0,
+    900,
+    900
+   ],
+   "pivot": [
+    450.0,
+    900
+   ]
+  }
+ },
+ "order": [
+  "body",
+  "head"
+ ],
+ "faces": {
+  "feliz": {
+   "file": "faces/feliz.png",
+   "size": [
+    900,
+    900
+   ],
+   "pivot": [
+    450.0,
+    900
+   ],
+   "center": [
+    450.0,
+    450.0
+   ],
+   "diameter": 900.0
+  },
+  "sobrado": {
+   "file": "faces/sobrado.png",
+   "size": [
+    900,
+    900
+   ],
+   "pivot": [
+    450.0,
+    900
+   ],
+   "center": [
+    450.0,
+    450.0
+   ],
+   "diameter": 900.0
+  },
+  "aspira": {
+   "file": "faces/aspira.png",
+   "size": [
+    900,
+    900
+   ],
+   "pivot": [
+    450.0,
+    900
+   ],
+   "center": [
+    450.0,
+    450.0
+   ],
+   "diameter": 900.0
+  }
+ }
+}

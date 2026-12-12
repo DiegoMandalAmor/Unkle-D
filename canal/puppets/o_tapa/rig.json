@@ -1,0 +1,49 @@
+{
+ "version": 2,
+ "name": "o_tapa",
+ "size": [
+  500,
+  260
+ ],
+ "feetY": 260,
+ "head": {
+  "center": [
+   250.0,
+   130.0
+  ],
+  "diameter": 500.0
+ },
+ "layers": {
+  "body": {
+   "file": "body.png",
+   "box": [
+    248,
+    256,
+    4,
+    4
+   ],
+   "pivot": [
+    250.0,
+    260
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    0,
+    0,
+    500,
+    260
+   ],
+   "pivot": [
+    250.0,
+    260
+   ]
+  }
+ },
+ "order": [
+  "body",
+  "head"
+ ],
+ "faces": {}
+}

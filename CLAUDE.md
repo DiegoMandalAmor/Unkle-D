@@ -40,3 +40,26 @@ pip install --break-system-packages -r .claude/skills/shorts-animados-claude/her
 
 ## Guardar el trabajo
 El contenedor se borra. Todo lo que valga la pena se hace commit y push a la rama de trabajo.
+
+---
+
+# Canal: Brain Snack — Your Daily Dose of WTF
+
+> Canal creado el 2026-12-12 con `nuevo_canal.py` en la raíz de este repo. **Antes de producir, lee entero `.claude/skills/shorts-animados-claude/references/METODO.md`.**
+
+| Cuenta | Idioma | Público | Quién sube |
+|---|---|---|---|
+| Brain Snack (YouTube, TikTok, Facebook) | Español | Curiosos que hacen scroll buscando dopamina rápida: sobre todo adolescentes y jóvenes adultos, también adultos y niños | el usuario |
+
+- **Nicho y promesa:** datos alucinantes, descubrimientos raros, ciencia y psicología, animales increíbles, historia rara, espacio y misterios. Reacción buscada: "¡¿ESPERA… QUÉ?!". Nombre del canal en inglés; voz y textos en español.
+- **Estilo visual:** cartoon 2D moderno (contornos gruesos, colores vivos) con expresiones exageradas de cómic. Rasgos comunes: guantes blancos, tenis rojos, signos ¡! amarillos. Referencias en `canal/referencias/`.
+- **Mascotas** (en `canal/puppets/`; `hero` es el muñeco de ejemplo hasta tener las propias):
+  | Mascota | Rol | Frase | Contenido |
+  |---|---|---|---|
+  | **Brainy** (cerebro rosa) | El listo un poco loco; presenta y suelta los datos | "¡¿ESPERA… QUÉ?!" | Intros, descubrimientos impactantes |
+  | **Professor Nuts** (ardilla científica) | La experta excéntrica; a veces se equivoca de forma graciosa | "Según mi investigación MUY dudosa…" | Ciencia, experimentos, psicología, historia rara |
+  | **Poppy** (balde de palomitas) | La energética que reacciona y "explota" de emoción | "¡ESO SÍ ES CONOCIMIENTO QUE EXPLOTA!" | Animales graciosos |
+  | Las tres | | | Reacciones |
+- **Voz de ElevenLabs:** (pendiente: nombre de la voz)
+- **Escenario 3D y PY:** ver la tabla de adaptaciones de arriba.
+- **Oficina:** `oficina/` (TABLERO, IDEAS, CALENDARIO, APRENDIZAJES). Agentes en `.claude/agents/`.

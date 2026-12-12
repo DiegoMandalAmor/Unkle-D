@@ -1,0 +1,114 @@
+{
+ "version": 2,
+ "name": "o_bee",
+ "size": [
+  600,
+  560
+ ],
+ "feetY": 560,
+ "head": {
+  "center": [
+   300.0,
+   280.0
+  ],
+  "diameter": 600.0
+ },
+ "layers": {
+  "body": {
+   "file": "body.png",
+   "box": [
+    298,
+    556,
+    4,
+    4
+   ],
+   "pivot": [
+    300.0,
+    560
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    0,
+    0,
+    600,
+    560
+   ],
+   "pivot": [
+    300.0,
+    560
+   ]
+  }
+ },
+ "order": [
+  "body",
+  "head"
+ ],
+ "faces": {
+  "sobrado": {
+   "file": "faces/sobrado.png",
+   "size": [
+    600,
+    560
+   ],
+   "pivot": [
+    300.0,
+    560
+   ],
+   "center": [
+    300.0,
+    280.0
+   ],
+   "diameter": 600.0
+  },
+  "feliz": {
+   "file": "faces/feliz.png",
+   "size": [
+    600,
+    560
+   ],
+   "pivot": [
+    300.0,
+    560
+   ],
+   "center": [
+    300.0,
+    280.0
+   ],
+   "diameter": 600.0
+  },
+  "susto": {
+   "file": "faces/susto.png",
+   "size": [
+    600,
+    560
+   ],
+   "pivot": [
+    300.0,
+    560
+   ],
+   "center": [
+    300.0,
+    280.0
+   ],
+   "diameter": 600.0
+  },
+  "wink": {
+   "file": "faces/wink.png",
+   "size": [
+    600,
+    560
+   ],
+   "pivot": [
+    300.0,
+    560
+   ],
+   "center": [
+    300.0,
+    280.0
+   ],
+   "diameter": 600.0
+  }
+ }
+}
