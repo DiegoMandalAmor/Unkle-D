@@ -62,6 +62,6 @@ El contenedor se borra. Todo lo que valga la pena se hace commit y push a la ram
   | Las tres | | | Reacciones |
 - **Brainy listo** (`canal/puppets/brainy`): capas cortadas con `_kit/herramientas/rig_mascota.py` (puppet.py slice no sirve para mascotas "cuerpo = cabeza") + 6 caras con `puppet.py faces`: happy, nervous, shocked, shouting, confused, neutral. **Usa siempre una cara** (empieza con `"face": "neutral"`): `head.png` conserva un trazo del brazo izquierdo y no debe verse. Las imágenes fuente están en `canal/puppets/brainy/candidatos/`. Brainy es más bajito que una persona (`height` ≈ 1.6): ajusta `headWidth` para que llene el cuadro.
 - **Coste real de ElevenLabs con referencia:** ~1.830 créditos por imagen (sale 1 imagen por llamada aunque se pidan 4).
-- **Voz de ElevenLabs (Brainy):** "Leo – Curious Character Voice" (voice_id `ihKwLOjVUMG4lgUI6meZ`), acento latinoamericano neutro, elegida el 2026-12-12. Professor Nuts y Poppy: voces pendientes.
+- **Voz de ElevenLabs (Brainy):** pendiente (Leo descartada: se busca una voz algo más madura, acento latinoamericano neutro). Professor Nuts y Poppy: voces pendientes.
 - **Escenario 3D y PY:** ver la tabla de adaptaciones de arriba.
 - **Oficina:** `oficina/` (TABLERO, IDEAS, CALENDARIO, APRENDIZAJES). Agentes en `.claude/agents/`.
