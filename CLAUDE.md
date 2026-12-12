@@ -60,6 +60,8 @@ El contenedor se borra. Todo lo que valga la pena se hace commit y push a la ram
   | **Professor Nuts** (ardilla científica) | La experta excéntrica; a veces se equivoca de forma graciosa | "Según mi investigación MUY dudosa…" | Ciencia, experimentos, psicología, historia rara |
   | **Poppy** (balde de palomitas) | La energética que reacciona y "explota" de emoción | "¡ESO SÍ ES CONOCIMIENTO QUE EXPLOTA!" | Animales graciosos |
   | Las tres | | | Reacciones |
+- **Brainy listo** (`canal/puppets/brainy`): capas cortadas con `_kit/herramientas/rig_mascota.py` (puppet.py slice no sirve para mascotas "cuerpo = cabeza") + 6 caras con `puppet.py faces`: happy, nervous, shocked, shouting, confused, neutral. **Usa siempre una cara** (empieza con `"face": "neutral"`): `head.png` conserva un trazo del brazo izquierdo y no debe verse. Las imágenes fuente están en `canal/puppets/brainy/candidatos/`. Brainy es más bajito que una persona (`height` ≈ 1.6): ajusta `headWidth` para que llene el cuadro.
+- **Coste real de ElevenLabs con referencia:** ~1.830 créditos por imagen (sale 1 imagen por llamada aunque se pidan 4).
 - **Voz de ElevenLabs:** (pendiente: nombre de la voz)
 - **Escenario 3D y PY:** ver la tabla de adaptaciones de arriba.
 - **Oficina:** `oficina/` (TABLERO, IDEAS, CALENDARIO, APRENDIZAJES). Agentes en `.claude/agents/`.
