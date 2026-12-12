@@ -1,8 +1,9 @@
 # Unkle-D: fábrica de Shorts animados (versión web / nube)
 
-Este repositorio trae las 2 skills del paquete UDNIA en `.claude/skills/`:
+Este repositorio trae las skills del paquete UDNIA en `.claude/skills/`:
 - `shorts-animados-claude`: el método, los 5 agentes, herramientas y biblioteca.
 - `ricksclips-short-style`: el escenario 3D (three.js) que renderiza los videos.
+- `stickman-story-shorts` (añadida 2026-12-12): shorts de historias con muñecos de cabeza blanca, cada plano generado con IA (imagen → video). Para la nube leer `.claude/skills/stickman-story-shorts/NUBE.md`: Higgsfield aquí es solo lectura, se usa ElevenLabs. Gasta muchos más créditos: cotizar antes.
 
 Las skills se escribieron para Windows. **Aquí trabajamos en un contenedor Linux en la nube**, así que aplica estas adaptaciones en lugar de lo que diga `INSTALAR.md`:
 
