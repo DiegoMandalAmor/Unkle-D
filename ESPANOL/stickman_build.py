@@ -100,7 +100,7 @@ vf = []
 for j, h in enumerate(hook):
     tf = f"{d}/vo/hook{j}.txt"
     open(tf, "w", encoding="utf-8").write(h)
-    vf.append(f"drawtext=fontfile={font}:textfile={tf}:expansion=none:fontsize=92:fontcolor=0xFFD21F:"
+    vf.append(f"drawtext=fontfile={font}:textfile={tf}:expansion=none:fontsize={min(92, int(1000 / (0.62 * max(len(x) for x in hook))))}:fontcolor=0xFFD21F:"
               f"borderw=8:bordercolor=black:x=(w-tw)/2:y={250 + j * 115}:enable='lt(t,2.8)'")
 ff("-i", f"{d}/final_raw.mp4", "-vf", ",".join(vf), "-c:v", "libx264", "-crf", "18", "-preset", "medium",
    "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", f"{d}/final.mp4")

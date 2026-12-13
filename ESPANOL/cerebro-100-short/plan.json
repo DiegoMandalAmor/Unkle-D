@@ -1,0 +1,102 @@
+{
+ "out": "final_raw.mp4",
+ "music_gain": 0.12,
+ "sfx_gain": 0.5,
+ "caption_y": 0.7,
+ "font": "Liberation Sans",
+ "font_size": 110,
+ "shots": [
+  {
+   "video": "clips/s01.mp4",
+   "vo": "vo/vo_01.wav",
+   "caption": "Nico activa el 100% de su cerebro y su cabeza empieza a echar humo.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/s02.mp4",
+   "vo": "vo/vo_02.wav",
+   "caption": "Y no, no se vuelve un genio.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/s03.mp4",
+   "vo": "vo/vo_03.wav",
+   "caption": "Porque lo del 10% es un mito. Nunca fue verdad.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/s04.mp4",
+   "vo": "vo/vo_04.wav",
+   "caption": "Mira: en un escáner, a lo largo del día se ilumina casi todo tu cerebro.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/s05.mp4",
+   "vo": "vo/vo_05.wav",
+   "caption": "Hasta cuando duermes, sigue trabajando.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/s06.mp4",
+   "vo": "vo/vo_06.wav",
+   "caption": "Y es carísimo: pesa apenas el 2% de tu cuerpo",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/s07.mp4",
+   "vo": "vo/vo_07.wav",
+   "caption": "pero se traga el 20% de tu energía.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/s08.mp4",
+   "vo": "vo/vo_08.wav",
+   "caption": "Por dentro tiene unas 86 mil millones de neuronas.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/s09.mp4",
+   "vo": "vo/vo_09.wav",
+   "caption": "Pero no se encienden todas juntas. Se turnan, como las luces de una ciudad de noche.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/s10.mp4",
+   "vo": "vo/vo_10.wav",
+   "caption": "Si todas dispararan a la vez, no tendrías superpoderes.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/s11.mp4",
+   "vo": "vo/vo_11.wav",
+   "caption": "Tendrías una convulsión. Eso es justo lo que pasa en una crisis epiléptica.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/s12.mp4",
+   "vo": "vo/vo_12.wav",
+   "caption": "Y si de verdad te sobrara un 90%, perder un pedacito no importaría.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/s13.mp4",
+   "vo": "vo/vo_13.wav",
+   "caption": "Pero un golpe en cualquier zona se nota: al hablar, al moverte o al recordar.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/s14.mp4",
+   "vo": "vo/vo_14.wav",
+   "caption": "Así que ya usas todo tu cerebro solo que por turnos.",
+   "src_in": 0.0
+  },
+  {
+   "video": "clips/s15.mp4",
+   "vo": "vo/vo_15.wav",
+   "caption": "Y ahora mismo, mientras ves esto, está trabajando a tope para entenderlo.",
+   "src_in": 0.0,
+   "tail": 0.8
+  }
+ ],
+ "music": "music.wav"
+}
