@@ -6,7 +6,7 @@ usage: python3 ESPANOL/stickman_build.py ESPANOL/pulpo-short p
          optional clips/<p>NN.mp4 (Kling) that replace the still for that shot.
 writes: vo/vo_NN.wav, shots/<p>NN.mp4, plan.json, then runs assemble.py -> final.mp4
 """
-import json, os, re, subprocess, sys, unicodedata
+import difflib, json, os, re, subprocess, sys, unicodedata
 
 d, pre = sys.argv[1], sys.argv[2]
 SK = ".claude/skills/stickman-story-shorts/scripts"
@@ -20,6 +20,33 @@ NUMS = [("cien por ciento", "100%"), ("diez por ciento", "10%"), ("dos por cient
 def norm(w):
     w = unicodedata.normalize("NFD", w.lower())
     return re.sub(r"[^a-z0-9]", "", "".join(c for c in w if unicodedata.category(c) != "Mn"))
+
+
+def word_times(toks, heard, offset):
+    """Real spoken time of each caption token (seconds into its vo file), from the whisper words.
+    Tokens whisper misheard get a time between their matched neighbours."""
+    hn = [norm(w["w"]) for w in heard]
+    tn = [norm(t) for t in toks]
+    st = [None] * len(toks)
+    en = [None] * len(toks)
+    for blk in difflib.SequenceMatcher(None, tn, hn, autojunk=False).get_matching_blocks():
+        for k in range(blk.size):
+            st[blk.a + k] = heard[blk.b + k]["s"] - offset
+            en[blk.a + k] = heard[blk.b + k]["e"] - offset
+    if st[0] is None:
+        st[0], en[0] = heard[0]["s"] - offset, heard[0]["e"] - offset
+    if st[-1] is None:
+        st[-1], en[-1] = heard[-1]["s"] - offset, heard[-1]["e"] - offset
+    for k in range(len(toks)):  # fill gaps linearly between known neighbours
+        if st[k] is None:
+            j = next(j for j in range(k + 1, len(toks)) if st[j] is not None)
+            a0, a1 = en[k - 1], st[j]
+            step = (a1 - a0) / (j - k + 1)
+            for m in range(k, j):
+                st[m], en[m] = a0 + step * (m - k + 1) - step * 0.5, a0 + step * (m - k + 1)
+    out = [[t, round(x, 3), round(y, 3)] for t, x, y in zip(toks, st, en)]
+    assert all(out[k][1] <= out[k + 1][1] + 1e-6 for k in range(len(out) - 1)), out
+    return out
 
 
 def ff(*a):
@@ -81,7 +108,9 @@ for i, s in enumerate(starts):
     cap = lines[i].replace("…", " ")
     for a_, b_ in NUMS:
         cap = cap.replace(a_, b_)
-    shot = {"video": clip, "vo": vo, "caption": " ".join(cap.split()), "src_in": 0.0}
+    toks = cap.split()
+    shot = {"video": clip, "vo": vo, "caption": " ".join(toks), "src_in": 0.0,
+            "words": word_times(toks, words[s:e + 1], a)}
     if i == 14:
         shot["tail"] = 0.8
     shots.append(shot)

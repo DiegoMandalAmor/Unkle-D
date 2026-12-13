@@ -81,7 +81,11 @@ for i, s in enumerate(shots):
 
     # caption chunks: 1-2 words, timed by letter count across the spoken part
     words = (s.get("caption") or "").split()
-    if words:
+    if s.get("words"):
+        # real spoken times (seconds into the vo file); the shot's audio starts at vs - 0.03 of that file
+        off = max(0, vs - 0.03) - 0.05  # +50 ms: whisper marks onsets a bit early; a caption must never lead the voice
+        timed = [[w, min(dur, max(0.0, a0 - off)), min(dur, max(0.0, a1 - off))] for w, a0, a1 in s["words"]]
+    elif words:
         weights = [max(2, len(re.sub(r"[^\w]", "", w))) + 1 for w in words]
         tot = sum(weights)
         tt, timed = 0.03, []
@@ -89,6 +93,7 @@ for i, s in enumerate(shots):
             d = speech * wt / tot
             timed.append([w, tt, tt + d])
             tt += d
+    if s.get("words") or words:
         chunks, k = [], 0
         while k < len(timed):
             w, st, en = timed[k]
