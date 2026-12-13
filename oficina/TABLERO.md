@@ -9,8 +9,8 @@ Estados: `1-TEMA ELEGIDO` → `2-GUION LISTO (esperando visto bueno y voz)` → 
 ## En curso
 | Video | Carpeta | Estado | Nota |
 |---|---|---|---|
-| ¿Qué pasaría si usaras el 100 % de tu cerebro? | `ESPANOL/cerebro-100-short` | 2-GUION LISTO (esperando visto bueno y voz) | Stickman con Nico; narra Fernando Martinez. |
-| El pulpo: 3 corazones, sangre azul y brazos que piensan | `ESPANOL/pulpo-short` | 2-GUION LISTO (esperando visto bueno y voz) | Stickman con Nico; narra Fernando Martinez. |
+| ¿Qué pasaría si usaras el 100 % de tu cerebro? | `ESPANOL/cerebro-100-short` | 2b-FOTOGRAMAS LISTOS (15/15; esperando la voz) | Guion aprobado. Stickman con Nico; narra Fernando Martinez. Plan híbrido. |
+| El pulpo: 3 corazones, sangre azul y brazos que piensan | `ESPANOL/pulpo-short` | 2b-FOTOGRAMAS LISTOS (15/15; esperando la voz) | Guion aprobado. Stickman con Nico; narra Fernando Martinez. Plan híbrido. |
 | ¿Qué pasaría si la Tierra dejara de girar de golpe? | `ESPANOL/tierra-gira-short` | 5-LISTO PARA SUBIR (2026-12-12; ver SUBIR.md) | Ganó (34/35): catástrofe de planeta que se dibuja en 1 imagen, el formato que más retiene; muñeco `o_tierra` ya existe. Fuentes: Live Science, Space.com. |
 
 ## Ya hechos (no repetir el tema)
