@@ -1,0 +1,107 @@
+"""Build a stickman short from frames + voice/original.mp3 (+ optional Kling clips).
+
+usage: python3 ESPANOL/stickman_build.py ESPANOL/pulpo-short p
+  needs: frames/<p>01..15.png, voice/words.json (faster-whisper word times),
+         the 15 recorded lines under "## Guion para grabar" in SCRIPT.md,
+         optional clips/<p>NN.mp4 (Kling) that replace the still for that shot.
+writes: vo/vo_NN.wav, shots/<p>NN.mp4, plan.json, then runs assemble.py -> final.mp4
+"""
+import json, os, re, subprocess, sys, unicodedata
+
+d, pre = sys.argv[1], sys.argv[2]
+SK = ".claude/skills/stickman-story-shorts/scripts"
+W, H, FPS = 1080, 1920, 30
+NUMS = [("cien por ciento", "100%"), ("diez por ciento", "10%"), ("dos por ciento", "2%"),
+        ("veinte por ciento", "20%"), ("noventa por ciento", "90%"),
+        ("ochenta y seis mil millones", "86 mil millones"), ("quinientos millones", "500 millones"),
+        ("tres corazones", "3 corazones"), ("Tres corazones", "3 corazones")]
+
+
+def norm(w):
+    w = unicodedata.normalize("NFD", w.lower())
+    return re.sub(r"[^a-z0-9]", "", "".join(c for c in w if unicodedata.category(c) != "Mn"))
+
+
+def ff(*a):
+    subprocess.run(["ffmpeg", "-y", "-v", "error", *a], check=True)
+
+
+txt = open(f"{d}/SCRIPT.md", encoding="utf-8").read()
+block = txt.split("## Guion para grabar")[1].split("**Notas")[0]
+lines = [l.strip() for l in block.splitlines()[1:] if l.strip()]
+assert len(lines) == 15, len(lines)
+words = json.load(open(f"{d}/voice/words.json"))
+wn = [norm(w["w"]) for w in words]
+
+# start index of each line = first whisper word matching the line's first two words
+starts, k = [], 0
+for ln in lines:
+    key = [norm(x) for x in ln.split() if norm(x)][:2]
+    while not (wn[k] == key[0] and (k + 1 >= len(wn) or wn[k + 1] == key[1])):
+        k += 1
+    starts.append(k)
+    k += 1
+assert starts == sorted(starts) and len(set(starts)) == 15, starts
+
+total = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                              f"{d}/voice/original.mp3"], capture_output=True, text=True).stdout)
+os.makedirs(f"{d}/vo", exist_ok=True)
+os.makedirs(f"{d}/shots", exist_ok=True)
+moves = ["in", "out", "up", "in", "left", "out", "in", "down", "right", "in", "out", "up", "in", "left", "out"]
+shots = []
+for i, s in enumerate(starts):
+    e = (starts[i + 1] - 1) if i < 14 else len(words) - 1
+    a = 0 if i == 0 else (words[s - 1]["e"] + words[s]["s"]) / 2
+    b = total if i == 14 else (words[e]["e"] + words[e + 1]["s"]) / 2
+    vo = f"vo/vo_{i + 1:02d}.wav"
+    ff("-ss", f"{a:.3f}", "-to", f"{b:.3f}", "-i", f"{d}/voice/original.mp3", "-ar", "48000", "-ac", "1", f"{d}/{vo}")
+    n = f"{pre}{i + 1:02d}"
+    clip = f"clips/{n}.mp4"
+    if not os.path.exists(f"{d}/{clip}"):
+        clip = f"shots/{n}.mp4"
+    if clip.startswith("shots/") and not os.path.exists(f"{d}/{clip}"):
+        dur = (words[e]["e"] - words[s]["s"]) + 0.8
+        fr = int(dur * FPS) + 1
+        m, z = moves[i], 0.12  # total zoom over the shot
+        zexpr = {"out": f"1+{z}-{z}*on/{fr}"}.get(m, f"1+{z}*on/{fr}")
+        cx, cy = "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"
+        if m == "up":
+            cy = f"(ih-ih/zoom)*(1-on/{fr})"
+        if m == "down":
+            cy = f"(ih-ih/zoom)*on/{fr}"
+        if m == "left":
+            cx = f"(iw-iw/zoom)*(1-on/{fr})"
+        if m == "right":
+            cx = f"(iw-iw/zoom)*on/{fr}"
+        if m in ("up", "down", "left", "right"):
+            zexpr = f"1+{z}"
+        ff("-loop", "1", "-i", f"{d}/frames/{n}.png", "-vf",
+           f"scale=2160:3840,zoompan=z='{zexpr}':x='{cx}':y='{cy}':d={fr}:s={W}x{H}:fps={FPS},format=yuv420p",
+           "-frames:v", str(fr), "-c:v", "libx264", "-crf", "17", "-preset", "veryfast", f"{d}/{clip}")
+    cap = lines[i].replace("…", " ")
+    for a_, b_ in NUMS:
+        cap = cap.replace(a_, b_)
+    shot = {"video": clip, "vo": vo, "caption": " ".join(cap.split()), "src_in": 0.0}
+    if i == 14:
+        shot["tail"] = 0.8
+    shots.append(shot)
+
+plan = {"out": "final_raw.mp4", "music_gain": 0.12, "sfx_gain": 0.5, "caption_y": 0.70,
+        "font": "Liberation Sans", "font_size": 110, "shots": shots}
+if os.path.exists(f"{d}/music.wav"):
+    plan["music"] = "music.wav"
+json.dump(plan, open(f"{d}/plan.json", "w"), ensure_ascii=False, indent=1)
+subprocess.run([sys.executable, f"{SK}/assemble.py", f"{d}/plan.json"], check=True)
+
+# hook card on the first seconds: "**Gancho en pantalla (cuadro 0):** LINE1|LINE2"
+hook = re.search(r"Gancho en pantalla[^:]*:\*\*\s*(.+)", txt).group(1).strip().split("|")
+font = "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
+vf = []
+for j, h in enumerate(hook):
+    tf = f"{d}/vo/hook{j}.txt"
+    open(tf, "w", encoding="utf-8").write(h)
+    vf.append(f"drawtext=fontfile={font}:textfile={tf}:expansion=none:fontsize=92:fontcolor=0xFFD21F:"
+              f"borderw=8:bordercolor=black:x=(w-tw)/2:y={250 + j * 115}:enable='lt(t,2.8)'")
+ff("-i", f"{d}/final_raw.mp4", "-vf", ",".join(vf), "-c:v", "libx264", "-crf", "18", "-preset", "medium",
+   "-c:a", "copy", "-movflags", "+faststart", f"{d}/final.mp4")
+print("final:", f"{d}/final.mp4")

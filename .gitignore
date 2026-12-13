@@ -3,3 +3,9 @@ __pycache__/
 *.pyc
 *_stills/
 ESPANOL/*/sound/*.wav
+
+# stickman: se regeneran con ESPANOL/stickman_build.py y stickman_music.py
+ESPANOL/*/shots/
+ESPANOL/*/vo/
+ESPANOL/*/final_raw.mp4
+ESPANOL/*/music.wav
