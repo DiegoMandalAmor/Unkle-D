@@ -102,6 +102,16 @@ for j, h in enumerate(hook):
     open(tf, "w", encoding="utf-8").write(h)
     vf.append(f"drawtext=fontfile={font}:textfile={tf}:expansion=none:fontsize={min(92, int(1000 / (0.62 * max(len(x) for x in hook))))}:fontcolor=0xFFD21F:"
               f"borderw=8:bordercolor=black:x=(w-tw)/2:y={250 + j * 115}:enable='lt(t,2.8)'")
-ff("-i", f"{d}/final_raw.mp4", "-vf", ",".join(vf), "-c:v", "libx264", "-crf", "18", "-preset", "medium",
-   "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", f"{d}/final.mp4")
+# optional synthesized SFX (stickman_sfx.py -> sfx.wav), mixed under the voice
+if os.path.exists(f"{d}/sfx.json"):
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "stickman_sfx.py"), d], check=True)
+ins, au = ["-i", f"{d}/final_raw.mp4"], "[0:a]"
+if os.path.exists(f"{d}/sfx.wav"):
+    ins += ["-i", f"{d}/sfx.wav"]
+    au = "[1:a]volume=0.45[s];[0:a][s]amix=inputs=2:normalize=0:duration=first,"
+else:
+    au += "anull,"
+ff(*ins, "-filter_complex", f"[0:v]{','.join(vf)}[v];{au}loudnorm=I=-14:TP=-1.5:LRA=11[a]",
+   "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "18", "-preset", "medium",
+   "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", f"{d}/final.mp4")
 print("final:", f"{d}/final.mp4")
