@@ -1,0 +1,102 @@
+{
+ "out": "final_raw.mp4",
+ "music_gain": 0.12,
+ "sfx_gain": 0.5,
+ "caption_y": 0.7,
+ "font": "Liberation Sans",
+ "font_size": 110,
+ "shots": [
+  {
+   "video": "clips/p01.mp4",
+   "vo": "vo/vo_01.wav",
+   "caption": "Este animal tiene 3 corazones y cada vez que nada, uno se le apaga.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/p02.mp4",
+   "vo": "vo/vo_02.wav",
+   "caption": "Nico baja con su linterna a comprobarlo. Y es verdad.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/p03.mp4",
+   "vo": "vo/vo_03.wav",
+   "caption": "Dos de sus corazones solo mandan sangre a las branquias.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/p04.mp4",
+   "vo": "vo/vo_04.wav",
+   "caption": "El tercero la reparte por todo el cuerpo y ese es el que se detiene al nadar.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/p05.mp4",
+   "vo": "vo/vo_05.wav",
+   "caption": "Por eso el pulpo prefiere caminar por el fondo: nadar lo agota.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/p06.mp4",
+   "vo": "vo/vo_06.wav",
+   "caption": "Y su sangre es azul.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/p07.mp4",
+   "vo": "vo/vo_07.wav",
+   "caption": "Porque en vez de hierro, como la tuya, usa cobre para llevar el oxígeno.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/p08.mp4",
+   "vo": "vo/vo_08.wav",
+   "caption": "Pero lo más loco está en sus brazos.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/p09.mp4",
+   "vo": "vo/vo_09.wav",
+   "caption": "Tiene unos 500 millones de neuronas y dos tercios están en los brazos, no en la cabeza.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/p10.mp4",
+   "vo": "vo/vo_10.wav",
+   "caption": "Por eso cada brazo explora y agarra casi por su cuenta.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/p11.mp4",
+   "vo": "vo/vo_11.wav",
+   "caption": "Uno revisa una cueva mientras otro abre una concha.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/p12.mp4",
+   "vo": "vo/vo_12.wav",
+   "caption": "Y con sus ventosas puede saborear todo lo que toca.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/p13.mp4",
+   "vo": "vo/vo_13.wav",
+   "caption": "O sea: prueba la comida con las manos.",
+   "src_in": 0.0
+  },
+  {
+   "video": "shots/p14.mp4",
+   "vo": "vo/vo_14.wav",
+   "caption": "3 corazones, sangre azul y brazos que piensan solos.",
+   "src_in": 0.0
+  },
+  {
+   "video": "clips/p15.mp4",
+   "vo": "vo/vo_15.wav",
+   "caption": "Y tú, que no puedes ver el celular y caminar al mismo tiempo.",
+   "src_in": 0.0,
+   "tail": 0.8
+  }
+ ],
+ "music": "music.wav"
+}
