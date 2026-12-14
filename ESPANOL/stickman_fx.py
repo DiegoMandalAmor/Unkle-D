@@ -6,7 +6,7 @@ needs: final.mp4 + plan.json + vo/ (from stickman_build.py) and fx.json:
    "shake":   [[shot, seconds, duration]],          camera shake (impacts)
    "flash":   [shot, ...],                          white flash on that shot's cut
    "lines":   [shot, ...],                          speed lines on that shot's cut
-   "sticker": [[shot, seconds, duration, "text", x%, y%]]}   pop-in sticker (emoji ok)
+   "sticker": [[shot, seconds|"word", duration, "text"|"img.png", x%, y%]]}   pop-in sticker; "hook_secs": how long the hook title stays (default 2.8)
 Times are seconds into the shot, like sfx.json. Rewrites final.mp4 (audio copied).
 """
 import json, os, subprocess, sys
@@ -42,6 +42,9 @@ def at(shot, when):
 
 def sticker(text, path):
     """Bold text with a thick outline; emoji drawn with the colour emoji font."""
+    if text.endswith(".png"):  # an image sticker, e.g. canal/stickman/zzz.png
+        Image.open(text).convert("RGBA").save(path)
+        return
     is_emoji = all(ord(c) > 0x2000 for c in text.replace(" ", ""))
     if is_emoji:
         f = ImageFont.truetype(EMOJI, 109)  # the only size this bitmap font has
