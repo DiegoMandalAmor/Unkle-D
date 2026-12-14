@@ -89,6 +89,8 @@ if fx.get("lines"):
     v.append(f"[{last}][{k}:v]overlay=0:0:shortest=1:enable='{en}'[b{k}]")
     last, k = f"b{k}", k + 1
 for j, (s, a, du, text, xp, yp) in enumerate(fx.get("sticker", [])):
+    if all(ord(c) > 0x2000 for c in text.replace(" ", "")):
+        continue  # user decision 2026-12-14: no emoji stickers, text stickers only
     sticker(text, f"{tmp}/fx_st{j}.png")
     t0 = at(s, a)
     sc = f"min(1,(t-{t0:.3f})/0.12+0.05)*(1+0.18*exp(-max(0,t-{t0 + 0.12:.3f})*14))"

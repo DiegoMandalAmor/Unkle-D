@@ -22,7 +22,10 @@ Flow `tzGQAvf7cl6gKy9D5YWL`, hoja de Nico `7788zRqfx0nRp4m8thZW`, modelo `gemini
 5. Pasar las URL completas (con `response-content-disposition`) a `urls.json` → `semana.py bajar`.
 Con clave de Gemini API los pasos 1–5 serían un solo script (menos tokens de Claude).
 
+## Estilo fijo (decisión del usuario, 2026-12-14)
+- **Primer y último plano siempre animados con Kling** (Nico con gestos y movimiento 3D, como en Cerebro y Pulpo): `"kling": [1, <último>]` en el plan. Kling 2.5 Turbo 5 s ≈ 1.060 créditos cada uno, con la imagen como cuadro inicial.
+- **Sin stickers de emoji.** Solo stickers de texto (números, "¡PLAF!"), zooms, sacudidas, destellos y líneas de velocidad.
+
 ## Para gastar menos
 - Una sesión nueva de Claude por semana; mirar solo las hojas de contactos, no cada imagen.
-- Kling (2 clips, ~2.120 créditos) solo cuando haya créditos de sobra; los efectos de código son gratis.
 - Presupuesto por video de 29 s: ~8–9 imágenes (~4.100 créditos) + redos. 7 videos ≈ 30.000 créditos de imágenes por semana: hace falta el plan Pro de ElevenLabs o pasar las imágenes a Gemini API.

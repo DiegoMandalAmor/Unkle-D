@@ -15,7 +15,9 @@ NUMS = [("cien por ciento", "100%"), ("diez por ciento", "10%"), ("dos por cient
         ("veinte por ciento", "20%"), ("noventa por ciento", "90%"),
         ("ochenta y seis mil millones", "86 mil millones"), ("quinientos millones", "500 millones"),
         ("tres corazones", "3 corazones"), ("Tres corazones", "3 corazones"),
-        ("cinco centímetros", "5 cm")]
+        ("cinco centímetros", "5 cm"),
+        ("veinticinco mil kilómetros por hora", "25.000 km/h"), ("veinte minutos", "20 minutos"),
+        ("Treinta y ocho minutos", "38 minutos"), ("doce kilómetros", "12 km"), ("doce mil setecientos", "12.700")]
 
 
 def norm(w):
