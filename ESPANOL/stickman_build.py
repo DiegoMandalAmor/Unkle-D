@@ -128,6 +128,9 @@ for i, s in enumerate(starts):
             "words": word_times(toks, words[s:e + 1], a)}
     if i == len(lines) - 1:
         shot["tail"] = 0.8
+    cy = json.load(open(f"{d}/fx.json")).get("caption_y", {}).get(str(i + 1)) if os.path.exists(f"{d}/fx.json") else None
+    if cy:  # per-shot caption height from fx.json, e.g. {"8": 0.3}
+        shot["caption_y"] = cy
     shots.append(shot)
 
 plan = {"out": "final_raw.mp4", "music_gain": 0.12, "sfx_gain": 0.5, "caption_y": 0.70,

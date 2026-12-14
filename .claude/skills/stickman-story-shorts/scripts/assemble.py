@@ -8,7 +8,7 @@ plan.json:
   "music": "music.mp3",          # optional instrumental bed (looped/trimmed)
   "music_gain": 0.13,             # 0.10-0.16 keeps the voice on top
   "sfx_gain": 0.5,                # level of each clip's own sound effects
-  "caption_y": 0.66,              # caption centre as a fraction of height (0 = top)
+  "caption_y": 0.66,              # caption centre as a fraction of height (0 = top); a shot may set its own
   "font": "Arial", "font_size": 128,
   "shots": [
     {"video": "shots/s01.mp4", "vo": "vo/vo_01.wav",
@@ -109,7 +109,7 @@ for i, s in enumerate(shots):
             chunks[j][2] = chunks[j + 1][1]
         chunks[-1][2] = min(dur, speech + 0.08)
         for w, st, en in chunks:
-            cues.append((w, t + st, t + en))
+            cues.append((w, t + st, t + en, s.get("caption_y")))  # optional per-shot height
     t += dur
 total = t
 
@@ -146,9 +146,10 @@ with open(ass, "w", encoding="utf-8") as f:
     f.write(f"Style: Cap,{plan.get('font', 'Arial')},{fs},&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,"
             f"-1,0,0,0,100,100,0,0,1,9,4,2,40,40,{margin_v},1\n\n")
     f.write("[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
-    for w, st, en in cues:
+    for w, st, en, cy in cues:
+        mv = int(H * (1 - float(cy)) - fs / 2) if cy else 0  # 0 = style default
         txt = w.replace("{", "(").replace("}", ")")
-        f.write(f"Dialogue: 0,{ass_time(st)},{ass_time(en)},Cap,,0,0,0,,"
+        f.write(f"Dialogue: 0,{ass_time(st)},{ass_time(en)},Cap,,0,0,{mv},,"
                 f"{{\\fscx85\\fscy85\\t(0,90,\\fscx100\\fscy100)}}{txt}\n")
 
 out = P(plan.get("out", "final.mp4"))

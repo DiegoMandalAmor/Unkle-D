@@ -489,7 +489,8 @@
      3.12
     ]
    ],
-   "tail": 0.8
+   "tail": 0.8,
+   "caption_y": 0.2
   }
  ],
  "music": "music.wav"
