@@ -1,0 +1,468 @@
+{
+ "out": "final_raw.mp4",
+ "music_gain": 0.12,
+ "sfx_gain": 0.5,
+ "caption_y": 0.7,
+ "font": "Liberation Sans",
+ "font_size": 110,
+ "shots": [
+  {
+   "video": "shots/e01.mp4",
+   "vo": "vo/vo_01.wav",
+   "caption": "Si te vas al espacio, regresas más alto. ¡Hasta 5 cm!",
+   "src_in": 0.0,
+   "words": [
+    [
+     "Si",
+     0.0,
+     0.22
+    ],
+    [
+     "te",
+     0.22,
+     0.32
+    ],
+    [
+     "vas",
+     0.32,
+     0.48
+    ],
+    [
+     "al",
+     0.48,
+     0.62
+    ],
+    [
+     "espacio,",
+     0.62,
+     1.04
+    ],
+    [
+     "regresas",
+     1.42,
+     1.88
+    ],
+    [
+     "más",
+     1.88,
+     2.22
+    ],
+    [
+     "alto.",
+     2.22,
+     2.6
+    ],
+    [
+     "¡Hasta",
+     2.96,
+     3.26
+    ],
+    [
+     "5",
+     3.26,
+     3.72
+    ],
+    [
+     "cm!",
+     3.72,
+     4.52
+    ]
+   ]
+  },
+  {
+   "video": "shots/e02.mp4",
+   "vo": "vo/vo_02.wav",
+   "caption": "En la Tierra, la gravedad aplasta tu columna todo el día.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "En",
+     0.3,
+     0.44
+    ],
+    [
+     "la",
+     0.44,
+     0.56
+    ],
+    [
+     "Tierra,",
+     0.56,
+     0.8
+    ],
+    [
+     "la",
+     1.12,
+     1.22
+    ],
+    [
+     "gravedad",
+     1.22,
+     1.6
+    ],
+    [
+     "aplasta",
+     1.6,
+     2.08
+    ],
+    [
+     "tu",
+     2.08,
+     2.32
+    ],
+    [
+     "columna",
+     2.32,
+     2.74
+    ],
+    [
+     "todo",
+     2.74,
+     3.06
+    ],
+    [
+     "el",
+     3.06,
+     3.3
+    ],
+    [
+     "día.",
+     3.3,
+     3.52
+    ]
+   ]
+  },
+  {
+   "video": "shots/e03.mp4",
+   "vo": "vo/vo_03.wav",
+   "caption": "Allá arriba nada la aprieta, y los discos de tu espalda se inflan como esponjas.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "Allá",
+     0.21,
+     0.53
+    ],
+    [
+     "arriba",
+     0.53,
+     0.83
+    ],
+    [
+     "nada",
+     0.83,
+     1.29
+    ],
+    [
+     "la",
+     1.29,
+     1.51
+    ],
+    [
+     "aprieta,",
+     1.51,
+     1.95
+    ],
+    [
+     "y",
+     1.95,
+     2.31
+    ],
+    [
+     "los",
+     2.31,
+     2.49
+    ],
+    [
+     "discos",
+     2.49,
+     2.83
+    ],
+    [
+     "de",
+     2.83,
+     2.95
+    ],
+    [
+     "tu",
+     2.95,
+     3.03
+    ],
+    [
+     "espalda",
+     3.03,
+     3.43
+    ],
+    [
+     "se",
+     3.43,
+     3.65
+    ],
+    [
+     "inflan",
+     3.65,
+     4.03
+    ],
+    [
+     "como",
+     4.03,
+     4.29
+    ],
+    [
+     "esponjas.",
+     4.29,
+     4.81
+    ]
+   ]
+  },
+  {
+   "video": "shots/e04.mp4",
+   "vo": "vo/vo_04.wav",
+   "caption": "El astronauta Scott Kelly volvió de casi un año en órbita 5 cm más alto.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "El",
+     0.28,
+     0.42
+    ],
+    [
+     "astronauta",
+     0.42,
+     0.92
+    ],
+    [
+     "Scott",
+     0.92,
+     1.24
+    ],
+    [
+     "Kelly",
+     1.24,
+     1.56
+    ],
+    [
+     "volvió",
+     1.56,
+     2.12
+    ],
+    [
+     "de",
+     2.12,
+     2.24
+    ],
+    [
+     "casi",
+     2.24,
+     2.46
+    ],
+    [
+     "un",
+     2.46,
+     2.76
+    ],
+    [
+     "año",
+     2.76,
+     2.96
+    ],
+    [
+     "en",
+     2.96,
+     3.14
+    ],
+    [
+     "órbita",
+     3.14,
+     3.52
+    ],
+    [
+     "5",
+     3.52,
+     3.92
+    ],
+    [
+     "cm",
+     4.1,
+     4.28
+    ],
+    [
+     "más",
+     4.64,
+     5.0
+    ],
+    [
+     "alto.",
+     5.0,
+     5.42
+    ]
+   ]
+  },
+  {
+   "video": "shots/e05.mp4",
+   "vo": "vo/vo_05.wav",
+   "caption": "Pero no dura: en pocos días la gravedad lo encogió otra vez.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "Pero",
+     0.21,
+     0.43
+    ],
+    [
+     "no",
+     0.43,
+     0.79
+    ],
+    [
+     "dura:",
+     0.79,
+     1.05
+    ],
+    [
+     "en",
+     1.45,
+     1.59
+    ],
+    [
+     "pocos",
+     1.59,
+     1.87
+    ],
+    [
+     "días",
+     1.87,
+     2.11
+    ],
+    [
+     "la",
+     2.11,
+     2.41
+    ],
+    [
+     "gravedad",
+     2.41,
+     2.83
+    ],
+    [
+     "lo",
+     2.83,
+     2.95
+    ],
+    [
+     "encogió",
+     2.95,
+     3.45
+    ],
+    [
+     "otra",
+     3.45,
+     3.69
+    ],
+    [
+     "vez.",
+     3.69,
+     3.99
+    ]
+   ]
+  },
+  {
+   "video": "shots/e06.mp4",
+   "vo": "vo/vo_06.wav",
+   "caption": "O sea, para ser más alto solo tienes que irte al espacio",
+   "src_in": 0.0,
+   "words": [
+    [
+     "O",
+     0.18,
+     0.32
+    ],
+    [
+     "sea,",
+     0.32,
+     0.52
+    ],
+    [
+     "para",
+     0.88,
+     0.98
+    ],
+    [
+     "ser",
+     0.98,
+     1.16
+    ],
+    [
+     "más",
+     1.16,
+     1.38
+    ],
+    [
+     "alto",
+     1.38,
+     1.72
+    ],
+    [
+     "solo",
+     1.72,
+     2.0
+    ],
+    [
+     "tienes",
+     2.0,
+     2.3
+    ],
+    [
+     "que",
+     2.3,
+     2.48
+    ],
+    [
+     "irte",
+     2.48,
+     2.74
+    ],
+    [
+     "al",
+     2.74,
+     2.84
+    ],
+    [
+     "espacio",
+     2.84,
+     3.24
+    ]
+   ]
+  },
+  {
+   "video": "shots/e07.mp4",
+   "vo": "vo/vo_07.wav",
+   "caption": "y no volver nunca.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "y",
+     0.0,
+     0.68
+    ],
+    [
+     "no",
+     0.68,
+     0.98
+    ],
+    [
+     "volver",
+     0.98,
+     1.34
+    ],
+    [
+     "nunca.",
+     1.34,
+     1.74
+    ]
+   ],
+   "tail": 0.8
+  }
+ ],
+ "music": "music.wav"
+}

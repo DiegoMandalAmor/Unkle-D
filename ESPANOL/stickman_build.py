@@ -1,8 +1,8 @@
 """Build a stickman short from frames + voice/original.mp3 (+ optional Kling clips).
 
 usage: python3 ESPANOL/stickman_build.py ESPANOL/pulpo-short p
-  needs: frames/<p>01..15.png, voice/words.json (faster-whisper word times),
-         the 15 recorded lines under "## Guion para grabar" in SCRIPT.md,
+  needs: frames/<p>01..NN (5–15 shots).png, voice/words.json (faster-whisper word times),
+         the recorded lines (one per shot) under "## Guion para grabar" in SCRIPT.md,
          optional clips/<p>NN.mp4 (Kling) that replace the still for that shot.
 writes: vo/vo_NN.wav, shots/<p>NN.mp4, plan.json, then runs assemble.py -> final.mp4
 """
@@ -14,7 +14,8 @@ W, H, FPS = 1080, 1920, 30
 NUMS = [("cien por ciento", "100%"), ("diez por ciento", "10%"), ("dos por ciento", "2%"),
         ("veinte por ciento", "20%"), ("noventa por ciento", "90%"),
         ("ochenta y seis mil millones", "86 mil millones"), ("quinientos millones", "500 millones"),
-        ("tres corazones", "3 corazones"), ("Tres corazones", "3 corazones")]
+        ("tres corazones", "3 corazones"), ("Tres corazones", "3 corazones"),
+        ("cinco centímetros", "5 cm")]
 
 
 def norm(w):
@@ -56,7 +57,7 @@ def ff(*a):
 txt = open(f"{d}/SCRIPT.md", encoding="utf-8").read()
 block = txt.split("## Guion para grabar")[1].split("**Notas")[0]
 lines = [l.strip() for l in block.splitlines()[1:] if l.strip()]
-assert len(lines) == 15, len(lines)
+assert 5 <= len(lines) <= 15, len(lines)  # 15 for ~60 s, ~7 for ~30 s
 words = json.load(open(f"{d}/voice/words.json"))
 wn = [norm(w["w"]) for w in words]
 
@@ -68,7 +69,7 @@ for ln in lines:
         k += 1
     starts.append(k)
     k += 1
-assert starts == sorted(starts) and len(set(starts)) == 15, starts
+assert starts == sorted(starts) and len(set(starts)) == len(lines), starts
 
 total = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                               f"{d}/voice/original.mp3"], capture_output=True, text=True).stdout)
@@ -77,9 +78,9 @@ os.makedirs(f"{d}/shots", exist_ok=True)
 moves = ["in", "out", "up", "in", "left", "out", "in", "down", "right", "in", "out", "up", "in", "left", "out"]
 shots = []
 for i, s in enumerate(starts):
-    e = (starts[i + 1] - 1) if i < 14 else len(words) - 1
+    e = (starts[i + 1] - 1) if i < len(lines) - 1 else len(words) - 1
     a = 0 if i == 0 else (words[s - 1]["e"] + words[s]["s"]) / 2
-    b = total if i == 14 else (words[e]["e"] + words[e + 1]["s"]) / 2
+    b = total if i == len(lines) - 1 else (words[e]["e"] + words[e + 1]["s"]) / 2
     vo = f"vo/vo_{i + 1:02d}.wav"
     ff("-ss", f"{a:.3f}", "-to", f"{b:.3f}", "-i", f"{d}/voice/original.mp3", "-ar", "48000", "-ac", "1", f"{d}/{vo}")
     n = f"{pre}{i + 1:02d}"
@@ -111,7 +112,7 @@ for i, s in enumerate(starts):
     toks = cap.split()
     shot = {"video": clip, "vo": vo, "caption": " ".join(toks), "src_in": 0.0,
             "words": word_times(toks, words[s:e + 1], a)}
-    if i == 14:
+    if i == len(lines) - 1:
         shot["tail"] = 0.8
     shots.append(shot)
 
