@@ -66,7 +66,10 @@ wn = [norm(w["w"]) for w in words]
 # start index of each line = first whisper word matching the line's first two words
 starts, k = [], 0
 for ln in lines:
-    key = [norm(x) for x in ln.split() if norm(x)][:2]
+    ln_n = ln  # whisper writes numbers as digits, so match on the caption form ("38 minutos")
+    for a, b in NUMS:
+        ln_n = ln_n.replace(a, b)
+    key = [norm(x) for x in ln_n.split() if norm(x)][:2]
     while not (wn[k] == key[0] and (k + 1 >= len(wn) or wn[k + 1] == key[1])):
         k += 1
     starts.append(k)
