@@ -1,6 +1,6 @@
 # Paquete para subir: En el espacio CRECES 5 cm 🚀
 
-- **Video:** `final.mp4` (28,2 s, 1080×1920, −14 LUFS). Voz: Fernando Martinez (ElevenLabs). Música y efectos hechos en código (sin derechos de terceros).
+- **Video:** `final.mp4` (28,2 s, 1080×1920, −14 LUFS). Voz: Fernando Martinez (ElevenLabs). Música, sonidos y efectos visuales (zooms, sacudidas, destellos, stickers) hechos en código, sin derechos de terceros.
 - **Miniatura:** `Miniatura_En_el_espacio_creces_5_cm.jpg` (1080×1920). En YouTube Shorts se elige desde la app del celular, al subir o después en "Editar".
 - **Hora sugerida:** 6–8 p. m. de tu zona horaria (regla general hasta tener datos).
 - **Contenido con IA:** las imágenes se hicieron con IA. Al subir, marca "contenido alterado o sintético" si YouTube/TikTok lo pide.

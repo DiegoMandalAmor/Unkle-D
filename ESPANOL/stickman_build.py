@@ -145,3 +145,6 @@ ff(*ins, "-filter_complex", f"[0:v]{','.join(vf)}[v];{au}loudnorm=I=-14:TP=-1.5:
    "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "18", "-preset", "medium",
    "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", f"{d}/final.mp4")
 print("final:", f"{d}/final.mp4")
+# optional free video effects (stickman_fx.py: punch zooms, shakes, flashes, speed lines, stickers)
+if os.path.exists(f"{d}/fx.json"):
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "stickman_fx.py"), d], check=True)
