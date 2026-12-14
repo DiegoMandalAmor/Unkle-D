@@ -17,7 +17,15 @@ NUMS = [("cien por ciento", "100%"), ("diez por ciento", "10%"), ("dos por cient
         ("tres corazones", "3 corazones"), ("Tres corazones", "3 corazones"),
         ("cinco centímetros", "5 cm"),
         ("veinticinco mil kilómetros por hora", "25.000 km/h"), ("veinte minutos", "20 minutos"),
-        ("Treinta y ocho minutos", "38 minutos"), ("doce kilómetros", "12 km"), ("doce mil setecientos", "12.700")]
+        ("Treinta y ocho minutos", "38 minutos"), ("doce kilómetros", "12 km"), ("doce mil setecientos", "12.700"),
+        ("mil novecientos sesenta y cuatro", "1964"), ("diecisiete años", "17 años"), ("desde cien", "desde 100"),
+        ("sesenta y cinco", "65"), ("once días y veinticinco minutos", "11 días y 25 minutos"), ("catorce horas", "14 horas"),
+        ("entre ochenta y cien", "entre 80 y 100"), ("dos mil diecinueve", "2019"),
+        ("cuatro mil quinientos años", "4.500 años"), ("dos mil quinientos años", "2.500 años"), ("dos mil años", "2.000 años"),
+        ("cuatrocientos cincuenta millones", "450 millones"), ("trescientos ochenta y cinco millones", "385 millones"),
+        ("sesenta millones", "60 millones"), ("doscientos millones", "200 millones"), ("cuatro extinciones", "4 extinciones"),
+        ("cuatrocientos años", "400 años"), ("doscientos veinticinco días", "225 días"), ("doscientos cuarenta y tres", "243"),
+        ("cuatrocientos sesenta grados", "460 °C"), ("ocho mil millones", "8.000 millones")]
 
 
 def norm(w):
