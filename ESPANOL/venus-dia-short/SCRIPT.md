@@ -31,7 +31,7 @@ MOMENT: Nico in a cartoon astronaut suit with a clear bubble helmet floats in fr
 FRAME: wide shot.
 
 MOMENT: Nico rides on top of Venus like a carousel horse going around the Sun, holding on, hair flying. |
-| 3 | Pero para girar una vez sobre sí mismo tarda doscientos cuarenta y tres. | THE PLACE: space near Venus.
+| 3 | Pero para girar una vez sobre sí mismo tarda doscientos cuarenta y tres. | THE PLACE: space near Venus, a big yellow-orange cloudy planet (NOT grey, NOT the Moon).
 
 FRAME: medium shot.
 

@@ -55,8 +55,8 @@ MOMENT: a big cartoon woolly mammoth stands in the snow; Nico, in a winter coat 
 
 FRAME: medium shot.
 
-MOMENT: the stickman Cleopatra waves hello in front of the Greek temple; Nico holds a small Greek flag with a surprised face. |
-| 8 | El tiempo es mucho más largo… de lo que crees. | THE PLACE: a very long road made of a timeline stretching to the horizon, with tiny pyramids far away at the start and a tiny phone at the end.
+MOMENT: the stickman Cleopatra (same as before: plain white ball head like Nico, simple cartoon face, black bob wig with a gold headband, white dress) waves hello in front of the Greek temple; Nico holds a small Greek flag with a surprised face. |
+| 8 | El tiempo es mucho más largo… de lo que crees. | THE PLACE: a very long road made of a timeline stretching to the horizon, with tiny pyramids far away at the start and a tiny phone at the end; the road has plain white dashed lines only, no numbers, no years, no writing.
 
 FRAME: wide shot.
 

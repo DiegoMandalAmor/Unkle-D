@@ -45,7 +45,7 @@ MOMENT: Nico in a lab coat and big goggles pulls a very long cartoon pink rubber
 
 FRAME: close shot, diagram style.
 
-MOMENT: a simple cartoon tube with stiff dark stripes and soft light stripes squeezing a brown blob into a cube shape step by step; Nico points at it with a pointer stick. |
+MOMENT: a simple cartoon tube with stiff dark stripes and soft light stripes squeezing a brown blob into a cube shape step by step; Nico points at it with a pointer stick. Absolutely no labels, no words, no letters anywhere. |
 | 6 | El descubrimiento ganó un premio Ig Nobel en dos mil diecinueve. | THE PLACE: a small stage with a spotlight and a red curtain.
 
 FRAME: medium shot.
