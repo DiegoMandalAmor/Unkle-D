@@ -1,0 +1,496 @@
+{
+ "out": "final_raw.mp4",
+ "music_gain": 0.12,
+ "sfx_gain": 0.5,
+ "caption_y": 0.7,
+ "font": "Liberation Sans",
+ "font_size": 110,
+ "shots": [
+  {
+   "video": "clips/c01.mp4",
+   "vo": "vo/vo_01.wav",
+   "caption": "Cleopatra vivió más cerca del iPhone que de las pirámides.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "Cleopatra",
+     0.0,
+     0.56
+    ],
+    [
+     "vivió",
+     0.56,
+     0.9
+    ],
+    [
+     "más",
+     0.9,
+     1.22
+    ],
+    [
+     "cerca",
+     1.22,
+     1.48
+    ],
+    [
+     "del",
+     1.48,
+     1.7
+    ],
+    [
+     "iPhone",
+     1.7,
+     2.04
+    ],
+    [
+     "que",
+     2.28,
+     2.46
+    ],
+    [
+     "de",
+     2.46,
+     2.56
+    ],
+    [
+     "las",
+     2.56,
+     2.72
+    ],
+    [
+     "pirámides.",
+     2.72,
+     3.24
+    ]
+   ]
+  },
+  {
+   "video": "shots/c02.mp4",
+   "vo": "vo/vo_02.wav",
+   "caption": "La Gran Pirámide se construyó hace unos 4.500 años.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "La",
+     0.27,
+     0.47
+    ],
+    [
+     "Gran",
+     0.47,
+     0.67
+    ],
+    [
+     "Pirámide",
+     0.67,
+     1.13
+    ],
+    [
+     "se",
+     1.13,
+     1.29
+    ],
+    [
+     "construyó",
+     1.29,
+     1.75
+    ],
+    [
+     "hace",
+     1.75,
+     1.89
+    ],
+    [
+     "unos",
+     1.89,
+     2.09
+    ],
+    [
+     "4.500",
+     2.335,
+     2.58
+    ],
+    [
+     "años.",
+     3.07,
+     3.63
+    ]
+   ]
+  },
+  {
+   "video": "shots/c03.mp4",
+   "vo": "vo/vo_03.wav",
+   "caption": "Cleopatra nació casi 2.500 años después.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "Cleopatra",
+     0.22,
+     0.82
+    ],
+    [
+     "nació",
+     0.82,
+     1.08
+    ],
+    [
+     "casi",
+     1.08,
+     1.32
+    ],
+    [
+     "2.500",
+     1.535,
+     1.75
+    ],
+    [
+     "años",
+     2.18,
+     2.66
+    ],
+    [
+     "después.",
+     2.66,
+     2.96
+    ]
+   ]
+  },
+  {
+   "video": "shots/c04.mp4",
+   "vo": "vo/vo_04.wav",
+   "caption": "Y del iPhone la separan solo unos 2.000 años.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "Y",
+     0.25,
+     0.47
+    ],
+    [
+     "del",
+     0.47,
+     0.61
+    ],
+    [
+     "iPhone",
+     0.61,
+     0.91
+    ],
+    [
+     "la",
+     0.91,
+     1.13
+    ],
+    [
+     "separan",
+     1.13,
+     1.53
+    ],
+    [
+     "solo",
+     1.53,
+     1.69
+    ],
+    [
+     "unos",
+     1.69,
+     1.93
+    ],
+    [
+     "2.000",
+     2.055,
+     2.18
+    ],
+    [
+     "años.",
+     2.43,
+     2.77
+    ]
+   ]
+  },
+  {
+   "video": "shots/c05.mp4",
+   "vo": "vo/vo_05.wav",
+   "caption": "O sea, para ella las pirámides ya eran ruinas antiguas como para nosotros los romanos.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "O",
+     0.21,
+     0.35
+    ],
+    [
+     "sea,",
+     0.35,
+     0.51
+    ],
+    [
+     "para",
+     1.01,
+     1.03
+    ],
+    [
+     "ella",
+     1.03,
+     1.27
+    ],
+    [
+     "las",
+     1.27,
+     1.45
+    ],
+    [
+     "pirámides",
+     1.45,
+     1.87
+    ],
+    [
+     "ya",
+     1.87,
+     2.13
+    ],
+    [
+     "eran",
+     2.13,
+     2.33
+    ],
+    [
+     "ruinas",
+     2.33,
+     2.71
+    ],
+    [
+     "antiguas",
+     2.71,
+     3.25
+    ],
+    [
+     "como",
+     3.45,
+     3.67
+    ],
+    [
+     "para",
+     3.67,
+     3.87
+    ],
+    [
+     "nosotros",
+     3.87,
+     4.15
+    ],
+    [
+     "los",
+     4.15,
+     4.49
+    ],
+    [
+     "romanos.",
+     4.49,
+     5.01
+    ]
+   ]
+  },
+  {
+   "video": "shots/c06.mp4",
+   "vo": "vo/vo_06.wav",
+   "caption": "Y otra más rara: cuando se construían las pirámides, todavía había mamuts vivos.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "Y",
+     0.15,
+     0.37
+    ],
+    [
+     "otra",
+     0.37,
+     0.63
+    ],
+    [
+     "más",
+     0.63,
+     0.97
+    ],
+    [
+     "rara:",
+     0.97,
+     1.33
+    ],
+    [
+     "cuando",
+     1.73,
+     1.93
+    ],
+    [
+     "se",
+     1.93,
+     2.11
+    ],
+    [
+     "construían",
+     2.11,
+     2.59
+    ],
+    [
+     "las",
+     2.59,
+     2.75
+    ],
+    [
+     "pirámides,",
+     2.75,
+     3.19
+    ],
+    [
+     "todavía",
+     3.51,
+     3.79
+    ],
+    [
+     "había",
+     3.79,
+     4.15
+    ],
+    [
+     "mamuts",
+     4.15,
+     4.71
+    ],
+    [
+     "vivos.",
+     4.71,
+     5.21
+    ]
+   ]
+  },
+  {
+   "video": "shots/c07.mp4",
+   "vo": "vo/vo_07.wav",
+   "caption": "Ah, y Cleopatra ni siquiera era egipcia: su familia venía de Grecia.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "Ah,",
+     0.17,
+     0.35
+    ],
+    [
+     "y",
+     0.69,
+     0.75
+    ],
+    [
+     "Cleopatra",
+     0.75,
+     1.23
+    ],
+    [
+     "ni",
+     1.23,
+     1.45
+    ],
+    [
+     "siquiera",
+     1.45,
+     1.91
+    ],
+    [
+     "era",
+     1.91,
+     2.07
+    ],
+    [
+     "egipcia:",
+     2.07,
+     2.53
+    ],
+    [
+     "su",
+     2.89,
+     2.99
+    ],
+    [
+     "familia",
+     2.99,
+     3.27
+    ],
+    [
+     "venía",
+     3.27,
+     3.67
+    ],
+    [
+     "de",
+     3.67,
+     3.81
+    ],
+    [
+     "Grecia.",
+     3.81,
+     4.23
+    ]
+   ]
+  },
+  {
+   "video": "clips/c08.mp4",
+   "vo": "vo/vo_08.wav",
+   "caption": "El tiempo es mucho más largo de lo que crees.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "El",
+     0.0,
+     0.6
+    ],
+    [
+     "tiempo",
+     0.6,
+     0.9
+    ],
+    [
+     "es",
+     0.9,
+     1.12
+    ],
+    [
+     "mucho",
+     1.12,
+     1.56
+    ],
+    [
+     "más",
+     1.56,
+     1.82
+    ],
+    [
+     "largo",
+     1.82,
+     2.2
+    ],
+    [
+     "de",
+     2.2,
+     2.52
+    ],
+    [
+     "lo",
+     2.52,
+     2.64
+    ],
+    [
+     "que",
+     2.64,
+     2.76
+    ],
+    [
+     "crees.",
+     2.76,
+     3.12
+    ]
+   ],
+   "tail": 0.8
+  }
+ ],
+ "music": "music.wav"
+}
