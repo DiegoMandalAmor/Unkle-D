@@ -11,6 +11,7 @@ Estados: `1-TEMA ELEGIDO` → `2-GUION LISTO (esperando visto bueno y voz)` → 
 |---|---|---|---|
 | ¿Qué pasaría si usaras el 100 % de tu cerebro? | `ESPANOL/cerebro-100-short` | 5-LISTO PARA SUBIR (ver SUBIR.md) | Guion aprobado. Stickman con Nico; narra Fernando Martinez. Plan híbrido. |
 | El pulpo: 3 corazones, sangre azul y brazos que piensan | `ESPANOL/pulpo-short` | 5-LISTO PARA SUBIR (ver SUBIR.md) | Guion aprobado. Stickman con Nico; narra Fernando Martinez. Plan híbrido. |
+| En el espacio creces 5 cm (prueba de 29 s) | `ESPANOL/espacio-altura-short` | 2-GUION LISTO (esperando aprobación y voz) | Elegido por Claude: la lista de ideas ya estaba agotada. 7 planos; presupuesto con los 5.524 créditos que quedan. |
 | ¿Qué pasaría si la Tierra dejara de girar de golpe? | `ESPANOL/tierra-gira-short` | 5-LISTO PARA SUBIR (2026-12-12; ver SUBIR.md) | Ganó (34/35): catástrofe de planeta que se dibuja en 1 imagen, el formato que más retiene; muñeco `o_tierra` ya existe. Fuentes: Live Science, Space.com. |
 
 ## Ya hechos (no repetir el tema)
