@@ -38,6 +38,7 @@ pip install --break-system-packages -r .claude/skills/shorts-animados-claude/her
 ## Créditos y arte autorizados (por el usuario, 2026-12-12)
 - Arte propio dibujado con código (PIL): autorizado.
 - ElevenLabs (imágenes) y Canva para arte del canal: autorizados. Avisar antes de algo caro (video generado, muchas variaciones) y nunca comprar créditos ni cambiar de plan.
+- **Regla del usuario (2026-12-15): antes de CUALQUIER generación o corrección que gaste créditos (ElevenLabs, Kling, Gemini), dar primero un estimado (créditos por clip/imagen × cantidad, y cuánto quedaría) y esperar su OK explícito.** Sin excepciones, aunque sea un solo clip o un retoque pequeño. Proponer siempre antes la alternativa gratis (subtítulos, recorte, efecto en código) si la hay.
 
 ## Guardar el trabajo
 El contenedor se borra. Todo lo que valga la pena se hace commit y push a la rama de trabajo.
