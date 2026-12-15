@@ -29,3 +29,10 @@ Con clave de Gemini API los pasos 1–5 serían un solo script (menos tokens de 
 ## Para gastar menos
 - Una sesión nueva de Claude por semana; mirar solo las hojas de contactos, no cada imagen.
 - Presupuesto por video de 29 s: ~8–9 imágenes (~4.100 créditos) + redos. 7 videos ≈ 30.000 créditos de imágenes por semana: hace falta el plan Pro de ElevenLabs o pasar las imágenes a Gemini API.
+
+## Aprendizajes semana W51 (2026-12-15)
+- **Kling cuesta ahora ~2.121 créditos por clip** (al principio 1.060). Presupuesto real: ~4.240 por video.
+- **Nico no debe parecer que habla** en los clips de Kling: poner "MOUTH CLOSED, he does not talk" en el prompt y `talking, speaking, lip sync, mouth moving` en el negative prompt.
+- Kling no respeta "mantén al personaje centrado" cuando la cámara se aleja. Mejor subir los subtítulos de ese plano: `"caption_y": {"8": 0.2}` en `fx`.
+- Otras opciones nuevas en `fx`: `"hook_secs"` (cuánto dura el título amarillo, por defecto 2,8 s) y stickers con imagen (`"canal/stickman/zzz.png"`), con el tiempo puesto como palabra (`[8, "Así", 2.2, "...png", 55, 22]`).
+- Antes de armar, revisar que ningún sticker caiga sobre la cara de Nico (y = 55 a veces la tapa; usar 17 si Nico está abajo).
