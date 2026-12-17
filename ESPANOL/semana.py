@@ -119,6 +119,8 @@ def armar(plan, base, only):
             f"## TikTok\n```\n{v['tiktok']}\n```\n\n## Facebook\n```\n{v.get('facebook', v['tiktok'])}\n```\n\n"
             f"## Comentario para fijar\n{v['comentario']}\n\n"
             f"## Al publicar\n- Responde los comentarios en la primera hora.\n- Avísame la fecha para pasarlo a `6-PUBLICADO`.\n")
+        os.makedirs(f"{ROOT}/PUBLICAR", exist_ok=True)
+        shutil.copy(f"{d}/SUBIR.md", f"{ROOT}/PUBLICAR/{v['slug']}.md")  # one folder with every upload text
         print(f"OK {v['slug']}: {dur:.1f} s")
 
 
