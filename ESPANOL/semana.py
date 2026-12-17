@@ -113,7 +113,7 @@ def armar(plan, base, only):
         open(f"{d}/SUBIR.md", "w", encoding="utf-8").write(
             f"# Paquete para subir: {v['titulo']}\n\n"
             f"- **Video:** `final.mp4` ({dur:.1f} s, 1080×1920, −14 LUFS). Voz: Fernando Martinez (ElevenLabs). Música, sonidos y efectos hechos en código.\n"
-            f"- **Miniatura:** `{thumb}`.\n- **Contenido con IA:** las imágenes se hicieron con IA; márcalo siempre al subir ("contenido generado con IA").\n\n"
+            f"- **Miniatura:** `{thumb}`.\n- **Contenido con IA:** las imágenes se hicieron con IA; márcalo siempre al subir (contenido generado con IA).\n\n"
             f"## YouTube Shorts\n**Título:** {v['titulo']}\n\n**Descripción:**\n```\n{v['descripcion']}\n\n"
             f"Fuentes: {', '.join(f.split(']')[0].lstrip('[') for f in v['fuentes'])}.\n{v['hashtags']}\n```\n\n"
             f"## TikTok\n```\n{v['tiktok']}\n```\n\n## Facebook\n```\n{v.get('facebook', v['tiktok'])}\n```\n\n"
