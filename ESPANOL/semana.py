@@ -7,7 +7,9 @@ usage:
 
 Plan file: {"semana": "2026-W51", "videos": [{
   "slug": "agujero-tierra-short", "prefix": "a", "titulo": "...", "gancho": "L1|L2", "miniatura": ["L1", "L2"],
-  "musica": [root_midi, bpm, "lab"|"sea"], "descripcion": "...", "hashtags": "#...", "tiktok": "...", "comentario": "...",
+  "musica": [root_midi, bpm, "lab"|"sea"], "descripcion": "...", "hashtags": "#...", "tiktok": "...", "facebook": "...", "comentario": "...",
+  # titulo: palabra clave al inicio (~40 car.). descripcion: 1.a línea = lo que la gente busca, 2.a = pregunta CTA (ver oficina/DESCRIPCIONES.md).
+  # hashtags YouTube 3-5 empezando por #shorts; tiktok 1-2 frases + pregunta + 3-5 hashtags sin #fyp; facebook 1 frase + pregunta + 1-3 hashtags.
   "fuentes": ["[Nombre](url)"], "lineas": [["spoken line", "PLACE / FRAME / MOMENT for the image", "TEXT allowed or none"], ...],
   "fx": {...stickman_fx.py format...}, "sfx": {...stickman_sfx.py format...}, "kling": [shot numbers]}]}
 Voices: the user drops <slug>.mp3 in oficina/semanas/<semana>/voces/ (or the short's voice/original.mp3).
@@ -111,10 +113,11 @@ def armar(plan, base, only):
         open(f"{d}/SUBIR.md", "w", encoding="utf-8").write(
             f"# Paquete para subir: {v['titulo']}\n\n"
             f"- **Video:** `final.mp4` ({dur:.1f} s, 1080×1920, −14 LUFS). Voz: Fernando Martinez (ElevenLabs). Música, sonidos y efectos hechos en código.\n"
-            f"- **Miniatura:** `{thumb}`.\n- **Contenido con IA:** las imágenes se hicieron con IA; márcalo al subir si la plataforma lo pide.\n\n"
-            f"## Título (YouTube / Facebook)\n{v['titulo']}\n\n## Descripción\n{v['descripcion']}\n\n"
-            f"Fuentes: {', '.join(f.split(']')[0].lstrip('[') for f in v['fuentes'])}.\n\n{v['hashtags']}\n\n"
-            f"## TikTok (texto corto)\n{v['tiktok']}\n\n## Comentario para fijar\n{v['comentario']}\n\n"
+            f"- **Miniatura:** `{thumb}`.\n- **Contenido con IA:** las imágenes se hicieron con IA; márcalo siempre al subir ("contenido generado con IA").\n\n"
+            f"## YouTube Shorts\n**Título:** {v['titulo']}\n\n**Descripción:**\n```\n{v['descripcion']}\n\n"
+            f"Fuentes: {', '.join(f.split(']')[0].lstrip('[') for f in v['fuentes'])}.\n{v['hashtags']}\n```\n\n"
+            f"## TikTok\n```\n{v['tiktok']}\n```\n\n## Facebook\n```\n{v.get('facebook', v['tiktok'])}\n```\n\n"
+            f"## Comentario para fijar\n{v['comentario']}\n\n"
             f"## Al publicar\n- Responde los comentarios en la primera hora.\n- Avísame la fecha para pasarlo a `6-PUBLICADO`.\n")
         print(f"OK {v['slug']}: {dur:.1f} s")
 

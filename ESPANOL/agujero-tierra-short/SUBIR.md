@@ -2,20 +2,29 @@
 
 - **Video:** `final.mp4` (31.7 s, 1080×1920, −14 LUFS). Voz: Fernando Martinez (ElevenLabs). Música, sonidos y efectos hechos en código.
 - **Miniatura:** `Miniatura_agujero-tierra-short.jpg`.
-- **Contenido con IA:** las imágenes se hicieron con IA; márcalo al subir si la plataforma lo pide.
+- **Contenido con IA:** las imágenes se hicieron con IA; márcalo siempre al subir ("contenido generado con IA").
 
-## Título (YouTube / Facebook)
-¿Y si saltas por un agujero que cruza la Tierra? 😱
+## YouTube Shorts
+**Título:** Saltar por un agujero que cruza la Tierra 🕳️
 
-## Descripción
-Un túnel que atraviesa todo el planeta: cuánto tardarías, qué tan rápido irías y qué pasaría al llegar al otro lado. ¿Te lanzarías? 🤯
+**Descripción:**
+```
+¿Qué pasaría si saltas por un túnel que atraviesa la Tierra? Tardarías unos 38 minutos en llegar al otro lado… y el viaje no termina ahí.
+¿Te lanzarías? Sí o No 👇
 
-Fuentes: Gravity train (Wikipedia), Kola Superdeep Borehole (Wikipedia), Earth's inner core (Wikipedia).
+Fuentes: Gravity train, Kola Superdeep Borehole, Earth's inner core (Wikipedia).
+#shorts #quepasariasi #tierra #datoscuriosos #brainsnack
+```
 
-#quepasariasi #tierra #fisica #ciencia #datoscuriosos #brainsnack #shorts
+## TikTok
+```
+¿Qué pasa si saltas a un agujero que cruza la Tierra? 🌍 ¿Te lanzarías? #quepasariasi #tierra #fisica #datoscuriosos #brainsnack
+```
 
-## TikTok (texto corto)
-¿Y si saltas a un agujero que cruza la Tierra? 🌍🕳️ #quepasariasi #ciencia #datoscuriosos #brainsnack #fyp
+## Facebook
+```
+Un túnel que cruza toda la Tierra: ¿saltarías? 🌍 #quepasariasi #ciencia
+```
 
 ## Comentario para fijar
 ¿Te lanzarías? Sí o no 👇

@@ -2,20 +2,29 @@
 
 - **Video:** `final.mp4` (31.5 s, 1080×1920, −14 LUFS). Voz: Fernando Martinez (ElevenLabs). Música, sonidos y efectos hechos en código.
 - **Miniatura:** `Miniatura_cleopatra-iphone-short.jpg`.
-- **Contenido con IA:** las imágenes se hicieron con IA; márcalo al subir si la plataforma lo pide.
+- **Contenido con IA:** las imágenes se hicieron con IA; márcalo siempre al subir ("contenido generado con IA").
 
-## Título (YouTube / Facebook)
-Cleopatra, más cerca del iPhone 😮
+## YouTube Shorts
+**Título:** Cleopatra vivió más cerca del iPhone 📱
 
-## Descripción
-Cleopatra vivió más cerca de nuestra época que de la construcción de las pirámides. El tiempo es más largo de lo que crees 🤯
+**Descripción:**
+```
+Cleopatra vivió más cerca de nuestra época que de la construcción de las pirámides de Egipto. El tiempo es más largo de lo que crees.
+¿Qué dato de historia te voló la cabeza? 👇
 
-Fuentes: Cleopatra (Wikipedia), Great Pyramid of Giza (Wikipedia), Woolly mammoth: Wrangel Island (Wikipedia), iPhone (1st generation) (Wikipedia).
+Fuentes: Cleopatra, Gran Pirámide de Guiza, Mamut lanudo (isla Wrangel), iPhone (Wikipedia).
+#shorts #historia #cleopatra #datoscuriosos #brainsnack
+```
 
-#historia #cleopatra #egipto #datoscuriosos #brainsnack #shorts
+## TikTok
+```
+Cleopatra vivió más cerca del iPhone que de las pirámides 😮 ¿Lo sabías? #historia #cleopatra #egipto #datoscuriosos #brainsnack
+```
 
-## TikTok (texto corto)
-Cleopatra vivió más cerca del iPhone que de las pirámides 😮 #historia #datoscuriosos #brainsnack #fyp
+## Facebook
+```
+Cleopatra está más cerca del iPhone que de las pirámides 😮 ¿Lo sabías? #historia #datoscuriosos
+```
 
 ## Comentario para fijar
 ¿Lo sabías? 👇

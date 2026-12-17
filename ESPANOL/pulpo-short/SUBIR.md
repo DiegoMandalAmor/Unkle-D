@@ -5,18 +5,27 @@
 - **Hora sugerida:** 6–8 p. m. de tu zona horaria. Es una regla general hasta que haya datos; después usa la hora pico de YouTube Studio → Público.
 - **Contenido con IA:** las imágenes y 2 clips se hicieron con IA. Al subir, marca "contenido alterado o sintético" si YouTube/TikTok lo pide.
 
-## Título (YouTube / Facebook)
-El pulpo tiene 3 corazones… y uno se APAGA 🐙
+## YouTube Shorts
+**Título:** El pulpo tiene 3 corazones… y uno se APAGA 🐙
 
-## Descripción
-Tres corazones, sangre azul y brazos que piensan casi solos: el pulpo parece de otro planeta. ¿Cuál de los tres datos no sabías? 🤯
+**Descripción:**
+```
+Datos curiosos del pulpo: tiene 3 corazones, sangre azul y brazos que piensan casi solos.
+¿Cuál de los tres no sabías? 👇
 
 Fuentes: Smithsonian Magazine, Live Science.
+#shorts #pulpo #animales #datoscuriosos #brainsnack
+```
 
-#pulpo #animales #ciencia #datoscuriosos #brainsnack #shorts
+## TikTok
+```
+El pulpo tiene 3 corazones y sangre AZUL 🐙 ¿Cuál de los 3 datos no sabías? #pulpo #animales #datoscuriosos #ciencia #brainsnack
+```
 
-## TikTok (texto corto)
-El pulpo tiene 3 corazones 🐙❤️❤️💔 y sangre AZUL 🤯 #pulpo #animales #ciencia #datoscuriosos #brainsnack #fyp
+## Facebook
+```
+3 corazones, sangre azul y brazos que piensan 🐙 ¿Cuál no sabías? #animales #datoscuriosos
+```
 
 ## Comentario para fijar
 ¿Qué superpoder del pulpo te quedarías? 🐙

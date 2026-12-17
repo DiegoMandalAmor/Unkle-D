@@ -2,20 +2,29 @@
 
 - **Video:** `final.mp4` (33.6 s, 1080×1920, −14 LUFS). Voz: Fernando Martinez (ElevenLabs). Música, sonidos y efectos hechos en código.
 - **Miniatura:** `Miniatura_tiburones-arboles-short.jpg`.
-- **Contenido con IA:** las imágenes se hicieron con IA; márcalo al subir si la plataforma lo pide.
+- **Contenido con IA:** las imágenes se hicieron con IA; márcalo siempre al subir ("contenido generado con IA").
 
-## Título (YouTube / Facebook)
-Los tiburones son más viejos que los árboles 🦈
+## YouTube Shorts
+**Título:** Los tiburones son más VIEJOS que los árboles 🦈
 
-## Descripción
-Los tiburones ya nadaban en el mar millones de años antes de que existiera el primer árbol. ¿Lo sabías? 🦈
+**Descripción:**
+```
+Los tiburones existen desde hace unos 450 millones de años; los primeros árboles, unos 385. Sobrevivieron a 4 extinciones masivas.
+¿Lo sabías? Sí o No 👇
 
-Fuentes: Shark: evolution (Wikipedia), Wattieza, early tree (Wikipedia), Greenland shark (Wikipedia).
+Fuentes: Shark evolution, Wattieza, Greenland shark (Wikipedia).
+#shorts #tiburones #animales #datoscuriosos #brainsnack
+```
 
-#tiburones #animales #naturaleza #datoscuriosos #brainsnack #shorts
+## TikTok
+```
+Los tiburones son más viejos que los árboles 🦈🌳 ¿Lo sabías? #tiburones #animales #datoscuriosos #naturaleza #brainsnack
+```
 
-## TikTok (texto corto)
-Los tiburones son más viejos que los árboles 🦈🌳 #animales #datoscuriosos #brainsnack #fyp
+## Facebook
+```
+Los tiburones ya existían antes que los árboles 🦈 ¿Lo sabías? #animales #datoscuriosos
+```
 
 ## Comentario para fijar
 ¿Lo sabías? Sí o no 👇

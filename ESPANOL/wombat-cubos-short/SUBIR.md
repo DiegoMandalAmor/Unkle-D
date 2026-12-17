@@ -2,20 +2,29 @@
 
 - **Video:** `final.mp4` (34.4 s, 1080×1920, −14 LUFS). Voz: Fernando Martinez (ElevenLabs). Música, sonidos y efectos hechos en código.
 - **Miniatura:** `Miniatura_wombat-cubos-short.jpg`.
-- **Contenido con IA:** las imágenes se hicieron con IA; márcalo al subir si la plataforma lo pide.
+- **Contenido con IA:** las imágenes se hicieron con IA; márcalo siempre al subir ("contenido generado con IA").
 
-## Título (YouTube / Facebook)
-Este animal hace caca en cubos 💩
+## YouTube Shorts
+**Título:** Este animal hace caca en CUBOS 💩
 
-## Descripción
-El wombat hace caca en forma de cubo, y la ciencia tardó años en saber por qué. ¿Lo sabías? 🤯
+**Descripción:**
+```
+El wombat hace caca en forma de cubo, y la ciencia tardó años en descubrir por qué. Ganó hasta un premio Ig Nobel.
+¿Lo sabías? Sí o No 👇
 
-Fuentes: Wombat (Wikipedia), Ig Nobel Prize 2019 (Wikipedia), Yang et al. 2021, Soft Matter: How do wombats make cubed poo?.
+Fuentes: Wombat, Ig Nobel 2019 (Wikipedia), Yang et al. 2021 (Soft Matter).
+#shorts #wombat #animales #datoscuriosos #brainsnack
+```
 
-#wombat #animales #datoscuriosos #ciencia #brainsnack #shorts
+## TikTok
+```
+El wombat hace caca en forma de cubo 💩 ¿Lo sabías? #wombat #animales #datoscuriosos #animalesraros #brainsnack
+```
 
-## TikTok (texto corto)
-Este animal hace caca en forma de cubo 💩🧊 #animales #datoscuriosos #brainsnack #fyp
+## Facebook
+```
+Este animal hace caca en cubos 💩 ¿Lo sabías? #animales #datoscuriosos
+```
 
 ## Comentario para fijar
 ¿Sabías esto? Sí o no 👇

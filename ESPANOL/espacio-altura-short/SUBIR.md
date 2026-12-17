@@ -6,18 +6,27 @@
 - **Contenido con IA:** las imágenes se hicieron con IA. Al subir, marca "contenido alterado o sintético" si YouTube/TikTok lo pide.
 - **Prueba del formato de 29 s:** compara su % visto con los de 60 s.
 
-## Título (YouTube / Facebook)
-En el espacio CRECES 5 cm 🚀
+## YouTube Shorts
+**Título:** En el espacio CRECES 5 cm 🚀
 
-## Descripción
-Los astronautas regresan hasta 5 cm más altos… pero dura muy poco. ¿Te irías al espacio para crecer? 🤯
+**Descripción:**
+```
+¿Por qué los astronautas crecen en el espacio? Sin gravedad la columna se estira hasta 5 cm… y al volver a la Tierra los pierden.
+¿Te irías al espacio para crecer? 👇
 
 Fuentes: Scientific American, Space.com, Popular Science.
+#shorts #espacio #astronautas #datoscuriosos #brainsnack
+```
 
-#espacio #astronautas #ciencia #datoscuriosos #brainsnack #shorts
+## TikTok
+```
+Los astronautas crecen 5 cm en el espacio 🚀 ¿Te irías para crecer? #espacio #astronautas #datoscuriosos #ciencia #brainsnack
+```
 
-## TikTok (texto corto)
-En el espacio creces 5 cm 🚀📏 …y luego los pierdes 😭 #espacio #astronautas #ciencia #datoscuriosos #brainsnack #fyp
+## Facebook
+```
+En el espacio creces 5 cm 🚀 ¿Te irías? #espacio #datoscuriosos
+```
 
 ## Comentario para fijar
 ¿Cuántos centímetros te gustaría crecer? 📏

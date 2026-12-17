@@ -2,20 +2,29 @@
 
 - **Video:** `final.mp4` (30.9 s, 1080×1920, −14 LUFS). Voz: Fernando Martinez (ElevenLabs). Música, sonidos y efectos hechos en código.
 - **Miniatura:** `Miniatura_venus-dia-short.jpg`.
-- **Contenido con IA:** las imágenes se hicieron con IA; márcalo al subir si la plataforma lo pide.
+- **Contenido con IA:** las imágenes se hicieron con IA; márcalo siempre al subir ("contenido generado con IA").
 
-## Título (YouTube / Facebook)
-En Venus un día dura más que un año 🪐
+## YouTube Shorts
+**Título:** En Venus un día dura más que un AÑO 🪐
 
-## Descripción
-En Venus una vuelta sobre sí mismo tarda más que una vuelta al Sol. Y eso no es lo más raro. 🪐
+**Descripción:**
+```
+En Venus, girar sobre sí mismo tarda 243 días y dar la vuelta al Sol, 225. Y ese no es el dato más raro de Venus.
+¿Vivirías en Venus? 👇
 
-Fuentes: Venus (Wikipedia), NASA: Venus facts.
+Fuentes: Venus (Wikipedia), NASA Venus facts.
+#shorts #venus #espacio #datoscuriosos #brainsnack
+```
 
-#venus #espacio #astronomia #datoscuriosos #brainsnack #shorts
+## TikTok
+```
+En Venus un día dura más que un año 🪐 ¿Vivirías ahí? #venus #espacio #astronomia #datoscuriosos #brainsnack
+```
 
-## TikTok (texto corto)
-En Venus un día dura más que un año 🪐 #espacio #datoscuriosos #brainsnack #fyp
+## Facebook
+```
+En Venus un día dura más que un año 🪐 ¿Vivirías ahí? #espacio #datoscuriosos
+```
 
 ## Comentario para fijar
 ¿Vivirías en Venus? 👇
