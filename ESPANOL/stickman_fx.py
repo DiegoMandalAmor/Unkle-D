@@ -77,7 +77,7 @@ def bump(t0, dur):  # 1 at t0, linearly down to 0 after dur
 
 
 punch = "+".join(f"0.09*{bump(at(s, w), 0.35)}" for s, w in fx.get("punch", [])) or "0"
-shake = "+".join(f"9*{bump(at(s, a), du)}" for s, a, du in fx.get("shake", [])) or "0"  # 9 px: user found 16 px too much (2026-12-14)
+shake = "+".join(f"12*{bump(at(s, a), du)}" for s, a, du in fx.get("shake", [])) or "0"  # 12 px: 16 was too much, 9 too calm (user, 2026-12-19)
 flash = "+".join(f"0.45*{bump(starts[s - 1], 0.14)}" for s in fx.get("flash", [])) or "0"
 z = f"(1.035+{punch})"  # small constant zoom leaves room to shake
 v = [f"[0:v]scale=w='2*trunc({W}*{z}/2)':h='2*trunc({H}*{z}/2)':eval=frame,"

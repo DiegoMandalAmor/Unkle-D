@@ -36,3 +36,7 @@ Con clave de Gemini API los pasos 1–5 serían un solo script (menos tokens de 
 - Kling no respeta "mantén al personaje centrado" cuando la cámara se aleja. Mejor subir los subtítulos de ese plano: `"caption_y": {"8": 0.2}` en `fx`.
 - Otras opciones nuevas en `fx`: `"hook_secs"` (cuánto dura el título amarillo, por defecto 2,8 s) y stickers con imagen (`"canal/stickman/zzz.png"`), con el tiempo puesto como palabra (`[8, "Así", 2.2, "...png", 55, 22]`).
 - Antes de armar, revisar que ningún sticker caiga sobre la cara de Nico (y = 55 a veces la tapa; usar 17 si Nico está abajo).
+
+## Nivel de efectos (decisión del usuario, 2026-12-19)
+- Por video: **2 sacudidas de 12 px**, **3 destellos** (2–3 si dura 20 s), **líneas de velocidad en 2 planos**, 3–4 zooms de golpe en palabras clave.
+- **Sin stickers de emoji** (se mantiene). Solo stickers de texto o imagen, centrados y lejos de la cara de Nico.
