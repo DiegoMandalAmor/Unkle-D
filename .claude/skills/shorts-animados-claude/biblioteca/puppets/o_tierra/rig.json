@@ -1,0 +1,258 @@
+{
+ "version": 2,
+ "name": "o_tierra",
+ "size": [
+  800,
+  800
+ ],
+ "feetY": 800,
+ "head": {
+  "center": [
+   400.0,
+   400.0
+  ],
+  "diameter": 800.0
+ },
+ "layers": {
+  "body": {
+   "file": "body.png",
+   "box": [
+    398,
+    796,
+    4,
+    4
+   ],
+   "pivot": [
+    400.0,
+    800
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    0,
+    0,
+    800,
+    800
+   ],
+   "pivot": [
+    400.0,
+    800
+   ]
+  }
+ },
+ "order": [
+  "body",
+  "head"
+ ],
+ "faces": {
+  "sobrado": {
+   "file": "faces/sobrado.png",
+   "size": [
+    800,
+    800
+   ],
+   "pivot": [
+    400.0,
+    800
+   ],
+   "center": [
+    400.0,
+    400.0
+   ],
+   "diameter": 800.0
+  },
+  "feliz": {
+   "file": "faces/feliz.png",
+   "size": [
+    800,
+    800
+   ],
+   "pivot": [
+    400.0,
+    800
+   ],
+   "center": [
+    400.0,
+    400.0
+   ],
+   "diameter": 800.0
+  },
+  "susto": {
+   "file": "faces/susto.png",
+   "size": [
+    800,
+    800
+   ],
+   "pivot": [
+    400.0,
+    800
+   ],
+   "center": [
+    400.0,
+    400.0
+   ],
+   "diameter": 800.0
+  },
+  "apretados": {
+   "file": "faces/apretados.png",
+   "size": [
+    800,
+    800
+   ],
+   "pivot": [
+    400.0,
+    800
+   ],
+   "center": [
+    400.0,
+    400.0
+   ],
+   "diameter": 800.0
+  },
+  "arriba": {
+   "file": "faces/arriba.png",
+   "size": [
+    800,
+    800
+   ],
+   "pivot": [
+    400.0,
+    800
+   ],
+   "center": [
+    400.0,
+    400.0
+   ],
+   "diameter": 800.0
+  },
+  "abajo": {
+   "file": "faces/abajo.png",
+   "size": [
+    800,
+    800
+   ],
+   "pivot": [
+    400.0,
+    800
+   ],
+   "center": [
+    400.0,
+    400.0
+   ],
+   "diameter": 800.0
+  },
+  "reojo": {
+   "file": "faces/reojo.png",
+   "size": [
+    800,
+    800
+   ],
+   "pivot": [
+    400.0,
+    800
+   ],
+   "center": [
+    400.0,
+    400.0
+   ],
+   "diameter": 800.0
+  },
+  "frena": {
+   "file": "faces/frena.png",
+   "size": [
+    800,
+    800
+   ],
+   "pivot": [
+    400.0,
+    800
+   ],
+   "center": [
+    400.0,
+    400.0
+   ],
+   "diameter": 800.0
+  },
+  "sudor": {
+   "file": "faces/sudor.png",
+   "size": [
+    800,
+    800
+   ],
+   "pivot": [
+    400.0,
+    800
+   ],
+   "center": [
+    400.0,
+    400.0
+   ],
+   "diameter": 800.0
+  },
+  "inflado": {
+   "file": "faces/inflado.png",
+   "size": [
+    800,
+    800
+   ],
+   "pivot": [
+    400.0,
+    800
+   ],
+   "center": [
+    400.0,
+    400.0
+   ],
+   "diameter": 800.0
+  },
+  "pedazos": {
+   "file": "faces/pedazos.png",
+   "size": [
+    800,
+    800
+   ],
+   "pivot": [
+    400.0,
+    800
+   ],
+   "center": [
+    400.0,
+    400.0
+   ],
+   "diameter": 800.0
+  },
+  "agarra": {
+   "file": "faces/agarra.png",
+   "size": [
+    800,
+    800
+   ],
+   "pivot": [
+    400.0,
+    800
+   ],
+   "center": [
+    400.0,
+    400.0
+   ],
+   "diameter": 800.0
+  },
+  "saluda": {
+   "file": "faces/saluda.png",
+   "size": [
+    800,
+    800
+   ],
+   "pivot": [
+    400.0,
+    800
+   ],
+   "center": [
+    400.0,
+    400.0
+   ],
+   "diameter": 800.0
+  }
+ }
+}

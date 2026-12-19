@@ -1,0 +1,210 @@
+{
+ "version": 2,
+ "name": "o_ab_fruit",
+ "size": [
+  500,
+  520
+ ],
+ "feetY": 520,
+ "head": {
+  "center": [
+   250.0,
+   260.0
+  ],
+  "diameter": 500.0
+ },
+ "layers": {
+  "body": {
+   "file": "body.png",
+   "box": [
+    248,
+    516,
+    4,
+    4
+   ],
+   "pivot": [
+    250.0,
+    520
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    0,
+    0,
+    500,
+    520
+   ],
+   "pivot": [
+    250.0,
+    520
+   ]
+  }
+ },
+ "order": [
+  "body",
+  "head"
+ ],
+ "faces": {
+  "palta_susto": {
+   "file": "faces/palta_susto.png",
+   "size": [
+    500,
+    520
+   ],
+   "pivot": [
+    250.0,
+    520
+   ],
+   "center": [
+    250.0,
+    260.0
+   ],
+   "diameter": 500.0
+  },
+  "arandano": {
+   "file": "faces/arandano.png",
+   "size": [
+    500,
+    520
+   ],
+   "pivot": [
+    250.0,
+    520
+   ],
+   "center": [
+    250.0,
+    260.0
+   ],
+   "diameter": 500.0
+  },
+  "arandano_susto": {
+   "file": "faces/arandano_susto.png",
+   "size": [
+    500,
+    520
+   ],
+   "pivot": [
+    250.0,
+    520
+   ],
+   "center": [
+    250.0,
+    260.0
+   ],
+   "diameter": 500.0
+  },
+  "manzana": {
+   "file": "faces/manzana.png",
+   "size": [
+    500,
+    520
+   ],
+   "pivot": [
+    250.0,
+    520
+   ],
+   "center": [
+    250.0,
+    260.0
+   ],
+   "diameter": 500.0
+  },
+  "manzana_susto": {
+   "file": "faces/manzana_susto.png",
+   "size": [
+    500,
+    520
+   ],
+   "pivot": [
+    250.0,
+    520
+   ],
+   "center": [
+    250.0,
+    260.0
+   ],
+   "diameter": 500.0
+  },
+  "cereza": {
+   "file": "faces/cereza.png",
+   "size": [
+    500,
+    520
+   ],
+   "pivot": [
+    250.0,
+    520
+   ],
+   "center": [
+    250.0,
+    260.0
+   ],
+   "diameter": 500.0
+  },
+  "cereza_susto": {
+   "file": "faces/cereza_susto.png",
+   "size": [
+    500,
+    520
+   ],
+   "pivot": [
+    250.0,
+    520
+   ],
+   "center": [
+    250.0,
+    260.0
+   ],
+   "diameter": 500.0
+  },
+  "almendra": {
+   "file": "faces/almendra.png",
+   "size": [
+    500,
+    520
+   ],
+   "pivot": [
+    250.0,
+    520
+   ],
+   "center": [
+    250.0,
+    260.0
+   ],
+   "diameter": 500.0
+  },
+  "almendra_susto": {
+   "file": "faces/almendra_susto.png",
+   "size": [
+    500,
+    520
+   ],
+   "pivot": [
+    250.0,
+    520
+   ],
+   "center": [
+    250.0,
+    260.0
+   ],
+   "diameter": 500.0
+  },
+  "poof": {
+   "file": "faces/poof.png",
+   "size": [
+    500,
+    520
+   ],
+   "pivot": [
+    250.0,
+    520
+   ],
+   "center": [
+    250.0,
+    260.0
+   ],
+   "diameter": 500.0
+  }
+ }
+}

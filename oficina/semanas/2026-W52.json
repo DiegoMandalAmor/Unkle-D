@@ -1,0 +1,1186 @@
+{
+ "semana": "2026-W52",
+ "videos": [
+  {
+   "slug": "flamencos-grises-short",
+   "prefix": "f",
+   "titulo": "Los flamencos nacen GRISES 🦩",
+   "gancho": "¡NACEN|GRISES!",
+   "miniatura": [
+    "¡NACEN",
+    "GRISES!"
+   ],
+   "musica": [
+    64,
+    100,
+    "sea"
+   ],
+   "descripcion": "¿Por qué los flamencos son rosas? No nacen así: nacen grises y su color sale de lo que comen.\n¿Lo sabías? Sí o No 👇",
+   "hashtags": "#shorts #flamencos #animales #datoscuriosos #brainsnack",
+   "tiktok": "Los flamencos nacen grises y se vuelven rosas por lo que comen 🦩 ¿Lo sabías? #flamencos #animales #datoscuriosos #naturaleza #brainsnack",
+   "facebook": "Los flamencos nacen grises 🦩 ¿Lo sabías? #animales #datoscuriosos",
+   "comentario": "¿Lo sabías? Sí o no 👇",
+   "fuentes": [
+    "[Flamingo (Wikipedia)](https://en.wikipedia.org/wiki/Flamingo)",
+    "[Crop milk (Wikipedia)](https://en.wikipedia.org/wiki/Crop_milk)",
+    "[Why are flamingos pink? (Smithsonian National Zoo)](https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts)"
+   ],
+   "kling": [
+    1
+   ],
+   "lineas": [
+    [
+     "Los flamencos no nacen rosas… nacen grises.",
+     "THE PLACE: a shallow sunny salt lagoon with pink adult flamingos standing in the water.\n\nFRAME: medium shot.\n\nMOMENT: Nico stands knee-deep in the water holding a fluffy GREY flamingo chick in both gloves, staring at it with huge shocked eyes and mouth closed; the pink flamingos behind look at him.",
+     ""
+    ],
+    [
+     "Su color sale de lo que comen: algas y camarones diminutos.",
+     "THE PLACE: close to the surface of the lagoon water, full of tiny pink shrimp and green-orange algae.\n\nFRAME: close medium shot.\n\nMOMENT: Nico bends over the water with a big magnifying glass, amazed, looking at the tiny pink shrimp; a flamingo beak dips into the water next to him.",
+     ""
+    ],
+    [
+     "Tienen pigmentos naranjas, parecidos a los de la zanahoria.",
+     "THE PLACE: the lagoon shore.\n\nFRAME: medium shot.\n\nMOMENT: Nico holds up a big orange carrot next to a pink flamingo, comparing the colors with a curious raised eyebrow; the flamingo looks at the carrot.",
+     ""
+    ],
+    [
+     "Tardan unos tres años en volverse rosas.",
+     "THE PLACE: the lagoon, three flamingos in a row from left to right: a grey chick, a pale whitish young flamingo, a bright pink adult.\n\nFRAME: wide shot.\n\nMOMENT: Nico walks along the row pointing at each one, impressed; a big cartoon calendar with pages flying floats above them.",
+     ""
+    ],
+    [
+     "Si dejan de comerlos… se destiñen.",
+     "THE PLACE: the lagoon shore, cloudy.\n\nFRAME: medium shot.\n\nMOMENT: a pale white sad flamingo stands with droopy neck; Nico, worried, holds a bucket of pink paint and a brush, ready to repaint it.",
+     ""
+    ],
+    [
+     "Y lo más raro: los papás alimentan a la cría con una leche roja que sale de su garganta.",
+     "THE PLACE: a mud nest on the lagoon.\n\nFRAME: close medium shot.\n\nMOMENT: a flamingo parent bends down feeding its grey chick beak-to-beak with a bright red liquid; Nico next to them looks disgusted and amazed, one glove over his mouth.",
+     ""
+    ],
+    [
+     "Tanto que, mientras crían, los papás se quedan casi blancos.",
+     "THE PLACE: the mud nest.\n\nFRAME: medium shot.\n\nMOMENT: two very pale, almost white flamingo parents stand around a happy chick; Nico holds a pink color sample card next to one of them, jaw dropped.",
+     ""
+    ],
+    [
+     "O sea: un flamenco es literalmente lo que come.",
+     "THE PLACE: Nico's kitchen.\n\nFRAME: medium shot.\n\nMOMENT: Nico holds a half-eaten carrot and looks at his own arm, which has turned slightly orange, with a horrified funny face.",
+     ""
+    ]
+   ],
+   "fx": {
+    "punch": [
+     [
+      1,
+      "grises"
+     ],
+     [
+      6,
+      "roja"
+     ],
+     [
+      8,
+      "come"
+     ]
+    ],
+    "shake": [
+     [
+      6,
+      1.0,
+      0.6
+     ]
+    ],
+    "flash": [
+     1,
+     6
+    ],
+    "sticker": [
+     [
+      4,
+      "tres",
+      1.8,
+      "3 AÑOS",
+      50,
+      17
+     ]
+    ]
+   },
+   "sfx": {
+    "1": [
+     [
+      0.3,
+      "boing"
+     ],
+     [
+      1.6,
+      "pop"
+     ]
+    ],
+    "2": [
+     [
+      0.4,
+      "whoosh"
+     ]
+    ],
+    "3": [
+     [
+      0.4,
+      "pop"
+     ]
+    ],
+    "4": [
+     [
+      0.3,
+      "tick"
+     ]
+    ],
+    "5": [
+     [
+      0.4,
+      "pop_hi"
+     ]
+    ],
+    "6": [
+     [
+      0.3,
+      "whoosh"
+     ],
+     [
+      1.5,
+      "pop"
+     ]
+    ],
+    "7": [
+     [
+      0.4,
+      "ding"
+     ]
+    ],
+    "8": [
+     [
+      0.5,
+      "pop"
+     ],
+     [
+      2.0,
+      "boing"
+     ]
+    ]
+   }
+  },
+  {
+   "slug": "estomago-moco-short",
+   "prefix": "g",
+   "titulo": "Tu estómago podría DIGERIRSE solo 🤢",
+   "gancho": "¡TU ESTÓMAGO|SE COME SOLO!",
+   "miniatura": [
+    "¡SE COME",
+    "SOLO!"
+   ],
+   "musica": [
+    62,
+    104,
+    "lab"
+   ],
+   "descripcion": "¿Por qué el estómago no se digiere a sí mismo? Su ácido deshace carne… y lo salva una capa de moco.\n¿Lo sabías? Sí o No 👇",
+   "hashtags": "#shorts #cuerpohumano #estomago #datoscuriosos #brainsnack",
+   "tiktok": "Tu estómago se comería a sí mismo si no fuera por el moco 🤢 ¿Lo sabías? #cuerpohumano #estomago #datoscuriosos #ciencia #brainsnack",
+   "facebook": "Tu estómago se comería a sí mismo sin su moco 🤢 ¿Lo sabías? #cuerpohumano #datoscuriosos",
+   "comentario": "¿Sabías esto? Sí o no 👇",
+   "fuentes": [
+    "[Gastric acid (Wikipedia)](https://en.wikipedia.org/wiki/Gastric_acid)",
+    "[Gastric mucosa (Wikipedia)](https://en.wikipedia.org/wiki/Gastric_mucosa)",
+    "[Barry Marshall (Wikipedia)](https://en.wikipedia.org/wiki/Barry_Marshall)"
+   ],
+   "kling": [
+    1
+   ],
+   "lineas": [
+    [
+     "Tu estómago tiene un ácido tan fuerte que podría comerse a sí mismo.",
+     "THE PLACE: a bright cartoon bathroom.\n\nFRAME: medium shot.\n\nMOMENT: Nico looks down at his own belly in shock, mouth closed; a cartoon x-ray view on his hoodie shows his stomach full of bubbling green acid.",
+     ""
+    ],
+    [
+     "Ese ácido deshace la carne que comes… y tu estómago también es carne.",
+     "THE PLACE: a cartoon science lab.\n\nFRAME: medium shot.\n\nMOMENT: a cartoon steak fizzles and melts inside a big glass beaker of green acid; Nico looks from the beaker to his own belly, sweating nervously.",
+     ""
+    ],
+    [
+     "¿Por qué no se digiere? Por una capa de moco.",
+     "THE PLACE: a cartoon cut-away of the stomach wall, pink tissue covered by a thick shiny layer of clear-green slime.\n\nFRAME: close shot.\n\nMOMENT: Nico, tiny, pokes the slime layer with one glove; it wobbles like jelly; he looks surprised.",
+     ""
+    ],
+    [
+     "Ese moco lo cubre todo por dentro, como un impermeable.",
+     "THE PLACE: inside a giant cartoon stomach, green acid drops falling like rain.\n\nFRAME: medium shot.\n\nMOMENT: Nico in a yellow raincoat stands calmly on the slimy floor while acid rain bounces off the slime layer around him; relaxed smile.",
+     ""
+    ],
+    [
+     "Y las células de la pared se cambian cada pocos días.",
+     "THE PLACE: inside the cartoon stomach.\n\nFRAME: medium shot.\n\nMOMENT: Nico with a builder helmet replaces old grey wall tiles with fresh pink ones, a stack of new tiles next to him, busy and focused.",
+     ""
+    ],
+    [
+     "Si esa protección falla, aparece una úlcera, casi siempre por culpa de una bacteria.",
+     "THE PLACE: inside the cartoon stomach.\n\nFRAME: close medium shot.\n\nMOMENT: a small red sore on the stomach wall; a cute but mischievous green spiral-shaped bacterium with a tiny tail grins next to it; Nico holds a giant bandage, wincing.",
+     ""
+    ],
+    [
+     "Un médico se bebió un vaso lleno de ellas para demostrarlo…",
+     "THE PLACE: a 1980s cartoon hospital lab.\n\nFRAME: medium shot.\n\nMOMENT: a generic cartoon stickman doctor in a white coat drinks a glass of murky green liquid; Nico next to him is horrified, both gloves on his cheeks.",
+     ""
+    ],
+    [
+     "y ganó el Premio Nobel. Gracias, moco.",
+     "THE PLACE: a stage with a spotlight and golden curtains.\n\nFRAME: medium shot.\n\nMOMENT: Nico proudly hangs a big gold medal around a cute smiling blob of green slime with tiny eyes; confetti falls.",
+     ""
+    ]
+   ],
+   "fx": {
+    "punch": [
+     [
+      1,
+      "comerse"
+     ],
+     [
+      3,
+      "moco"
+     ],
+     [
+      8,
+      "Nobel"
+     ]
+    ],
+    "shake": [
+     [
+      2,
+      1.0,
+      0.6
+     ]
+    ],
+    "flash": [
+     1,
+     8
+    ],
+    "sticker": [
+     [
+      8,
+      "Nobel",
+      1.8,
+      "PREMIO NOBEL",
+      50,
+      17
+     ]
+    ]
+   },
+   "sfx": {
+    "1": [
+     [
+      0.3,
+      "boing"
+     ],
+     [
+      1.6,
+      "pop"
+     ]
+    ],
+    "2": [
+     [
+      0.4,
+      "whoosh"
+     ]
+    ],
+    "3": [
+     [
+      0.4,
+      "pop"
+     ]
+    ],
+    "4": [
+     [
+      0.3,
+      "tick"
+     ]
+    ],
+    "5": [
+     [
+      0.4,
+      "pop_hi"
+     ]
+    ],
+    "6": [
+     [
+      0.3,
+      "whoosh"
+     ],
+     [
+      1.5,
+      "pop"
+     ]
+    ],
+    "7": [
+     [
+      0.4,
+      "ding"
+     ]
+    ],
+    "8": [
+     [
+      0.5,
+      "pop"
+     ],
+     [
+      2.0,
+      "boing"
+     ]
+    ]
+   }
+  },
+  {
+   "slug": "vacas-amigas-short",
+   "prefix": "b",
+   "titulo": "Las vacas tienen MEJOR AMIGA 🐄",
+   "gancho": "¡TIENEN|MEJOR AMIGA!",
+   "miniatura": [
+    "¡MEJOR",
+    "AMIGA!"
+   ],
+   "musica": [
+    65,
+    96,
+    "sea"
+   ],
+   "descripcion": "¿Las vacas tienen amigas? Sí: un estudio midió su corazón y se calman junto a su mejor amiga.\nEtiqueta a tu mejor amiga 👇",
+   "hashtags": "#shorts #vacas #animales #datoscuriosos #brainsnack",
+   "tiktok": "Las vacas tienen mejor amiga y se estresan sin ella 🐄 Etiqueta a la tuya 👇 #vacas #animales #datoscuriosos #animalestiernos #brainsnack",
+   "facebook": "Las vacas tienen mejor amiga 🐄 Etiqueta a la tuya 👇 #animales #datoscuriosos",
+   "comentario": "Etiqueta a tu mejor amiga 👇",
+   "fuentes": [
+    "[Cattle: behaviour (Wikipedia)](https://en.wikipedia.org/wiki/Cattle#Behavior)",
+    "[McLennan, University of Northampton: cows and preferred partners (Interesting Engineering)](https://interestingengineering.com/culture/cows-need-a-best-friend-too)"
+   ],
+   "kling": [
+    1
+   ],
+   "lineas": [
+    [
+     "Las vacas tienen mejor amiga.",
+     "THE PLACE: a sunny green farm field with a red barn.\n\nFRAME: medium shot.\n\nMOMENT: two cute cartoon cows stand side by side with their heads touching, a small pink heart floating above them; Nico peeks over the fence with huge surprised eyes, mouth closed.",
+     ""
+    ],
+    [
+     "Pasan el día juntas, comen juntas y se lamen la cabeza.",
+     "THE PLACE: the farm field.\n\nFRAME: medium shot.\n\nMOMENT: one cartoon cow gently licks the other's head while they graze together; Nico sits on the fence smiling tenderly.",
+     ""
+    ],
+    [
+     "Una científica quiso comprobarlo y les midió el corazón.",
+     "THE PLACE: a clean barn.\n\nFRAME: medium shot.\n\nMOMENT: a generic cartoon stickwoman scientist with a clipboard checks a heart monitor strapped to a calm cow; Nico holds the monitor screen, curious.",
+     ""
+    ],
+    [
+     "Junto a una vaca desconocida, su corazón se aceleraba.",
+     "THE PLACE: a barn pen.\n\nFRAME: medium shot.\n\nMOMENT: a nervous sweating cartoon cow stands next to a stranger cow; the heart monitor shows a fast jagged red line; Nico bites his glove, nervous.",
+     ""
+    ],
+    [
+     "Junto a su mejor amiga, se calmaba.",
+     "THE PLACE: the same barn pen, warm light.\n\nFRAME: medium shot.\n\nMOMENT: the cow rests relaxed next to its best friend cow, eyes half closed; the heart monitor shows a slow calm green line; Nico sighs with relief, hand on his chest.",
+     ""
+    ],
+    [
+     "Igual que nosotros: con una amiga al lado, todo asusta menos.",
+     "THE PLACE: a dark scary cartoon forest path at dusk.\n\nFRAME: medium shot.\n\nMOMENT: Nico walks bravely arm in arm with a cartoon cow, both looking a bit scared but calm together; spooky eyes in the bushes.",
+     ""
+    ],
+    [
+     "Y no se hacen amigas de cualquiera: eligen a una.",
+     "THE PLACE: the farm field with a group of cows.\n\nFRAME: wide medium shot.\n\nMOMENT: one cow walks past several other cows straight towards one particular cow waiting with a flower in its mouth; Nico points at them, amazed.",
+     ""
+    ],
+    [
+     "Así que ya sabes… etiqueta a tu vaca favorita.",
+     "THE PLACE: the farm field at golden hour.\n\nFRAME: medium shot.\n\nMOMENT: Nico takes a selfie with his phone, cheek to cheek with a happy cartoon cow; both smile, Nico winks.",
+     ""
+    ]
+   ],
+   "fx": {
+    "punch": [
+     [
+      1,
+      "amiga"
+     ],
+     [
+      4,
+      "aceleraba"
+     ],
+     [
+      8,
+      "etiqueta"
+     ]
+    ],
+    "shake": [
+     [
+      4,
+      0.8,
+      0.6
+     ]
+    ],
+    "flash": [
+     1,
+     8
+    ],
+    "sticker": [
+     [
+      5,
+      "calmaba",
+      1.8,
+      "CALMA",
+      50,
+      17
+     ]
+    ]
+   },
+   "sfx": {
+    "1": [
+     [
+      0.3,
+      "boing"
+     ],
+     [
+      1.6,
+      "pop"
+     ]
+    ],
+    "2": [
+     [
+      0.4,
+      "whoosh"
+     ]
+    ],
+    "3": [
+     [
+      0.4,
+      "pop"
+     ]
+    ],
+    "4": [
+     [
+      0.3,
+      "tick"
+     ]
+    ],
+    "5": [
+     [
+      0.4,
+      "pop_hi"
+     ]
+    ],
+    "6": [
+     [
+      0.3,
+      "whoosh"
+     ],
+     [
+      1.5,
+      "pop"
+     ]
+    ],
+    "7": [
+     [
+      0.4,
+      "ding"
+     ]
+    ],
+    "8": [
+     [
+      0.5,
+      "pop"
+     ],
+     [
+      2.0,
+      "boing"
+     ]
+    ]
+   }
+  },
+  {
+   "slug": "luna-desaparece-short",
+   "prefix": "l",
+   "titulo": "¿Y si la Luna DESAPARECIERA? 🌑",
+   "gancho": "¿Y SI LA LUNA|DESAPARECE?",
+   "miniatura": [
+    "¿Y SI LA LUNA",
+    "DESAPARECE?"
+   ],
+   "musica": [
+    60,
+    100,
+    "lab"
+   ],
+   "descripcion": "¿Qué pasaría si la Luna desapareciera? Las mareas, las noches y hasta las estaciones cambiarían.\n¿Qué echarías más de menos? 👇",
+   "hashtags": "#shorts #quepasariasi #luna #espacio #brainsnack",
+   "tiktok": "¿Qué pasaría si la Luna desapareciera? 🌑 ¿Qué echarías de menos? #quepasariasi #luna #espacio #datoscuriosos #brainsnack",
+   "facebook": "¿Y si la Luna desapareciera esta noche? 🌑 #quepasariasi #espacio",
+   "comentario": "¿Qué echarías más de menos? 👇",
+   "fuentes": [
+    "[Moon (Wikipedia)](https://en.wikipedia.org/wiki/Moon)",
+    "[What would happen if the moon disappeared? (Popular Science)](https://www.popsci.com/what-would-happen-if-moon-suddenly-disappeared)",
+    "[What if the Moon disappeared tomorrow? (Astronomy)](https://www.astronomy.com/science/what-if-the-moon-disappeared-tomorrow-2/)"
+   ],
+   "kling": [
+    1,
+    8
+   ],
+   "lineas": [
+    [
+     "¿Y si esta noche la Luna desapareciera?",
+     "THE PLACE: a grassy hill at night under a starry sky with a big bright full Moon.\n\nFRAME: medium shot from behind and to the side.\n\nMOMENT: Nico sits on the hill looking up at the Moon, which is starting to vanish with a cartoon 'poof' cloud; Nico's eyes are huge, mouth closed.",
+     ""
+    ],
+    [
+     "Lo primero: las noches serían mucho más oscuras.",
+     "THE PLACE: the same hill, now pitch dark, only stars.\n\nFRAME: medium shot.\n\nMOMENT: Nico holds a small flashlight, its beam the only light, looking around nervously in the darkness.",
+     ""
+    ],
+    [
+     "Las mareas bajarían a un tercio de lo que son hoy.",
+     "THE PLACE: a beach at night.\n\nFRAME: wide shot.\n\nMOMENT: Nico stands next to a tall tide-measuring pole; the water line is far below the old wet mark; he points at the old mark, surprised.",
+     ""
+    ],
+    [
+     "Y muchos animales que se guían por la Luna se perderían.",
+     "THE PLACE: a sandy beach at night.\n\nFRAME: medium shot.\n\nMOMENT: tiny baby sea turtles walk in confused circles on the sand; Nico kneels, gently pointing them toward the sea, worried.",
+     ""
+    ],
+    [
+     "Pero lo peor tardaría miles de años.",
+     "THE PLACE: space, the Earth seen from orbit.\n\nFRAME: wide shot.\n\nMOMENT: Nico floats in a little spacesuit next to the Earth, looking at a giant cartoon hourglass whose sand flows slowly.",
+     ""
+    ],
+    [
+     "La Luna mantiene estable la inclinación de la Tierra.",
+     "THE PLACE: space.\n\nFRAME: wide diagram-like shot.\n\nMOMENT: the Earth tilted on its axis with a dotted line through it; the Moon nearby connected to Earth by a glowing rope that holds it steady; Nico points at the rope like a teacher.",
+     ""
+    ],
+    [
+     "Sin ella, el eje se tambalearía y las estaciones se volverían locas.",
+     "THE PLACE: space.\n\nFRAME: wide shot.\n\nMOMENT: the Earth wobbles wildly like a spinning top, half covered in snow and half in desert; Nico clings to it with both gloves, dizzy.",
+     ""
+    ],
+    [
+     "Así que la próxima vez que veas la Luna… dale las gracias.",
+     "THE PLACE: the grassy hill at night, the full Moon back in the sky.\n\nFRAME: medium shot.\n\nMOMENT: Nico waves up at the smiling cartoon Moon with a grateful happy face; the Moon winks back.",
+     ""
+    ]
+   ],
+   "fx": {
+    "punch": [
+     [
+      1,
+      "Luna"
+     ],
+     [
+      3,
+      "tercio"
+     ],
+     [
+      7,
+      "locas"
+     ]
+    ],
+    "shake": [
+     [
+      7,
+      0.5,
+      0.8
+     ]
+    ],
+    "flash": [
+     1,
+     7
+    ],
+    "sticker": [
+     [
+      3,
+      "tercio",
+      1.8,
+      "1/3",
+      50,
+      17
+     ]
+    ]
+   },
+   "sfx": {
+    "1": [
+     [
+      0.3,
+      "boing"
+     ],
+     [
+      1.6,
+      "pop"
+     ]
+    ],
+    "2": [
+     [
+      0.4,
+      "whoosh"
+     ]
+    ],
+    "3": [
+     [
+      0.4,
+      "pop"
+     ]
+    ],
+    "4": [
+     [
+      0.3,
+      "tick"
+     ]
+    ],
+    "5": [
+     [
+      0.4,
+      "pop_hi"
+     ]
+    ],
+    "6": [
+     [
+      0.3,
+      "whoosh"
+     ],
+     [
+      1.5,
+      "pop"
+     ]
+    ],
+    "7": [
+     [
+      0.4,
+      "ding"
+     ]
+    ],
+    "8": [
+     [
+      0.5,
+      "pop"
+     ],
+     [
+      2.0,
+      "boing"
+     ]
+    ]
+   }
+  },
+  {
+   "slug": "nutrias-manos-short",
+   "prefix": "n",
+   "titulo": "Las nutrias duermen de la MANO 🦦",
+   "gancho": "¡DUERMEN|DE LA MANO!",
+   "miniatura": [
+    "¡DE LA",
+    "MANO!"
+   ],
+   "musica": [
+    66,
+    92,
+    "sea"
+   ],
+   "descripcion": "¿Por qué las nutrias marinas se toman de la mano? Para que la corriente no las separe mientras duermen.\nEtiqueta a quien te tomarías de la mano 👇",
+   "hashtags": "#shorts #nutrias #animales #datoscuriosos #brainsnack",
+   "tiktok": "Las nutrias marinas se toman de la mano para no separarse al dormir 🦦 #nutrias #animales #animalestiernos #datoscuriosos #brainsnack",
+   "facebook": "Las nutrias duermen de la mano 🦦 ¿A quién se la tomarías? #animales #datoscuriosos",
+   "comentario": "Etiqueta a quien te tomarías de la mano 👇",
+   "fuentes": [
+    "[Sea otter (Wikipedia)](https://en.wikipedia.org/wiki/Sea_otter)",
+    "[Sea otters hold hands while sleeping (Discover Magazine)](https://discovermagazine.com/planet-earth/sea-otters-hold-hands-while-sleeping-and-they-even-cuddle)"
+   ],
+   "kling": [
+    1,
+    8
+   ],
+   "lineas": [
+    [
+     "Las nutrias marinas duermen flotando… y a veces de la mano.",
+     "THE PLACE: a calm blue sea at sunset with kelp floating.\n\nFRAME: medium shot.\n\nMOMENT: two cute cartoon sea otters float on their backs holding paws, eyes closed, asleep; Nico floats nearby on an inflatable ring, looking at them with melted heart eyes, mouth closed.",
+     ""
+    ],
+    [
+     "Así la corriente no las separa mientras duermen.",
+     "THE PLACE: the sea with gentle current lines.\n\nFRAME: wide shot from above.\n\nMOMENT: a single sleeping otter drifts away alone, while the pair holding paws stays together; Nico reaches out to grab the lonely one.",
+     ""
+    ],
+    [
+     "Otras se enrollan en algas, como si fueran una cobija.",
+     "THE PLACE: a kelp forest at the sea surface.\n\nFRAME: medium shot.\n\nMOMENT: a sleeping otter wrapped in long green kelp like a blanket; Nico wraps himself in kelp too, copying it, happy.",
+     ""
+    ],
+    [
+     "Y se juntan en grupos de hasta cien: se llaman balsas.",
+     "THE PLACE: open sea, daytime.\n\nFRAME: wide shot.\n\nMOMENT: a big raft of dozens of sea otters floating together on their backs; Nico in the middle on his ring, amazed, counting with his fingers.",
+     ""
+    ],
+    [
+     "Tienen el pelaje más denso del mundo animal.",
+     "THE PLACE: close to an otter on the water.\n\nFRAME: close medium shot.\n\nMOMENT: Nico pets a sea otter's super thick fluffy fur, his glove sinking into it, delighted surprised face.",
+     ""
+    ],
+    [
+     "Y guardan su piedra favorita en un bolsillo de piel bajo el brazo.",
+     "THE PLACE: the sea surface.\n\nFRAME: close medium shot.\n\nMOMENT: an otter proudly pulls a round grey stone out of a loose skin pocket under its arm; Nico leans closer, curious.",
+     ""
+    ],
+    [
+     "La usan para abrir conchas… y no la sueltan nunca.",
+     "THE PLACE: the sea surface.\n\nFRAME: medium shot.\n\nMOMENT: an otter floating on its back smashes a clam on the stone resting on its belly; Nico tries the same with a stone on his belly, struggling, funny.",
+     ""
+    ],
+    [
+     "O sea, las nutrias tienen bolsillo, piedra favorita y alguien de la mano. Mejor que tú.",
+     "THE PLACE: the sea at night with stars.\n\nFRAME: medium shot.\n\nMOMENT: Nico floats alone on his ring looking a bit jealous at two otters sleeping hand in hand right next to him.",
+     ""
+    ]
+   ],
+   "fx": {
+    "punch": [
+     [
+      1,
+      "mano"
+     ],
+     [
+      5,
+      "denso"
+     ],
+     [
+      8,
+      "Mejor"
+     ]
+    ],
+    "shake": [
+     [
+      7,
+      1.0,
+      0.6
+     ]
+    ],
+    "flash": [
+     1,
+     6
+    ],
+    "sticker": [
+     [
+      4,
+      "cien",
+      1.8,
+      "100",
+      50,
+      17
+     ]
+    ]
+   },
+   "sfx": {
+    "1": [
+     [
+      0.3,
+      "boing"
+     ],
+     [
+      1.6,
+      "pop"
+     ]
+    ],
+    "2": [
+     [
+      0.4,
+      "whoosh"
+     ]
+    ],
+    "3": [
+     [
+      0.4,
+      "pop"
+     ]
+    ],
+    "4": [
+     [
+      0.3,
+      "tick"
+     ]
+    ],
+    "5": [
+     [
+      0.4,
+      "pop_hi"
+     ]
+    ],
+    "6": [
+     [
+      0.3,
+      "whoosh"
+     ],
+     [
+      1.5,
+      "pop"
+     ]
+    ],
+    "7": [
+     [
+      0.4,
+      "ding"
+     ]
+    ],
+    "8": [
+     [
+      0.5,
+      "pop"
+     ],
+     [
+      2.0,
+      "boing"
+     ]
+    ]
+   }
+  },
+  {
+   "slug": "hierro-clavo-short",
+   "prefix": "h",
+   "titulo": "Tu cuerpo tiene hierro para un CLAVO 🔩",
+   "gancho": "¡HIERRO PARA|UN CLAVO!",
+   "miniatura": [
+    "¡UN",
+    "CLAVO!"
+   ],
+   "musica": [
+    63,
+    104,
+    "lab"
+   ],
+   "descripcion": "¿Cuánto hierro tiene el cuerpo humano? Unos cuatro gramos: lo justo para un clavo pequeño.\n¿Lo sabías? Sí o No 👇",
+   "hashtags": "#shorts #cuerpohumano #hierro #datoscuriosos #brainsnack",
+   "tiktok": "Tu cuerpo tiene hierro para hacer un clavo 🔩 ¿Lo sabías? #cuerpohumano #hierro #datoscuriosos #ciencia #brainsnack",
+   "facebook": "Tu cuerpo tiene hierro para hacer un clavo 🔩 ¿Lo sabías? #cuerpohumano #datoscuriosos",
+   "comentario": "¿Lo sabías? Sí o no 👇",
+   "fuentes": [
+    "[Human iron metabolism (Wikipedia)](https://en.wikipedia.org/wiki/Human_iron_metabolism)",
+    "[Red blood cell (Wikipedia)](https://en.wikipedia.org/wiki/Red_blood_cell)"
+   ],
+   "kling": [
+    1
+   ],
+   "lineas": [
+    [
+     "Dentro de ti hay hierro suficiente para hacer un clavo.",
+     "THE PLACE: a cartoon blacksmith workshop with an anvil and glowing forge.\n\nFRAME: medium shot.\n\nMOMENT: Nico holds up a small shiny metal nail in front of his face, staring at it with huge shocked eyes, mouth closed; a cartoon x-ray of his body glows on a screen behind.",
+     ""
+    ],
+    [
+     "Son unos cuatro gramos.",
+     "THE PLACE: a cartoon kitchen counter.\n\nFRAME: close medium shot.\n\nMOMENT: a small digital kitchen scale shows a tiny pile of grey iron powder; Nico leans in with a magnifying glass, surprised by how little it is.",
+     "only '4 g' on the scale"
+    ],
+    [
+     "Y casi todo está en tu sangre.",
+     "THE PLACE: inside a cartoon blood vessel, red blood cells floating like red discs.\n\nFRAME: medium shot.\n\nMOMENT: Nico rides a red blood cell like a raft, holding on, amazed; each red cell has a tiny shiny iron star inside.",
+     ""
+    ],
+    [
+     "Cada glóbulo rojo usa ese hierro para cargar oxígeno.",
+     "THE PLACE: inside the blood vessel.\n\nFRAME: close medium shot.\n\nMOMENT: a red blood cell with cartoon arms carries blue oxygen bubbles like balloons; Nico high-fives it.",
+     ""
+    ],
+    [
+     "Tu cuerpo fabrica más de dos millones de glóbulos rojos por segundo.",
+     "THE PLACE: a cartoon factory inside a bone, conveyor belts.\n\nFRAME: wide medium shot.\n\nMOMENT: red blood cells pour off a fast conveyor belt; Nico in a worker cap tries to keep up, overwhelmed, stopwatch in hand.",
+     ""
+    ],
+    [
+     "Si te falta hierro, te cansas y te pones pálido.",
+     "THE PLACE: Nico's bedroom.\n\nFRAME: medium shot.\n\nMOMENT: a very pale, tired Nico slumps on his desk, droopy eyes, a low-battery icon floating above his head.",
+     ""
+    ],
+    [
+     "Por eso existen las lentejas y las espinacas.",
+     "THE PLACE: a cartoon dining table.\n\nFRAME: medium shot.\n\nMOMENT: Nico eats a big bowl of lentils with spinach, flexing one arm with a strong proud face, cheeks full.",
+     ""
+    ],
+    [
+     "Así que, técnicamente… eres un poquito de ferretería.",
+     "THE PLACE: a cartoon hardware store aisle full of nails, screws and tools.\n\nFRAME: medium shot.\n\nMOMENT: Nico stands on a shelf among boxes of nails, with a price tag hanging from his hoodie, shrugging with a funny face.",
+     ""
+    ]
+   ],
+   "fx": {
+    "punch": [
+     [
+      1,
+      "clavo"
+     ],
+     [
+      5,
+      "segundo"
+     ],
+     [
+      8,
+      "ferretería"
+     ]
+    ],
+    "shake": [
+     [
+      5,
+      0.8,
+      0.6
+     ]
+    ],
+    "flash": [
+     1,
+     8
+    ],
+    "sticker": [
+     [
+      5,
+      "dos",
+      1.8,
+      "2.000.000 / s",
+      50,
+      17
+     ]
+    ]
+   },
+   "sfx": {
+    "1": [
+     [
+      0.3,
+      "boing"
+     ],
+     [
+      1.6,
+      "pop"
+     ]
+    ],
+    "2": [
+     [
+      0.4,
+      "whoosh"
+     ]
+    ],
+    "3": [
+     [
+      0.4,
+      "pop"
+     ]
+    ],
+    "4": [
+     [
+      0.3,
+      "tick"
+     ]
+    ],
+    "5": [
+     [
+      0.4,
+      "pop_hi"
+     ]
+    ],
+    "6": [
+     [
+      0.3,
+      "whoosh"
+     ],
+     [
+      1.5,
+      "pop"
+     ]
+    ],
+    "7": [
+     [
+      0.4,
+      "ding"
+     ]
+    ],
+    "8": [
+     [
+      0.5,
+      "pop"
+     ],
+     [
+      2.0,
+      "boing"
+     ]
+    ]
+   }
+  },
+  {
+   "slug": "sin-parpadear-short",
+   "prefix": "q",
+   "titulo": "¿Y si dejaras de PARPADEAR? 👁️",
+   "gancho": "¿Y SI NO|PARPADEAS?",
+   "miniatura": [
+    "¿Y SI NO",
+    "PARPADEAS?"
+   ],
+   "musica": [
+    61,
+    108,
+    "lab"
+   ],
+   "descripcion": "¿Qué pasa si no parpadeas? En segundos arden los ojos, y en horas el ojo se daña. Parpadeas unas quince veces por minuto.\n¿Cuánto aguantaste sin parpadear? 👇",
+   "hashtags": "#shorts #quepasariasi #ojos #datoscuriosos #brainsnack",
+   "tiktok": "Intenta no parpadear mientras ves esto 👁️ ¿Cuánto aguantaste? #quepasariasi #ojos #cuerpohumano #datoscuriosos #brainsnack",
+   "facebook": "No parpadees hasta el final 👁️ ¿Cuánto aguantaste? #datoscuriosos #ojos",
+   "comentario": "¿Cuántos segundos aguantaste? 👇",
+   "fuentes": [
+    "[Blinking (Wikipedia)](https://en.wikipedia.org/wiki/Blinking)",
+    "[Blinking (Cleveland Clinic)](https://my.clevelandclinic.org/health/articles/blinking)"
+   ],
+   "kling": [
+    1
+   ],
+   "lineas": [
+    [
+     "Intenta no parpadear hasta el final de este video.",
+     "THE PLACE: a dark room lit by a phone screen.\n\nFRAME: close-up of Nico's face.\n\nMOMENT: Nico stares straight at the camera with wide-open eyes, eyebrows raised in challenge, mouth closed, glasses reflecting the screen.",
+     ""
+    ],
+    [
+     "Parpadeas unas quince veces por minuto, sin darte cuenta.",
+     "THE PLACE: a cartoon city street.\n\nFRAME: medium shot.\n\nMOMENT: Nico walks while a big counter above his head clicks up numbers; his eyes are mid-blink.",
+     ""
+    ],
+    [
+     "Cada parpadeo limpia el ojo y lo cubre de lágrima.",
+     "THE PLACE: a cartoon close-up of a giant eye.\n\nFRAME: close shot.\n\nMOMENT: a giant cartoon eyelid sweeps down like a windshield wiper spreading a shiny blue tear layer; tiny Nico stands on the lower eyelash, holding on.",
+     ""
+    ],
+    [
+     "Sin parpadear, en segundos el ojo arde y se pone rojo.",
+     "THE PLACE: Nico's room.\n\nFRAME: close medium shot.\n\nMOMENT: Nico's eyes are red and watery, little flames drawn in them, he clenches his fists trying hard not to blink, sweating.",
+     ""
+    ],
+    [
+     "La parte de delante del ojo no tiene vasos de sangre: respira gracias a la lágrima.",
+     "THE PLACE: a cartoon diagram of an eye, cut in half.\n\nFRAME: close diagram shot.\n\nMOMENT: the clear front dome of the eye glows blue with tiny oxygen bubbles coming from the tear layer; Nico points at it with a teacher stick.",
+     ""
+    ],
+    [
+     "Si aguantaras horas, se hincharía, verías borroso y podría infectarse.",
+     "THE PLACE: Nico's room at night.\n\nFRAME: medium shot.\n\nMOMENT: Nico sees everything blurry, bumping into a lamp, squinting; green cartoon germs grin at the edge of the frame.",
+     ""
+    ],
+    [
+     "En total pasas con los ojos cerrados casi un diez por ciento del día despierto.",
+     "THE PLACE: a cartoon clock face split into slices.\n\nFRAME: medium shot.\n\nMOMENT: Nico stands next to a giant clock where one thin slice is dark; he points at the dark slice, surprised.",
+     ""
+    ],
+    [
+     "¿Lo lograste? Ya puedes parpadear.",
+     "THE PLACE: the dark room lit by the phone screen.\n\nFRAME: close-up of Nico's face.\n\nMOMENT: Nico finally closes his eyes in huge relief, a happy tear rolling down his cheek, smiling.",
+     ""
+    ]
+   ],
+   "fx": {
+    "punch": [
+     [
+      1,
+      "parpadear"
+     ],
+     [
+      4,
+      "arde"
+     ],
+     [
+      8,
+      "parpadear"
+     ]
+    ],
+    "shake": [
+     [
+      4,
+      0.8,
+      0.6
+     ]
+    ],
+    "flash": [
+     1,
+     4
+    ],
+    "sticker": [
+     [
+      2,
+      "quince",
+      1.8,
+      "15 / MIN",
+      50,
+      17
+     ]
+    ]
+   },
+   "sfx": {
+    "1": [
+     [
+      0.3,
+      "boing"
+     ],
+     [
+      1.6,
+      "pop"
+     ]
+    ],
+    "2": [
+     [
+      0.4,
+      "whoosh"
+     ]
+    ],
+    "3": [
+     [
+      0.4,
+      "pop"
+     ]
+    ],
+    "4": [
+     [
+      0.3,
+      "tick"
+     ]
+    ],
+    "5": [
+     [
+      0.4,
+      "pop_hi"
+     ]
+    ],
+    "6": [
+     [
+      0.3,
+      "whoosh"
+     ],
+     [
+      1.5,
+      "pop"
+     ]
+    ],
+    "7": [
+     [
+      0.4,
+      "ding"
+     ]
+    ],
+    "8": [
+     [
+      0.5,
+      "pop"
+     ],
+     [
+      2.0,
+      "boing"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "version": 2,
+ "name": "o_plant",
+ "size": [
+  520,
+  760
+ ],
+ "feetY": 760,
+ "head": {
+  "center": [
+   260.0,
+   380.0
+  ],
+  "diameter": 520.0
+ },
+ "layers": {
+  "body": {
+   "file": "body.png",
+   "box": [
+    258,
+    756,
+    4,
+    4
+   ],
+   "pivot": [
+    260.0,
+    760
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    0,
+    0,
+    520,
+    760
+   ],
+   "pivot": [
+    260.0,
+    760
+   ]
+  }
+ },
+ "order": [
+  "body",
+  "head"
+ ],
+ "faces": {
+  "dead": {
+   "file": "faces/dead.png",
+   "size": [
+    520,
+    760
+   ],
+   "pivot": [
+    260.0,
+    760
+   ],
+   "center": [
+    260.0,
+    380.0
+   ],
+   "diameter": 520.0
+  }
+ }
+}

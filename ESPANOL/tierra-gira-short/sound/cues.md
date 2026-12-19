@@ -1,0 +1,69 @@
+# Sound cues (time s, what, dB)
+
+-   0.00 s (f0) beach birds -26 dB
+-   0.00 s (f0) waves -24 dB
+-   0.40 s (f12) sun glint -20 dB
+-   3.98 s (f119) shot whoosh -16 dB
+-   4.25 s (f128) fly sideways -9 dB
+-   4.30 s (f129) whoa -12 dB
+-   5.30 s (f159) sneakers stay -14 dB
+-   7.98 s (f239) shot whoosh -16 dB
+-   8.40 s (f252) space twinkle -20 dB
+-   9.10 s (f273) space twinkle -22 dB
+-  11.66 s (f350) shot whoosh -16 dB
+-  11.88 s (f356) beach birds -26 dB
+-  11.88 s (f356) waves -24 dB
+-  12.28 s (f368) wave hello -15 dB
+-  14.64 s (f439) shot whoosh -16 dB
+-  14.91 s (f447) brake screech -11 dB
+-  16.01 s (f480) brake stop -9 dB
+-  18.14 s (f544) shot whoosh -16 dB
+-  18.36 s (f551) hurricane wind -14 dB
+-  18.86 s (f566) palm creak -20 dB
+-  21.66 s (f650) gust -12 dB
+-  23.22 s (f697) shot whoosh -16 dB
+-  23.64 s (f709) house rips -13 dB
+-  23.94 s (f718) flying stuff -15 dB
+-  24.39 s (f732) flying stuff -15 dB
+-  24.84 s (f745) flying stuff -15 dB
+-  25.04 s (f751) neighbour -15 dB
+-  25.29 s (f759) flying stuff -15 dB
+-  25.52 s (f766) cow boing -15 dB
+-  26.42 s (f793) shot whoosh -16 dB
+-  26.64 s (f799) sea rushes out -16 dB
+-  26.94 s (f808) sea drains -18 dB
+-  28.24 s (f847) fish gasp -18 dB
+-  29.04 s (f871) fish blink -14 dB
+-  31.24 s (f937) shot whoosh -16 dB
+-  31.66 s (f950) oceans slide -22 dB
+-  35.28 s (f1058) continent -11 dB
+-  36.82 s (f1105) shot whoosh -16 dB
+-  37.04 s (f1111) beach birds -26 dB
+-  37.04 s (f1111) waves -24 dB
+-  38.76 s (f1163) jump -13 dB
+-  39.56 s (f1187) lands -13 dB
+-  40.54 s (f1216) shot whoosh -16 dB
+-  41.01 s (f1230) steps on scale -15 dB
+-  41.26 s (f1238) scale needle -17 dB
+-  41.38 s (f1241) scale needle -17 dB
+-  41.50 s (f1245) scale needle -17 dB
+-  41.62 s (f1249) scale needle -17 dB
+-  42.30 s (f1269) a bit more -14 dB
+-  42.76 s (f1283) shot whoosh -16 dB
+-  43.28 s (f1298) sweat drop -16 dB
+-  44.18 s (f1325) clock tick -14 dB
+-  44.68 s (f1340) clock tock -14 dB
+-  46.62 s (f1399) shot whoosh -16 dB
+-  46.84 s (f1405) beach birds -26 dB
+-  46.84 s (f1405) waves -24 dB
+-  48.87 s (f1466) lights out -16 dB
+-  48.87 s (f1466) night crickets -22 dB
+-  50.04 s (f1501) shot whoosh -16 dB
+-  50.26 s (f1508) beach birds -26 dB
+-  50.26 s (f1508) waves -24 dB
+-  54.10 s (f1623) 1670 whoosh -14 dB
+-  56.64 s (f1699) stands still -14 dB
+-  56.93 s (f1708) shot whoosh -16 dB
+-  57.20 s (f1716) wait what hit -10 dB
+-  57.25 s (f1718) shocked boing -13 dB
+-  59.75 s (f1792) button -15 dB

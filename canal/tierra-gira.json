@@ -1,0 +1,1203 @@
+{
+ "fps": 30,
+ "audio": {
+  "voice": "tierra-gira/audio/voice.mp3"
+ },
+ "words": "tierra-gira/audio/words.json",
+ "captions": {
+  "wordsPer": 1
+ },
+ "moods": {
+  "day": {
+   "sun": {
+    "azimuth": 35,
+    "elevation": 58,
+    "color": "#fff0c8",
+    "intensity": 2.7
+   },
+   "sky": {
+    "top": "#3fa9e6",
+    "horizon": "#ffe0b0"
+   },
+   "fill": {
+    "sky": "#8ea2ff",
+    "ground": "#6a3b6e",
+    "intensity": 1.1
+   }
+  },
+  "wind": {
+   "sun": {
+    "azimuth": 70,
+    "elevation": 35,
+    "color": "#ffd9a0",
+    "intensity": 2.3
+   },
+   "sky": {
+    "top": "#6c7fb8",
+    "horizon": "#d8b890"
+   },
+   "fill": {
+    "sky": "#8a96d8",
+    "ground": "#5a3b5e",
+    "intensity": 1.2
+   }
+  },
+  "space": {
+   "sun": {
+    "azimuth": -50,
+    "elevation": 30,
+    "color": "#ffffff",
+    "intensity": 2.6
+   },
+   "sky": {
+    "top": "#0d1230",
+    "horizon": "#26306a"
+   },
+   "fill": {
+    "sky": "#8a9aff",
+    "ground": "#4a4a8a",
+    "intensity": 1.7
+   },
+   "exposure": 1.45
+  },
+  "hot": {
+   "sun": {
+    "azimuth": 10,
+    "elevation": 75,
+    "color": "#ffe2a0",
+    "intensity": 3.0
+   },
+   "sky": {
+    "top": "#4fb6f0",
+    "horizon": "#fff0c0"
+   },
+   "fill": {
+    "sky": "#9fb0ff",
+    "ground": "#7a4a50",
+    "intensity": 1.2
+   }
+  },
+  "night": {
+   "sun": {
+    "azimuth": -40,
+    "elevation": 40,
+    "color": "#a9bcff",
+    "intensity": 1.8
+   },
+   "sky": {
+    "top": "#1d2a6e",
+    "horizon": "#6268b4"
+   },
+   "fill": {
+    "sky": "#7686ee",
+    "ground": "#4c3f8c",
+    "intensity": 1.6
+   },
+   "exposure": 1.2
+  }
+ },
+ "lighting": [
+  {
+   "t": 0,
+   "mood": "day"
+  },
+  {
+   "t": 8.2,
+   "mood": "space",
+   "fade": 0.3
+  },
+  {
+   "t": 11.88,
+   "mood": "day",
+   "fade": 0.3
+  },
+  {
+   "t": 14.86,
+   "mood": "space",
+   "fade": 0.2
+  },
+  {
+   "t": 18.36,
+   "mood": "wind",
+   "fade": 0.3
+  },
+  {
+   "t": 26.64,
+   "mood": "day",
+   "fade": 0.3
+  },
+  {
+   "t": 31.46,
+   "mood": "space",
+   "fade": 0.3
+  },
+  {
+   "t": 37.04,
+   "mood": "day",
+   "fade": 0.3
+  },
+  {
+   "t": 42.98,
+   "mood": "space",
+   "fade": 0.3
+  },
+  {
+   "t": 46.84,
+   "mood": "hot",
+   "fade": 0.3
+  },
+  {
+   "t": 48.87,
+   "mood": "night",
+   "fade": 0.6
+  },
+  {
+   "t": 50.26,
+   "mood": "day",
+   "fade": 0.2
+  }
+ ],
+ "ground": {
+  "texture": "textures/beach_sand.jpg",
+  "repeat": [
+   140,
+   140
+  ]
+ },
+ "backdrop": {
+  "image": "bg/mar_cielo.jpg",
+  "blur": 3
+ },
+ "ink": {
+  "set": 4
+ },
+ "characters": [
+  {
+   "id": "b0",
+   "puppet": "puppets/brainy",
+   "pos": [
+    0,
+    0,
+    0.2
+   ],
+   "height": 1.6,
+   "face": "neutral"
+  },
+  {
+   "id": "bS",
+   "puppet": "puppets/brainy",
+   "pos": [
+    24.0,
+    0,
+    0.35
+   ],
+   "height": 1.6,
+   "face": "neutral"
+  },
+  {
+   "id": "pez",
+   "puppet": "puppets/o_pez",
+   "pos": [
+    1.3,
+    0,
+    0.9
+   ],
+   "height": 0.55,
+   "face": "neutral"
+  },
+  {
+   "id": "tierra",
+   "puppet": "puppets/o_tierra",
+   "pos": [
+    160,
+    0.25,
+    -0.4
+   ],
+   "height": 2.7,
+   "face": "feliz"
+  },
+  {
+   "id": "bA",
+   "puppet": "puppets/brainy",
+   "pos": [
+    83.2,
+    0,
+    0.4
+   ],
+   "height": 1.6,
+   "face": "nervous"
+  },
+  {
+   "id": "t0",
+   "puppet": "puppets/x_town0",
+   "pos": [
+    77.8,
+    0,
+    -0.4
+   ],
+   "height": 1.72,
+   "face": "neutral"
+  },
+  {
+   "id": "t1",
+   "puppet": "puppets/x_town1",
+   "pos": [
+    79.4,
+    0,
+    -0.9
+   ],
+   "height": 1.66,
+   "face": "neutral"
+  },
+  {
+   "id": "t2",
+   "puppet": "puppets/x_town2",
+   "pos": [
+    81.0,
+    0,
+    -0.3
+   ],
+   "height": 1.7,
+   "face": "neutral"
+  },
+  {
+   "id": "t3",
+   "puppet": "puppets/x_mum",
+   "pos": [
+    76.2,
+    0,
+    -0.8
+   ],
+   "height": 1.66,
+   "face": "neutral"
+  },
+  {
+   "id": "dog",
+   "puppet": "puppets/o_perro",
+   "pos": [
+    78.6,
+    0,
+    0.6
+   ],
+   "height": 0.7,
+   "face": "neutral"
+  }
+ ],
+ "props": [
+  {
+   "type": "box",
+   "pos": [
+    0,
+    0,
+    -16
+   ],
+   "size": [
+    120,
+    0.03,
+    20
+   ],
+   "texture": "textures/mar_agua.jpg",
+   "repeat": [
+    14,
+    3
+   ]
+  },
+  {
+   "type": "box",
+   "pos": [
+    0,
+    0,
+    -5.6
+   ],
+   "size": [
+    120,
+    0.035,
+    1.2
+   ],
+   "texture": "textures/shore.jpg",
+   "repeat": [
+    20,
+    1
+   ]
+  },
+  {
+   "type": "plane",
+   "image": "tierra-gira/cards/palm.png",
+   "pos": [
+    -1.6,
+    0,
+    -0.9
+   ],
+   "size": [
+    1.9,
+    3.26
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "tierra-gira/cards/palm.png",
+   "pos": [
+    4.2,
+    0,
+    -3.2
+   ],
+   "size": [
+    2.2,
+    3.77
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "tierra-gira/cards/palm.png",
+   "pos": [
+    -6.5,
+    0,
+    -2.6
+   ],
+   "size": [
+    2.3,
+    3.94
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "tierra-gira/cards/palm.png",
+   "pos": [
+    9.0,
+    0,
+    -2.2
+   ],
+   "size": [
+    2.0,
+    3.43
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "barrel",
+   "pos": [
+    2.3,
+    0,
+    -1.6
+   ],
+   "r": 0.28,
+   "h": 0.6,
+   "color": "#3fc1c9"
+  },
+  {
+   "type": "plane",
+   "image": "tierra-gira/cards/scale.png",
+   "pos": [
+    24.0,
+    0.0,
+    0.32
+   ],
+   "size": [
+    1.25,
+    0.59
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "box",
+   "pos": [
+    80,
+    0,
+    -2
+   ],
+   "size": [
+    40,
+    0.04,
+    16
+   ],
+   "texture": "textures/cobble.jpg",
+   "repeat": [
+    10,
+    4
+   ]
+  },
+  {
+   "type": "house",
+   "pos": [
+    72.0,
+    0,
+    -7.0
+   ],
+   "size": [
+    5.0,
+    4.0,
+    4.0
+   ],
+   "color": "#3fc1c9",
+   "roof": "#f2f2f2"
+  },
+  {
+   "type": "house",
+   "pos": [
+    78.5,
+    0,
+    -8.0
+   ],
+   "size": [
+    6.5,
+    5.0,
+    4.5
+   ],
+   "color": "#f6c945",
+   "roof": "#d0553a"
+  },
+  {
+   "type": "house",
+   "pos": [
+    85.5,
+    0,
+    -7.0
+   ],
+   "size": [
+    5.0,
+    3.8,
+    4.0
+   ],
+   "color": "#f28fb0",
+   "roof": "#f2f2f2"
+  },
+  {
+   "type": "house",
+   "pos": [
+    91.5,
+    0,
+    -7.5
+   ],
+   "size": [
+    5.0,
+    4.4,
+    4.0
+   ],
+   "color": "#8fd16b",
+   "roof": "#d0553a"
+  },
+  {
+   "type": "plane",
+   "image": "tierra-gira/cards/palm.png",
+   "pos": [
+    75.4,
+    0,
+    -4.4
+   ],
+   "size": [
+    2.0,
+    3.43
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "tierra-gira/cards/palm.png",
+   "pos": [
+    88.6,
+    0,
+    -4.2
+   ],
+   "size": [
+    2.0,
+    3.43
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "tierra-gira/cards/car.png",
+   "pos": [
+    81.0,
+    0.0,
+    -1.6
+   ],
+   "size": [
+    2.6,
+    1.37
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "plane",
+   "image": "tierra-gira/cards/cow.png",
+   "pos": [
+    76.6,
+    0.0,
+    -2.2
+   ],
+   "size": [
+    1.9,
+    1.4
+   ],
+   "rotY": 0
+  },
+  {
+   "type": "box",
+   "pos": [
+    160,
+    0,
+    -2
+   ],
+   "size": [
+    40,
+    0.04,
+    20
+   ],
+   "color": "#2b367a"
+  },
+  {
+   "type": "plane",
+   "image": "tierra-gira/cards/stars.jpg",
+   "pos": [
+    160,
+    -6.0,
+    -3.0
+   ],
+   "size": [
+    34,
+    18
+   ]
+  },
+  {
+   "type": "plane",
+   "image": "tierra-gira/cards/earth_nospin.png",
+   "pos": [
+    164.2,
+    0.9,
+    -0.6
+   ],
+   "size": [
+    2.6,
+    2.6
+   ],
+   "rotY": 0
+  }
+ ],
+ "shots": [
+  {
+   "start": 0.0,
+   "target": "b0",
+   "headWidth": 0.3,
+   "yaw": -10,
+   "pitch": 4,
+   "frameY": 0.06,
+   "zoom": 8,
+   "pan": [
+    14,
+    4
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "b0",
+     "face": "neutral",
+     "pose": {
+      "armL": 25,
+      "armR": -25
+     }
+    },
+    {
+     "at": 2.2,
+     "who": "b0",
+     "face": "nervous",
+     "pose": {
+      "armL": 60,
+      "armR": -60
+     },
+     "shake": 0.4
+    }
+   ]
+  },
+  {
+   "start": 4.2,
+   "target": "b0",
+   "headWidth": 0.22,
+   "yaw": 14,
+   "zoom": 12,
+   "pan": [
+    -30,
+    0
+   ],
+   "out": "cut",
+   "actions": [
+    {
+     "at": 0.0,
+     "who": "b0",
+     "face": "shocked",
+     "pose": {
+      "armL": 150,
+      "armR": -150
+     },
+     "shake": 1.4
+    },
+    {
+     "at": 0.15,
+     "who": "b0",
+     "to": [
+      7.5,
+      0,
+      0.6
+     ],
+     "over": 0.7,
+     "hop": 0.9
+    },
+    {
+     "at": 1.4,
+     "who": "b0",
+     "to": [
+      10.0,
+      0,
+      0.9
+     ],
+     "over": 1.6,
+     "hop": 0.5
+    }
+   ]
+  },
+  {
+   "start": 8.2,
+   "target": "tierra",
+   "headWidth": 0.55,
+   "yaw": -6,
+   "zoom": 6,
+   "pan": [
+    -14,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "tierra",
+     "face": "feliz"
+    },
+    {
+     "at": 1.9,
+     "who": "tierra",
+     "face": "sobrado"
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.35
+  },
+  {
+   "start": 11.88,
+   "target": "b0",
+   "headWidth": 0.28,
+   "yaw": -16,
+   "frameY": 0.05,
+   "zoom": 9,
+   "pan": [
+    18,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "b0",
+     "to": [
+      0,
+      0,
+      0.2
+     ],
+     "over": 0.02,
+     "face": "happy",
+     "pose": {
+      "armR": -150,
+      "armL": 10
+     }
+    },
+    {
+     "at": 0.5,
+     "who": "b0",
+     "pose": {
+      "armR": -120
+     }
+    },
+    {
+     "at": 0.9,
+     "who": "b0",
+     "pose": {
+      "armR": -155
+     }
+    },
+    {
+     "at": 1.3,
+     "who": "b0",
+     "pose": {
+      "armR": -120
+     }
+    },
+    {
+     "at": 2.0,
+     "who": "b0",
+     "face": "neutral",
+     "pose": {
+      "armR": -20
+     }
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.35
+  },
+  {
+   "start": 14.86,
+   "target": "tierra",
+   "headWidth": 0.6,
+   "yaw": 8,
+   "zoom": 12,
+   "pan": [
+    16,
+    0
+   ],
+   "out": "cut",
+   "actions": [
+    {
+     "at": 0,
+     "who": "tierra",
+     "face": "frena",
+     "shake": 1.6
+    },
+    {
+     "at": 1.9,
+     "who": "tierra",
+     "face": "apretados",
+     "shake": 0.8
+    }
+   ]
+  },
+  {
+   "start": 18.36,
+   "target": "b0",
+   "headWidth": 0.26,
+   "yaw": 22,
+   "frameY": 0.04,
+   "zoom": 10,
+   "pan": [
+    -20,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "b0",
+     "to": [
+      -1.15,
+      0,
+      -0.55
+     ],
+     "over": 0.02,
+     "face": "nervous",
+     "pose": {
+      "armL": 95,
+      "armR": 70
+     },
+     "shake": 1.8
+    },
+    {
+     "at": 2.2,
+     "who": "b0",
+     "face": "shouting",
+     "shake": 2.2
+    },
+    {
+     "at": 4.0,
+     "who": "b0",
+     "face": "nervous",
+     "shake": 1.6
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.35
+  },
+  {
+   "start": 23.44,
+   "target": "bA",
+   "headWidth": 0.13,
+   "yaw": -14,
+   "pitch": 6,
+   "frameY": 0.02,
+   "zoom": 9,
+   "pan": [
+    24,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0.5,
+     "who": "t0",
+     "to": [
+      94,
+      0,
+      -0.4
+     ],
+     "over": 0.9,
+     "hop": 1.2,
+     "face": "shocked"
+    },
+    {
+     "at": 0.8,
+     "who": "t1",
+     "to": [
+      95,
+      0,
+      -0.9
+     ],
+     "over": 0.9,
+     "hop": 1.4,
+     "face": "shocked"
+    },
+    {
+     "at": 1.0,
+     "who": "dog",
+     "to": [
+      94,
+      0,
+      0.6
+     ],
+     "over": 0.8,
+     "hop": 1.6
+    },
+    {
+     "at": 1.3,
+     "who": "t2",
+     "to": [
+      96,
+      0,
+      -0.3
+     ],
+     "over": 0.9,
+     "hop": 1.1,
+     "face": "shocked"
+    },
+    {
+     "at": 1.7,
+     "who": "t3",
+     "to": [
+      95,
+      0,
+      -0.8
+     ],
+     "over": 1.0,
+     "hop": 1.3,
+     "face": "shocked"
+    },
+    {
+     "at": 0.0,
+     "who": "bA",
+     "face": "shocked",
+     "pose": {
+      "armL": 140,
+      "armR": -140
+     },
+     "shake": 1.6
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.35
+  },
+  {
+   "start": 26.64,
+   "target": "pez",
+   "headWidth": 0.32,
+   "yaw": -12,
+   "pitch": 10,
+   "zoom": 12,
+   "pan": [
+    16,
+    0
+   ],
+   "out": "cut",
+   "actions": [
+    {
+     "at": 0,
+     "who": "b0",
+     "to": [
+      -0.4,
+      0,
+      0.2
+     ],
+     "over": 0.02,
+     "face": "confused",
+     "pose": {
+      "armL": 40,
+      "armR": -40
+     }
+    },
+    {
+     "at": 0,
+     "who": "pez",
+     "shake": 0.6
+    },
+    {
+     "at": 2.4,
+     "who": "pez",
+     "hop": 0.25
+    }
+   ]
+  },
+  {
+   "start": 31.46,
+   "frameY": 0.0,
+   "anchor": [
+    164.2,
+    2.2,
+    -0.6
+   ],
+   "distance": 7.2,
+   "yaw": -4,
+   "zoom": 9,
+   "pan": [
+    -10,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "tierra",
+     "face": "reojo"
+    },
+    {
+     "at": 2.6,
+     "who": "tierra",
+     "face": "susto",
+     "shake": 0.7
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.35
+  },
+  {
+   "start": 37.04,
+   "target": "b0",
+   "headWidth": 0.26,
+   "yaw": 12,
+   "frameY": 0.05,
+   "zoom": 10,
+   "pan": [
+    -16,
+    4
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "b0",
+     "to": [
+      0,
+      0,
+      0.2
+     ],
+     "over": 0.02,
+     "face": "confused",
+     "pose": {
+      "armL": 150,
+      "armR": -150
+     }
+    },
+    {
+     "at": 0.4,
+     "who": "b0",
+     "hop": 0.9
+    },
+    {
+     "at": 1.4,
+     "who": "b0",
+     "hop": 0.6
+    },
+    {
+     "at": 2.4,
+     "who": "b0",
+     "face": "nervous",
+     "pose": {
+      "armL": 20,
+      "armR": -20
+     }
+    }
+   ]
+  },
+  {
+   "start": 40.76,
+   "target": "bS",
+   "headWidth": 0.28,
+   "yaw": -14,
+   "pitch": 6,
+   "frameY": 0.1,
+   "zoom": 12,
+   "pan": [
+    14,
+    0
+   ],
+   "out": "cut",
+   "actions": [
+    {
+     "at": 0,
+     "who": "bS",
+     "face": "confused",
+     "pose": {
+      "armL": 30,
+      "armR": -30
+     }
+    },
+    {
+     "at": 1.2,
+     "who": "bS",
+     "face": "shouting",
+     "shake": 1.2,
+     "pose": {
+      "armL": 110,
+      "armR": -110
+     }
+    }
+   ]
+  },
+  {
+   "start": 42.98,
+   "target": "tierra",
+   "headWidth": 0.6,
+   "yaw": -10,
+   "zoom": 10,
+   "pan": [
+    14,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "tierra",
+     "face": "sudor",
+     "shake": 0.5
+    },
+    {
+     "at": 1.6,
+     "who": "tierra",
+     "face": "abajo"
+    }
+   ],
+   "out": "dissolve",
+   "outDur": 0.35
+  },
+  {
+   "start": 46.84,
+   "target": "b0",
+   "headWidth": 0.24,
+   "yaw": -20,
+   "pitch": 4,
+   "frameY": 0.04,
+   "zoom": 7,
+   "pan": [
+    18,
+    0
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "b0",
+     "to": [
+      0.4,
+      0,
+      0.2
+     ],
+     "over": 0.02,
+     "face": "happy",
+     "pose": {
+      "armL": 140,
+      "armR": -140
+     }
+    },
+    {
+     "at": 2.029999999999994,
+     "who": "b0",
+     "face": "nervous",
+     "pose": {
+      "armL": 50,
+      "armR": -50
+     },
+     "shake": 0.8
+    },
+    {
+     "at": 3.229999999999994,
+     "who": "b0",
+     "face": "shocked"
+    }
+   ]
+  },
+  {
+   "start": 50.26,
+   "target": "b0",
+   "headWidth": 0.3,
+   "yaw": -10,
+   "pitch": 4,
+   "frameY": 0.06,
+   "zoom": 8,
+   "pan": [
+    14,
+    4
+   ],
+   "out": "cut",
+   "actions": [
+    {
+     "at": 0,
+     "who": "b0",
+     "to": [
+      0,
+      0,
+      0.2
+     ],
+     "over": 0.02,
+     "face": "neutral",
+     "pose": {
+      "armL": 25,
+      "armR": -25
+     }
+    },
+    {
+     "at": 3.6,
+     "who": "b0",
+     "face": "confused",
+     "pose": {
+      "head": 8
+     }
+    }
+   ]
+  },
+  {
+   "start": 57.15,
+   "target": "b0",
+   "headWidth": 0.3,
+   "yaw": 4,
+   "frameY": 0.04,
+   "zoom": 8,
+   "pan": [
+    0,
+    6
+   ],
+   "actions": [
+    {
+     "at": 0,
+     "who": "b0",
+     "face": "shocked",
+     "pose": {
+      "armL": 150,
+      "armR": -150,
+      "head": 0
+     },
+     "shake": 1.8
+    },
+    {
+     "at": 1.6,
+     "who": "b0",
+     "hop": 0.35
+    },
+    {
+     "at": 2.4,
+     "who": "b0",
+     "hop": 0.3
+    }
+   ]
+  }
+ ],
+ "end": 61.05
+}

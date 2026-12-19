@@ -1,0 +1,202 @@
+{
+ "semana": "prueba-chicle",
+ "videos": [
+  {
+   "slug": "chicle-tragado-short",
+   "prefix": "x",
+   "voz": "el creador del canal (voz propia)",
+   "titulo": "¿Qué pasa REALMENTE si tragas chicle? 😱",
+   "gancho": "¿TE TRAGASTE|UN CHICLE?",
+   "miniatura": [
+    "¿TE TRAGASTE",
+    "UN CHICLE?"
+   ],
+   "musica": [
+    63,
+    112,
+    "lab"
+   ],
+   "descripcion": "¿El chicle se queda 7 años en el estómago? Es un mito: tu cuerpo no lo digiere, pero lo saca en unos días.\n¿Cuántos chicles te has tragado tú? 👇",
+   "hashtags": "#shorts #chicle #mitos #datoscuriosos #brainsnack",
+   "tiktok": "¿Qué pasa REALMENTE si te tragas un chicle? 😱 ¿Cuántos te has tragado tú? #chicle #mitos #cuerpohumano #datoscuriosos #brainsnack",
+   "facebook": "¿El chicle se queda 7 años en tu estómago? 😱 ¿Cuántos te has tragado? #mitos #datoscuriosos",
+   "comentario": "¿Cuántos chicles te has tragado tú? 👇",
+   "fuentes": [
+    "[Chewing gum: health effects (Wikipedia)](https://en.wikipedia.org/wiki/Chewing_gum#Health_effects)",
+    "[Milov et al. 1998, Pediatrics: chewing gum bezoars in children](https://doi.org/10.1542/peds.102.2.e22)"
+   ],
+   "kling": [
+    1
+   ],
+   "lineas": [
+    [
+     "¡ALTO! ¿Alguna vez te tragaste un chicle?",
+     "THE PLACE: a bright cartoon school hallway.\n\nFRAME: close medium shot.\n\nMOMENT: Nico freezes mid-gulp, a pink bubble-gum ball visible going down his throat in a small cartoon x-ray circle on his neck; eyes huge, mouth closed, one glove on his throat.",
+     ""
+    ],
+    [
+     "Te dijeron que se queda pegado en tu estómago…",
+     "THE PLACE: a cartoon x-ray view of Nico's body on a lit screen.\n\nFRAME: close shot.\n\nMOMENT: a pink gum blob is stuck to the inside wall of a cartoon stomach, with dusty cobwebs around it; Nico points at the screen, terrified.",
+     ""
+    ],
+    [
+     "¡siete años!",
+     "THE PLACE: Nico's bedroom.\n\nFRAME: medium shot.\n\nMOMENT: a giant wall calendar with pages flying off; Nico has a long white cartoon beard, looking shocked at the calendar.",
+     ""
+    ],
+    [
+     "MENTIRA.",
+     "THE PLACE: the same bedroom.\n\nFRAME: medium shot.\n\nMOMENT: a giant red rubber stamp slams onto the calendar leaving a big red cross mark; Nico, beard gone, jumps back with a surprised grin.",
+     "none, the stamp mark is only a red X"
+    ],
+    [
+     "Tu cuerpo no puede digerirlo… así que hace esto:",
+     "THE PLACE: inside a cartoon stomach, pink walls, green juice.\n\nFRAME: medium shot.\n\nMOMENT: the stomach tries to chew a pink gum blob with cartoon teeth but it bounces off like rubber; tiny Nico scratches his head, confused.",
+     ""
+    ],
+    [
+     "lo empuja por tus intestinos como un tobogán…",
+     "THE PLACE: inside a cartoon intestine shaped like a long twisting pink water slide.\n\nFRAME: wide medium shot.\n\nMOMENT: a smiling pink gum blob slides happily down the twisting slide with Nico sliding right behind it, arms up, laughing.",
+     ""
+    ],
+    [
+     "y sale por donde ya sabes… casi entero.",
+     "THE PLACE: a clean cartoon bathroom.\n\nFRAME: medium shot.\n\nMOMENT: Nico stands next to a toilet, covering his mouth with one glove, half disgusted and half laughing; a tiny cartoon sparkle above the toilet bowl.",
+     ""
+    ],
+    [
+     "Eso sí: tragar muchos seguidos…",
+     "THE PLACE: inside a cartoon stomach.\n\nFRAME: medium shot.\n\nMOMENT: a huge pile of colorful gum balls pours down like an avalanche into the stomach; Nico looks up, alarmed.",
+     ""
+    ],
+    [
+     "puede tapar tu intestino.",
+     "THE PLACE: inside a cartoon intestine tube.\n\nFRAME: medium shot.\n\nMOMENT: the tube is blocked by a giant ball of stuck gum; a red STOP road sign stands in front of it; Nico, worried, pushes against the ball.",
+     "only 'STOP' on the sign"
+    ],
+    [
+     "¿Cuántos chicles te has tragado tú?",
+     "THE PLACE: the school hallway.\n\nFRAME: close medium shot.\n\nMOMENT: Nico looks straight at the camera with a guilty sheepish grin, holding a pack of gum behind his back, one eyebrow raised.",
+     ""
+    ]
+   ],
+   "fx": {
+    "punch": [
+     [
+      1,
+      "ALTO"
+     ],
+     [
+      3,
+      "7"
+     ],
+     [
+      4,
+      "MENTIRA"
+     ],
+     [
+      7,
+      "entero"
+     ]
+    ],
+    "shake": [
+     [
+      4,
+      0.0,
+      0.5
+     ],
+     [
+      9,
+      0.2,
+      0.5
+     ]
+    ],
+    "flash": [
+     1,
+     4,
+     7
+    ],
+    "hook_secs": 1.8,
+    "sticker": [
+     [
+      3,
+      "7",
+      0.8,
+      "7 AÑOS",
+      50,
+      17
+     ]
+    ],
+    "lines": [
+     1,
+     6
+    ],
+    "caption_y": {
+     "8": 0.25
+    }
+   },
+   "sfx": {
+    "1": [
+     [
+      0.1,
+      "boing"
+     ]
+    ],
+    "2": [
+     [
+      0.3,
+      "down"
+     ]
+    ],
+    "3": [
+     [
+      0.2,
+      "tick"
+     ]
+    ],
+    "4": [
+     [
+      0.0,
+      "thud"
+     ]
+    ],
+    "5": [
+     [
+      0.3,
+      "boing"
+     ]
+    ],
+    "6": [
+     [
+      0.2,
+      "whoosh"
+     ]
+    ],
+    "7": [
+     [
+      0.5,
+      "pop"
+     ]
+    ],
+    "8": [
+     [
+      0.2,
+      "rattle"
+     ]
+    ],
+    "9": [
+     [
+      0.3,
+      "thud"
+     ]
+    ],
+    "10": [
+     [
+      0.4,
+      "ding"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "version": 2,
+ "name": "o_ab_flower",
+ "size": [
+  500,
+  900
+ ],
+ "feetY": 900,
+ "head": {
+  "center": [
+   250.0,
+   450.0
+  ],
+  "diameter": 500.0
+ },
+ "layers": {
+  "body": {
+   "file": "body.png",
+   "box": [
+    248,
+    896,
+    4,
+    4
+   ],
+   "pivot": [
+    250.0,
+    900
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    0,
+    0,
+    500,
+    900
+   ],
+   "pivot": [
+    250.0,
+    900
+   ]
+  }
+ },
+ "order": [
+  "body",
+  "head"
+ ],
+ "faces": {
+  "lookL": {
+   "file": "faces/lookL.png",
+   "size": [
+    500,
+    900
+   ],
+   "pivot": [
+    250.0,
+    900
+   ],
+   "center": [
+    250.0,
+    450.0
+   ],
+   "diameter": 500.0
+  },
+  "lookR": {
+   "file": "faces/lookR.png",
+   "size": [
+    500,
+    900
+   ],
+   "pivot": [
+    250.0,
+    900
+   ],
+   "center": [
+    250.0,
+    450.0
+   ],
+   "diameter": 500.0
+  },
+  "feliz": {
+   "file": "faces/feliz.png",
+   "size": [
+    500,
+    900
+   ],
+   "pivot": [
+    250.0,
+    900
+   ],
+   "center": [
+    250.0,
+    450.0
+   ],
+   "diameter": 500.0
+  },
+  "susto": {
+   "file": "faces/susto.png",
+   "size": [
+    500,
+    900
+   ],
+   "pivot": [
+    250.0,
+    900
+   ],
+   "center": [
+    250.0,
+    450.0
+   ],
+   "diameter": 500.0
+  }
+ }
+}

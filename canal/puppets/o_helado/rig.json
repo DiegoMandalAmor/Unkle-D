@@ -1,0 +1,66 @@
+{
+ "version": 2,
+ "name": "o_helado",
+ "size": [
+  300,
+  560
+ ],
+ "feetY": 560,
+ "head": {
+  "center": [
+   150.0,
+   280.0
+  ],
+  "diameter": 300.0
+ },
+ "layers": {
+  "body": {
+   "file": "body.png",
+   "box": [
+    148,
+    556,
+    4,
+    4
+   ],
+   "pivot": [
+    150.0,
+    560
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    0,
+    0,
+    300,
+    560
+   ],
+   "pivot": [
+    150.0,
+    560
+   ]
+  }
+ },
+ "order": [
+  "body",
+  "head"
+ ],
+ "faces": {
+  "derretido": {
+   "file": "faces/derretido.png",
+   "size": [
+    300,
+    560
+   ],
+   "pivot": [
+    150.0,
+    560
+   ],
+   "center": [
+    150.0,
+    280.0
+   ],
+   "diameter": 300.0
+  }
+ }
+}
