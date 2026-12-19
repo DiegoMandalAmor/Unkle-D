@@ -77,9 +77,10 @@ for ln in lines:
     ln_n = ln  # whisper writes numbers as digits, so match on the caption form ("38 minutos")
     for a, b in NUMS:
         ln_n = ln_n.replace(a, b)
-    key = [norm(x) for x in ln_n.split() if norm(x)][:2]
     near = lambda a, b: a == b or difflib.SequenceMatcher(None, a, b).ratio() >= 0.8  # voice may drop an "s"
-    while not (near(wn[k], key[0]) and (len(key) < 2 or k + 1 >= len(wn) or near(wn[k + 1], key[1]))):
+    keys = [[norm(x) for x in t.split() if norm(x)][:2] for t in (ln_n, ln)]  # whisper writes "7" or "siete"
+    hit = lambda k, key: near(wn[k], key[0]) and (len(key) < 2 or k + 1 >= len(wn) or near(wn[k + 1], key[1]))
+    while not any(hit(k, key) for key in keys):
         k += 1
     starts.append(k)
     k += 1

@@ -1,6 +1,6 @@
 # Paquete para subir: ¿Qué pasa REALMENTE si tragas chicle? 😱
 
-- **Video:** `final.mp4` (20.3 s, 1080×1920, −14 LUFS). Voz: el creador del canal (voz propia). Música, sonidos y efectos hechos en código.
+- **Video:** `final.mp4` (19.6 s, 1080×1920, −14 LUFS). Voz: el creador del canal (voz propia). Música, sonidos y efectos hechos en código.
 - **Miniatura:** `Miniatura_chicle-tragado-short.jpg`.
 - **Contenido con IA:** las imágenes se hicieron con IA; márcalo siempre al subir (contenido generado con IA).
 
