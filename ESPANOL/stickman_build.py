@@ -25,7 +25,7 @@ NUMS = [("cien por ciento", "100%"), ("diez por ciento", "10%"), ("dos por cient
         ("cuatrocientos cincuenta millones", "450 millones"), ("trescientos ochenta y cinco millones", "385 millones"),
         ("sesenta millones", "60 millones"), ("doscientos millones", "200 millones"), ("cuatro extinciones", "4 extinciones"),
         ("cuatrocientos años", "400 años"), ("doscientos veinticinco días", "225 días"), ("doscientos cuarenta y tres", "243"),
-        ("cuatrocientos sesenta grados", "460 °C"), ("ocho mil millones", "8.000 millones")]
+        ("cuatrocientos sesenta grados", "460 °C"), ("ocho mil millones", "8.000 millones"), ("siete años", "7 años")]
 
 
 def norm(w):

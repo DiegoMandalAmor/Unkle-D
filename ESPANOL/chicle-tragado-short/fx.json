@@ -1,1 +1,1 @@
-{"punch": [[1, "ALTO"], [3, "siete"], [4, "MENTIRA"], [7, "entero"]], "shake": [[4, 0.0, 0.5], [9, 0.2, 0.5]], "flash": [1, 4, 7], "hook_secs": 1.8, "sticker": [[3, "siete", 1.4, "7 AÑOS", 50, 17]], "lines": [1, 6]}
+{"punch": [[1, "ALTO"], [3, "7"], [4, "MENTIRA"], [7, "entero"]], "shake": [[4, 0.0, 0.5], [9, 0.2, 0.5]], "flash": [1, 4, 7], "hook_secs": 1.8, "sticker": [[3, "7", 0.8, "7 AÑOS", 50, 17]], "lines": [1, 6], "caption_y": {"8": 0.25}}

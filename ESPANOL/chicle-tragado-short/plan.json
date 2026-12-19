@@ -1,0 +1,388 @@
+{
+ "out": "final_raw.mp4",
+ "music_gain": 0.12,
+ "sfx_gain": 0.5,
+ "caption_y": 0.7,
+ "font": "Liberation Sans",
+ "font_size": 110,
+ "shots": [
+  {
+   "video": "shots/x01.mp4",
+   "vo": "vo/vo_01.wav",
+   "caption": "¡ALTO! ¿Alguna vez te tragaste un chicle?",
+   "src_in": 0.0,
+   "words": [
+    [
+     "¡ALTO!",
+     0.0,
+     0.34
+    ],
+    [
+     "¿Alguna",
+     0.64,
+     0.88
+    ],
+    [
+     "vez",
+     0.88,
+     1.04
+    ],
+    [
+     "te",
+     1.04,
+     1.16
+    ],
+    [
+     "tragaste",
+     1.16,
+     1.56
+    ],
+    [
+     "un",
+     1.56,
+     1.68
+    ],
+    [
+     "chicle?",
+     1.68,
+     2.06
+    ]
+   ]
+  },
+  {
+   "video": "shots/x02.mp4",
+   "vo": "vo/vo_02.wav",
+   "caption": "Te dijeron que se queda pegado en tu estómago",
+   "src_in": 0.0,
+   "words": [
+    [
+     "Te",
+     0.11,
+     0.21
+    ],
+    [
+     "dijeron",
+     0.21,
+     0.53
+    ],
+    [
+     "que",
+     0.53,
+     0.65
+    ],
+    [
+     "se",
+     0.65,
+     0.79
+    ],
+    [
+     "queda",
+     0.79,
+     0.97
+    ],
+    [
+     "pegado",
+     0.97,
+     1.33
+    ],
+    [
+     "en",
+     1.33,
+     1.41
+    ],
+    [
+     "tu",
+     1.41,
+     1.51
+    ],
+    [
+     "estómago",
+     1.51,
+     1.95
+    ]
+   ]
+  },
+  {
+   "video": "shots/x03.mp4",
+   "vo": "vo/vo_03.wav",
+   "caption": "¡7 años!",
+   "src_in": 0.0,
+   "words": [
+    [
+     "¡7",
+     0.07,
+     0.37
+    ],
+    [
+     "años!",
+     0.37,
+     0.87
+    ]
+   ]
+  },
+  {
+   "video": "shots/x04.mp4",
+   "vo": "vo/vo_04.wav",
+   "caption": "MENTIRA.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "MENTIRA.",
+     0.18,
+     0.72
+    ]
+   ]
+  },
+  {
+   "video": "shots/x05.mp4",
+   "vo": "vo/vo_05.wav",
+   "caption": "Tu cuerpo no puede digerirlo así que hace esto:",
+   "src_in": 0.0,
+   "words": [
+    [
+     "Tu",
+     0.18,
+     0.28
+    ],
+    [
+     "cuerpo",
+     0.28,
+     0.48
+    ],
+    [
+     "no",
+     0.48,
+     0.68
+    ],
+    [
+     "puede",
+     0.68,
+     0.92
+    ],
+    [
+     "digerirlo",
+     0.92,
+     1.5
+    ],
+    [
+     "así",
+     1.74,
+     1.92
+    ],
+    [
+     "que",
+     1.92,
+     2.08
+    ],
+    [
+     "hace",
+     2.08,
+     2.24
+    ],
+    [
+     "esto:",
+     2.24,
+     2.58
+    ]
+   ]
+  },
+  {
+   "video": "shots/x06.mp4",
+   "vo": "vo/vo_06.wav",
+   "caption": "lo empuja por tus intestinos como un tobogán",
+   "src_in": 0.0,
+   "words": [
+    [
+     "lo",
+     0.17,
+     0.25
+    ],
+    [
+     "empuja",
+     0.25,
+     0.53
+    ],
+    [
+     "por",
+     0.53,
+     0.67
+    ],
+    [
+     "tus",
+     0.67,
+     0.81
+    ],
+    [
+     "intestinos",
+     0.81,
+     1.39
+    ],
+    [
+     "como",
+     1.39,
+     1.61
+    ],
+    [
+     "un",
+     1.61,
+     1.77
+    ],
+    [
+     "tobogán",
+     1.77,
+     2.33
+    ]
+   ]
+  },
+  {
+   "video": "shots/x07.mp4",
+   "vo": "vo/vo_07.wav",
+   "caption": "y sale por donde ya sabes casi entero.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "y",
+     0.0,
+     0.22
+    ],
+    [
+     "sale",
+     0.22,
+     0.6
+    ],
+    [
+     "por",
+     0.6,
+     0.84
+    ],
+    [
+     "donde",
+     0.84,
+     1.02
+    ],
+    [
+     "ya",
+     1.02,
+     1.28
+    ],
+    [
+     "sabes",
+     1.28,
+     1.64
+    ],
+    [
+     "casi",
+     1.88,
+     2.06
+    ],
+    [
+     "entero.",
+     2.06,
+     2.8
+    ]
+   ]
+  },
+  {
+   "video": "shots/x08.mp4",
+   "vo": "vo/vo_08.wav",
+   "caption": "Eso sí: tragar muchos seguidos",
+   "src_in": 0.0,
+   "words": [
+    [
+     "Eso",
+     0.23,
+     0.41
+    ],
+    [
+     "sí:",
+     0.41,
+     0.65
+    ],
+    [
+     "tragar",
+     0.95,
+     1.29
+    ],
+    [
+     "muchos",
+     1.29,
+     1.57
+    ],
+    [
+     "seguidos",
+     1.57,
+     2.13
+    ]
+   ],
+   "caption_y": 0.25
+  },
+  {
+   "video": "shots/x09.mp4",
+   "vo": "vo/vo_09.wav",
+   "caption": "puede tapar tu intestino.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "puede",
+     0.0,
+     0.3
+    ],
+    [
+     "tapar",
+     0.3,
+     0.78
+    ],
+    [
+     "tu",
+     0.78,
+     0.9
+    ],
+    [
+     "intestino.",
+     0.9,
+     1.48
+    ]
+   ]
+  },
+  {
+   "video": "shots/x10.mp4",
+   "vo": "vo/vo_10.wav",
+   "caption": "¿Cuántos chicles te has tragado tú?",
+   "src_in": 0.0,
+   "words": [
+    [
+     "¿Cuántos",
+     0.19,
+     0.51
+    ],
+    [
+     "chicles",
+     0.51,
+     0.85
+    ],
+    [
+     "te",
+     0.85,
+     1.03
+    ],
+    [
+     "has",
+     1.03,
+     1.11
+    ],
+    [
+     "tragado",
+     1.11,
+     1.45
+    ],
+    [
+     "tú?",
+     1.45,
+     1.67
+    ]
+   ],
+   "tail": 0.8
+  }
+ ],
+ "music": "music.wav"
+}
