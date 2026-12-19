@@ -79,7 +79,7 @@ for ln in lines:
         ln_n = ln_n.replace(a, b)
     key = [norm(x) for x in ln_n.split() if norm(x)][:2]
     near = lambda a, b: a == b or difflib.SequenceMatcher(None, a, b).ratio() >= 0.8  # voice may drop an "s"
-    while not (near(wn[k], key[0]) and (k + 1 >= len(wn) or near(wn[k + 1], key[1]))):
+    while not (near(wn[k], key[0]) and (len(key) < 2 or k + 1 >= len(wn) or near(wn[k + 1], key[1]))):
         k += 1
     starts.append(k)
     k += 1

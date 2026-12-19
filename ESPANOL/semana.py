@@ -54,7 +54,7 @@ def preparar(plan, base):
         habla = "\n".join(l[0] for l in v["lineas"])
         tabla = "\n".join(f"| {i} | {l[0]} | {l[1]} |" for i, l in enumerate(v["lineas"], 1))
         open(f"{d}/SCRIPT.md", "w", encoding="utf-8").write(
-            f"# {v['titulo']}\n\n- **Formato:** stickman 3D, protagonista **Nico**. Narrador: **Fernando Martinez**.\n"
+            f"# {v['titulo']}\n\n- **Formato:** stickman 3D, protagonista **Nico**. Narrador: **{v.get('voz', 'Fernando Martinez')}**.\n"
             f"- **Gancho en pantalla (cuadro 0):** {v['gancho']}\n- **Semana:** {plan['semana']}\n\n"
             f"## Guion para grabar (todo seguido, en un solo archivo)\n\n{habla}\n\n"
             f"**Notas para la voz:** tono casual y rápido, sin pausas largas; pausita antes del remate final.\n\n"
@@ -112,7 +112,7 @@ def armar(plan, base, only):
                                    capture_output=True, text=True).stdout)
         open(f"{d}/SUBIR.md", "w", encoding="utf-8").write(
             f"# Paquete para subir: {v['titulo']}\n\n"
-            f"- **Video:** `final.mp4` ({dur:.1f} s, 1080×1920, −14 LUFS). Voz: Fernando Martinez (ElevenLabs). Música, sonidos y efectos hechos en código.\n"
+            f"- **Video:** `final.mp4` ({dur:.1f} s, 1080×1920, −14 LUFS). Voz: {v.get('voz', 'Fernando Martinez (ElevenLabs)')}. Música, sonidos y efectos hechos en código.\n"
             f"- **Miniatura:** `{thumb}`.\n- **Contenido con IA:** las imágenes se hicieron con IA; márcalo siempre al subir (contenido generado con IA).\n\n"
             f"## YouTube Shorts\n**Título:** {v['titulo']}\n\n**Descripción:**\n```\n{v['descripcion']}\n\n"
             f"Fuentes: {', '.join(f.split(']')[0].lstrip('[') for f in v['fuentes'])}.\n{v['hashtags']}\n```\n\n"
