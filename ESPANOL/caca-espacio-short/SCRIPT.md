@@ -7,12 +7,12 @@
 ## Guion para grabar (todo seguido, en un solo archivo)
 
 ¿Qué pasa si haces caca en el espacio?
-Si no hay gravedad… flota.
-el baño es una aspiradora,
+Pues si no hay gravedad… ¡flota!
+¡Y el baño es una aspiradora!
 y tus líquidos se reciclan en agua para beber.
 ¡Los astronautas del Apolo dejaron…
 96 bolsas de caca en la Luna!
-¿Te dan ganas de ir al espacio?
+Y ahora… ¿te dan ganas de ir al espacio?
 
 **Notas para la voz:** tono casual y rápido, sin pausas largas; pausita antes del remate final.
 
@@ -25,12 +25,12 @@ y tus líquidos se reciclan en agua para beber.
 FRAME: close medium shot.
 
 MOMENT: Nico floats upside down holding his belly with both gloves, eyes huge, a few cartoon sweat drops floating around him. |
-| 2 | Si no hay gravedad… flota. | THE PLACE: the same space station module.
+| 2 | Pues si no hay gravedad… ¡flota! | THE PLACE: the same space station module.
 
 FRAME: medium shot.
 
 MOMENT: a small cartoon brown blob with tiny stink lines floats gently through the air between floating pencils; Nico, floating, pinches his nose and leans away, eyes wide. |
-| 3 | el baño es una aspiradora, | THE PLACE: a cartoon space toilet: a small metal seat with a funnel, a hose and leg straps, mounted on the wall.
+| 3 | ¡Y el baño es una aspiradora! | THE PLACE: a cartoon space toilet: a small metal seat with a funnel, a hose and leg straps, mounted on the wall.
 
 FRAME: medium shot.
 
@@ -50,7 +50,7 @@ MOMENT: three stickman astronauts in white retro 1960s suits with gold visors ti
 FRAME: medium shot.
 
 MOMENT: a big pile of white plastic bags with green cartoon stink lines sits on the Moon dust; Nico with his astronaut helmet visor up peeks from behind a rock, pinching his nose, eyes huge. |
-| 7 | ¿Te dan ganas de ir al espacio? | THE PLACE: a cartoon launch pad on a sunny day, a small red-and-white cartoon rocket behind.
+| 7 | Y ahora… ¿te dan ganas de ir al espacio? | THE PLACE: a cartoon launch pad on a sunny day, a small red-and-white cartoon rocket behind.
 
 FRAME: close medium shot.
 

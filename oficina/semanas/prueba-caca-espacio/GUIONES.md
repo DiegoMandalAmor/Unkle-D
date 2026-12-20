@@ -6,10 +6,10 @@ Cada guion en un mp3 aparte, con Fernando. Guarda cada uno como `<slug>.mp3` en 
 
 ```
 ¿Qué pasa si haces caca en el espacio?
-Si no hay gravedad… flota.
-el baño es una aspiradora,
+Pues si no hay gravedad… ¡flota!
+¡Y el baño es una aspiradora!
 y tus líquidos se reciclan en agua para beber.
 ¡Los astronautas del Apolo dejaron…
 96 bolsas de caca en la Luna!
-¿Te dan ganas de ir al espacio?
+Y ahora… ¿te dan ganas de ir al espacio?
 ```
