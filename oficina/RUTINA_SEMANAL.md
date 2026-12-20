@@ -40,3 +40,7 @@ Con clave de Gemini API los pasos 1–5 serían un solo script (menos tokens de 
 ## Nivel de efectos (decisión del usuario, 2026-12-19)
 - Por video: **2 sacudidas de 12 px**, **3 destellos** (2–3 si dura 20 s), **líneas de velocidad en 2 planos**, 3–4 zooms de golpe en palabras clave.
 - **Sin stickers de emoji** (se mantiene). Solo stickers de texto o imagen, centrados y lejos de la cara de Nico.
+
+## Ropa de Nico
+- Cada video lleva su propia ropa, acorde al tema: campo `"ropa"` en el plan (en inglés, para el prompt). Sin él, sudadera mostaza y short azul.
+- Se mantienen siempre: cabeza blanca, pelo castaño rizado, lentes redondos, guantes blancos y tenis rojos.

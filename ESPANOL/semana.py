@@ -25,7 +25,8 @@ HEAD = ("ONE single continuous vertical 9:16 image, one scene, one camera. NOT a
         "STYLE: exactly the same stylised 3D cartoon render as the reference character sheet (soft global illumination, glossy materials, "
         "vivid colours, Pixar-like but simple). Comic-book exaggerated expressions.\n\n"
         "NICO: the boy stickman from the reference three-panel character sheet (white ball head, no ears, drawn face, curly brown hair, "
-        "round glasses, mustard-yellow hoodie, navy shorts, white gloves, red sneakers). He has EXACTLY TWO ARMS and EXACTLY TWO LEGS, never more.\n\n")
+        "round glasses, {ropa}, white gloves, red sneakers). He has EXACTLY TWO ARMS and EXACTLY TWO LEGS, never more.\n\n")
+ROPA = "mustard-yellow hoodie, navy shorts"  # default outfit; a plan sets "ropa" per video to dress Nico for the topic
 TAIL = "\n\nNEGATIVE: no third arm, no extra hands, no extra limbs, no ears on Nico, no split screen, no other text."
 
 
@@ -62,7 +63,7 @@ def preparar(plan, base):
             f"## Datos y fuentes\n" + "\n".join(f"- {f}" for f in v["fuentes"]) + "\n")
         prompts = {}
         for i, (_, scene, text) in enumerate(v["lineas"], 1):
-            prompts[f"{v['prefix']}{i:02d}"] = HEAD + scene + f"\n\nTEXT: {text or 'none'}." + TAIL
+            prompts[f"{v['prefix']}{i:02d}"] = HEAD.format(ropa=v.get("ropa", ROPA)) + scene + f"\n\nTEXT: {text or 'none'}." + TAIL
         json.dump(prompts, open(f"{d}/frames/prompts.json", "w"), ensure_ascii=False, indent=1)
         json.dump(v.get("fx", {}), open(f"{d}/fx.json", "w"), ensure_ascii=False)
         json.dump(v.get("sfx", {}), open(f"{d}/sfx.json", "w"), ensure_ascii=False)
