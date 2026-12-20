@@ -90,6 +90,18 @@ total = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format
                               f"{d}/voice/original.mp3"], capture_output=True, text=True).stdout)
 os.makedirs(f"{d}/vo", exist_ok=True)
 os.makedirs(f"{d}/shots", exist_ok=True)
+caps = []
+for ln in lines:
+    c = ln.replace("…", " ")
+    for a_, b_ in NUMS:
+        c = c.replace(a_, b_)
+    caps.append(c.split())
+fxd = json.load(open(f"{d}/fx.json")) if os.path.exists(f"{d}/fx.json") else {}
+for k_, n_ in fxd.get("shift", {}).items():  # {"4": 3}: the first 3 words of line 4 stay on shot 3's image
+    i_ = int(k_) - 1
+    starts[i_] += n_
+    caps[i_ - 1], caps[i_] = caps[i_ - 1] + caps[i_][:n_], caps[i_][n_:]
+assert starts == sorted(starts) and len(set(starts)) == len(lines), starts
 moves = ["in", "out", "up", "in", "left", "out", "in", "down", "right", "in", "out", "up", "in", "left", "out"]
 shots = []
 for i, s in enumerate(starts):
@@ -121,10 +133,7 @@ for i, s in enumerate(starts):
         ff("-loop", "1", "-i", f"{d}/frames/{n}.png", "-vf",
            f"scale=2160:3840,zoompan=z='{zexpr}':x='{cx}':y='{cy}':d={fr}:s={W}x{H}:fps={FPS},format=yuv420p",
            "-frames:v", str(fr), "-c:v", "libx264", "-crf", "17", "-preset", "veryfast", f"{d}/{clip}")
-    cap = lines[i].replace("…", " ")
-    for a_, b_ in NUMS:
-        cap = cap.replace(a_, b_)
-    toks = cap.split()
+    toks = caps[i]
     shot = {"video": clip, "vo": vo, "caption": " ".join(toks), "src_in": 0.0,
             "words": word_times(toks, words[s:e + 1], a)}
     if i == len(lines) - 1:

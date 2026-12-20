@@ -35,8 +35,8 @@
     ],
     [
      "Pues si no hay gravedad… ¡flota!",
-     "THE PLACE: the same space station module.\n\nFRAME: medium shot.\n\nMOMENT: a small cartoon brown blob with tiny stink lines floats gently through the air between floating pencils; Nico, floating, pinches his nose and leans away, eyes wide.",
-     ""
+     "THE PLACE: the same bright cartoon space station module.\n\nFRAME: medium shot.\n\nMOMENT: a BIG cartoon brown poop blob (as big as Nico's head) with green stink lines floats in the middle of the air, together with other floating objects: an open book with loose pages drifting out of it, a yellow rubber duck, and a red apple with one bite taken out; Nico, floating, pinches his nose with one glove and leans away from the poop, eyes wide.",
+     "none, no text on the book pages"
     ],
     [
      "el baño es una aspiradora",
@@ -60,7 +60,7 @@
     ],
     [
      "Y ahora… ¿te dan ganas de ir al espacio?",
-     "THE PLACE: a cartoon launch pad on a sunny day, a small red-and-white cartoon rocket behind.\n\nFRAME: close medium shot.\n\nMOMENT: Nico holding his helmet under one arm, looks straight at the camera with a sheepish grin and one eyebrow raised, thumb pointing back at the rocket.",
+     "THE PLACE: a cartoon launch pad on a sunny day, a small red-and-white cartoon rocket behind.\n\nFRAME: close medium shot.\n\nMOMENT: Nico proudly poses for the camera like a hero, holding up in one glove a tied white plastic bag with green cartoon stink lines coming out of it, his astronaut helmet under the other arm, a sheepish grin and one eyebrow raised.",
      ""
     ]
    ],
@@ -115,7 +115,10 @@
      3,
      6
     ],
-    "hook_y": 880
+    "hook_y": 880,
+    "shift": {
+     "4": 3
+    }
    },
    "sfx": {
     "1": [

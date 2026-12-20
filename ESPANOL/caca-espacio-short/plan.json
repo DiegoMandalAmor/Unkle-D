@@ -100,7 +100,7 @@
   {
    "video": "shots/k03.mp4",
    "vo": "vo/vo_03.wav",
-   "caption": "el baño es una aspiradora",
+   "caption": "el baño es una aspiradora y tus líquidos",
    "src_in": 0.0,
    "words": [
     [
@@ -127,59 +127,59 @@
      "aspiradora",
      0.89,
      1.43
+    ],
+    [
+     "y",
+     1.43,
+     1.65
+    ],
+    [
+     "tus",
+     1.65,
+     1.81
+    ],
+    [
+     "líquidos",
+     1.81,
+     2.31
     ]
    ]
   },
   {
    "video": "shots/k04.mp4",
    "vo": "vo/vo_04.wav",
-   "caption": "y tus líquidos se reciclan en agua para beber.",
+   "caption": "se reciclan en agua para beber.",
    "src_in": 0.0,
    "words": [
     [
-     "y",
-     0.0,
-     0.22
-    ],
-    [
-     "tus",
-     0.22,
-     0.38
-    ],
-    [
-     "líquidos",
-     0.38,
-     0.88
-    ],
-    [
      "se",
-     0.88,
-     1.06
+     0.0,
+     0.18
     ],
     [
      "reciclan",
-     1.06,
-     1.6
+     0.18,
+     0.72
     ],
     [
      "en",
-     1.6,
-     1.78
+     0.72,
+     0.9
     ],
     [
      "agua",
-     1.78,
-     2.08
+     0.9,
+     1.2
     ],
     [
      "para",
-     2.08,
-     2.32
+     1.2,
+     1.44
     ],
     [
      "beber.",
-     2.32,
-     2.64
+     1.44,
+     1.76
     ]
    ]
   },

@@ -25,11 +25,11 @@ Y ahora… ¿te dan ganas de ir al espacio?
 FRAME: close medium shot.
 
 MOMENT: Nico floats upside down holding his belly with both gloves, eyes huge, a few cartoon sweat drops floating around him. |
-| 2 | Pues si no hay gravedad… ¡flota! | THE PLACE: the same space station module.
+| 2 | Pues si no hay gravedad… ¡flota! | THE PLACE: the same bright cartoon space station module.
 
 FRAME: medium shot.
 
-MOMENT: a small cartoon brown blob with tiny stink lines floats gently through the air between floating pencils; Nico, floating, pinches his nose and leans away, eyes wide. |
+MOMENT: a BIG cartoon brown poop blob (as big as Nico's head) with green stink lines floats in the middle of the air, together with other floating objects: an open book with loose pages drifting out of it, a yellow rubber duck, and a red apple with one bite taken out; Nico, floating, pinches his nose with one glove and leans away from the poop, eyes wide. |
 | 3 | el baño es una aspiradora | THE PLACE: a cartoon space toilet: a small metal seat with a funnel, a hose and leg straps, mounted on the wall.
 
 FRAME: medium shot.
@@ -54,7 +54,7 @@ MOMENT: a big pile of white plastic bags with green cartoon stink lines sits on 
 
 FRAME: close medium shot.
 
-MOMENT: Nico holding his helmet under one arm, looks straight at the camera with a sheepish grin and one eyebrow raised, thumb pointing back at the rocket. |
+MOMENT: Nico proudly poses for the camera like a hero, holding up in one glove a tied white plastic bag with green cartoon stink lines coming out of it, his astronaut helmet under the other arm, a sheepish grin and one eyebrow raised. |
 
 ## Datos y fuentes
 - [NASA: Universal Waste Management System, the ISS toilet](https://www.nasa.gov/humans-in-space/boldly-go-nasas-new-space-toilet-offers-more-comfort-improved-efficiency-for-deep-space-missions/)
