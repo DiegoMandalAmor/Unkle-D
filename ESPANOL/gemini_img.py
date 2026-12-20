@@ -10,7 +10,9 @@ from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REF = f"{ROOT}/canal/stickman/host/candidatos/host_v1.png"
-MODELS = ["gemini-3.1-flash-image", "gemini-3.1-flash-image-preview"]  # GA name first, preview as fallback
+# GA name first, preview as fallback. Cheap run (~0.03 USD/img, 768x1376): GEMINI_MODELS=gemini-3.1-flash-lite-image GEMINI_SIZE=
+MODELS = os.environ.get("GEMINI_MODELS", "gemini-3.1-flash-image,gemini-3.1-flash-image-preview").split(",")
+SIZE = os.environ.get("GEMINI_SIZE", "2K")
 URL = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
 
 plan = json.load(open(sys.argv[1], encoding="utf-8"))
@@ -22,7 +24,7 @@ todo = {k: p for k, p in imgs.items() if (k in sys.argv[2:]) or (not sys.argv[2:
 def gen(item):
     key, prompt = item
     body = json.dumps({"contents": [{"parts": [{"inline_data": {"mime_type": "image/png", "data": ref}}, {"text": prompt}]}],
-                       "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": "9:16", "imageSize": "2K"}}}).encode()
+                       "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": "9:16", **({"imageSize": SIZE} if SIZE else {})}}}).encode()
     for m in MODELS:
         req = urllib.request.Request(URL.format(m), body, {"Content-Type": "application/json", "x-goog-api-key": "set-by-proxy"})
         try:
