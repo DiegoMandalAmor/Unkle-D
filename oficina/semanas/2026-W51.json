@@ -1,0 +1,1454 @@
+{
+ "semana": "2026-W51",
+ "videos": [
+  {
+   "slug": "agujero-tierra-short",
+   "prefix": "a",
+   "titulo": "Saltar por un agujero que cruza la Tierra 🕳️",
+   "gancho": "¿Y SI SALTAS|AQUÍ DENTRO?",
+   "miniatura": [
+    "¿Y SI SALTAS",
+    "AQUÍ DENTRO?"
+   ],
+   "musica": [
+    62,
+    100,
+    "lab"
+   ],
+   "descripcion": "¿Qué pasaría si saltas por un túnel que atraviesa la Tierra? Tardarías unos 38 minutos en llegar al otro lado… y el viaje no termina ahí.\n¿Te lanzarías? Sí o No 👇",
+   "hashtags": "#shorts #quepasariasi #tierra #datoscuriosos #brainsnack",
+   "tiktok": "¿Qué pasa si saltas a un agujero que cruza la Tierra? 🌍 ¿Te lanzarías? #quepasariasi #tierra #fisica #datoscuriosos #brainsnack",
+   "comentario": "¿Te lanzarías? Sí o no 👇",
+   "fuentes": [
+    "[Gravity train (Wikipedia)](https://en.wikipedia.org/wiki/Gravity_train)",
+    "[Kola Superdeep Borehole (Wikipedia)](https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole)",
+    "[Earth's inner core (Wikipedia)](https://en.wikipedia.org/wiki/Earth%27s_inner_core)"
+   ],
+   "kling": [
+    1,
+    8
+   ],
+   "lineas": [
+    [
+     "¿Y si saltaras a un agujero que atraviesa toda la Tierra?",
+     "THE PLACE: a sunny green field; in the ground a huge perfectly round hole whose rocky walls drop into darkness, with a faint orange glow far below.\n\nFRAME: medium shot from the side of the hole.\n\nMOMENT: Nico crouches at the very edge, knees bent, arms swung back, about to jump in; eyes huge, nervous excited grin, curly hair lifted by warm air rising from the hole.",
+     ""
+    ],
+    [
+     "Sin aire, caerías casi veinte minutos.",
+     "THE PLACE: inside a long vertical rocky tunnel lit by small embedded crystals.\n\nFRAME: top-down shot looking down the tunnel.\n\nMOMENT: Nico falls head-first, arms and legs flailing, hoodie flapping, screaming; a big cartoon stopwatch tumbles next to him.",
+     ""
+    ],
+    [
+     "En el centro irías a más de veinticinco mil kilómetros por hora.",
+     "THE PLACE: deep inside the tunnel, rock walls blurred into streaks of orange light.\n\nFRAME: close medium shot, Nico flying straight at the camera.\n\nMOMENT: Nico rockets through at enormous speed, cheeks and glasses pushed back by the wind, hair streaming, speed lines everywhere.",
+     ""
+    ],
+    [
+     "Y ahí abajo hace casi tanto calor como en la superficie del Sol.",
+     "THE PLACE: the glowing yellow-white molten core of the Earth, bubbling lava around the tunnel.\n\nFRAME: medium shot.\n\nMOMENT: Nico zooms past the blazing core, sweating buckets, fanning himself with one glove; a cartoon thermometer next to him bursts at the top.",
+     ""
+    ],
+    [
+     "Luego irías frenando… hasta asomarte justo al otro lado del planeta.",
+     "THE PLACE: the other side of the world: a quiet beach with palm trees at night, a round hole in the sand.\n\nFRAME: low medium shot at sand level.\n\nMOMENT: Nico's head and shoulders pop gently out of the hole in the sand, hair messy, glasses crooked, dizzy surprised face; a small crab stares at him.",
+     ""
+    ],
+    [
+     "Treinta y ocho minutos de viaje. Pero si nadie te agarra…",
+     "THE PLACE: the same beach hole at night.\n\nFRAME: close medium shot.\n\nMOMENT: Nico grabs the sandy edge with both gloves, his fingers slipping, panicked face, sand crumbling under his hands.",
+     ""
+    ],
+    [
+     "vuelves a caer, y te quedas yendo y viniendo para siempre.",
+     "THE PLACE: a cartoon cross-section of the Earth (crust, mantle, glowing core) with a straight tunnel through the middle, on a dark blue background.\n\nFRAME: wide diagram shot.\n\nMOMENT: a small Nico is shown inside the tunnel with a big curved double-headed arrow from one side of the planet to the other; Nico looks dizzy, spiral eyes.",
+     ""
+    ],
+    [
+     "El agujero más hondo que hemos cavado mide doce kilómetros. Faltan doce mil setecientos.",
+     "THE PLACE: a dusty field with a tiny hole in the ground and a small hand shovel stuck in a dirt pile; far away on the horizon a road sign.\n\nFRAME: medium shot.\n\nMOMENT: Nico leans on the shovel, exhausted and covered in dirt, staring with disbelief at the far road sign that reads '12.700 km'.",
+     "only '12.700 km' on the sign"
+    ]
+   ],
+   "fx": {
+    "punch": [
+     [
+      1,
+      "Tierra"
+     ],
+     [
+      3,
+      "25.000"
+     ],
+     [
+      4,
+      "Sol"
+     ],
+     [
+      8,
+      "12.700"
+     ]
+    ],
+    "shake": [
+     [
+      3,
+      0.3,
+      0.8
+     ]
+    ],
+    "flash": [
+     3,
+     4
+    ],
+    "lines": [
+     2,
+     3
+    ],
+    "sticker": [
+     [
+      3,
+      1.5,
+      2.0,
+      "25.000 km/h",
+      50,
+      18
+     ],
+     [
+      6,
+      0.3,
+      1.6,
+      "38 MIN",
+      50,
+      52
+     ]
+    ]
+   },
+   "sfx": {
+    "1": [
+     [
+      0.4,
+      "up"
+     ],
+     [
+      2.0,
+      "whoosh"
+     ]
+    ],
+    "2": [
+     [
+      0.1,
+      "whoosh"
+     ],
+     [
+      0.8,
+      "tick"
+     ],
+     [
+      1.6,
+      "tick"
+     ]
+    ],
+    "3": [
+     [
+      0.1,
+      "whoosh"
+     ],
+     [
+      1.5,
+      "pop"
+     ],
+     [
+      2.5,
+      "whoosh"
+     ]
+    ],
+    "4": [
+     [
+      0.3,
+      "sizzle"
+     ],
+     [
+      2.0,
+      "pop_hi"
+     ],
+     [
+      3.0,
+      "boing"
+     ]
+    ],
+    "5": [
+     [
+      0.4,
+      "pop"
+     ],
+     [
+      1.8,
+      "ding"
+     ]
+    ],
+    "6": [
+     [
+      0.3,
+      "pop"
+     ],
+     [
+      1.2,
+      "rattle"
+     ],
+     [
+      2.2,
+      "down"
+     ]
+    ],
+    "7": [
+     [
+      0.3,
+      "whoosh"
+     ],
+     [
+      1.5,
+      "boing"
+     ],
+     [
+      2.8,
+      "whoosh"
+     ]
+    ],
+    "8": [
+     [
+      0.5,
+      "thud"
+     ],
+     [
+      3.0,
+      "ding"
+     ]
+    ]
+   },
+   "facebook": "Un túnel que cruza toda la Tierra: ¿saltarías? 🌍 #quepasariasi #ciencia"
+  },
+  {
+   "slug": "sin-dormir-short",
+   "prefix": "d",
+   "titulo": "¿Cuánto aguantas sin dormir? 😵",
+   "gancho": "¿11 DÍAS|SIN DORMIR?",
+   "miniatura": [
+    "¿11 DÍAS",
+    "SIN DORMIR?"
+   ],
+   "musica": [
+    60,
+    92,
+    "sea"
+   ],
+   "descripcion": "¿Qué le pasa al cerebro si no duermes? En 1964 un chico de 17 años estuvo 11 días despierto. Esto fue lo que vivió.\n¿Cuál es tu récord sin dormir? 👇",
+   "hashtags": "#shorts #sueño #cerebro #datoscuriosos #brainsnack",
+   "tiktok": "Estuvo 11 días sin dormir y esto le pasó a su cerebro 😵 ¿Cuál es tu récord? #sueño #cerebro #datoscuriosos #ciencia #brainsnack",
+   "comentario": "¿Cuál es tu récord sin dormir? 👇",
+   "fuentes": [
+    "[Randy Gardner sleep deprivation experiment (Wikipedia)](https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment)",
+    "[Sleep deprivation (Wikipedia)](https://en.wikipedia.org/wiki/Sleep_deprivation)"
+   ],
+   "kling": [
+    1,
+    8
+   ],
+   "lineas": [
+    [
+     "¿Cuánto aguantarías sin dormir? Alguien lo intentó de verdad.",
+     "THE PLACE: a messy teenage bedroom at night, a wall clock and a desk lamp on.\n\nFRAME: medium shot.\n\nMOMENT: Nico sits on the edge of his bed with huge wide-open eyes, holding his eyelids open with his gloved fingers, a giant cup of coffee next to him.",
+     ""
+    ],
+    [
+     "En mil novecientos sesenta y cuatro, un chico de diecisiete años, Randy Gardner, dejó de dormir.",
+     "THE PLACE: a 1960s bedroom with retro wallpaper and an old radio; a wall calendar.\n\nFRAME: medium shot.\n\nMOMENT: Nico stands proudly with a hand on his chest next to a big wall calendar, energetic and confident, thumbs up.",
+     "only '1964' on the calendar"
+    ],
+    [
+     "Al segundo día ya no podía enfocar la vista.",
+     "THE PLACE: the same retro room, an eye chart on the wall.\n\nFRAME: close medium shot.\n\nMOMENT: Nico squints at the eye chart, glasses pushed up on his forehead, the letters on the chart blurry, his eyes crossed.",
+     ""
+    ],
+    [
+     "Al cuarto día veía cosas que no existían: confundió una señal de tráfico con una persona.",
+     "THE PLACE: a sidewalk at dusk with a street sign on a pole.\n\nFRAME: medium shot.\n\nMOMENT: Nico politely shakes hands with the street sign as if it were a person, dark circles under his eyes, sleepy smile.",
+     ""
+    ],
+    [
+     "Al final le pidieron restar de siete en siete desde cien… y se quedó en sesenta y cinco.",
+     "THE PLACE: a simple room with a chalkboard.\n\nFRAME: medium shot.\n\nMOMENT: Nico stands at the chalkboard with chalk in hand, totally frozen and confused, mouth open, a few subtraction numbers written and then a big question mark.",
+     "only '100, 93, 86, 79, 72, 65 ?' on the chalkboard"
+    ],
+    [
+     "Aguantó once días y veinticinco minutos.",
+     "THE PLACE: the retro bedroom, morning light, the wall calendar full of red crosses.\n\nFRAME: medium shot.\n\nMOMENT: Nico stands like a zombie, huge eye bags, hair messy, arms hanging, swaying, next to the calendar crossed out day after day.",
+     ""
+    ],
+    [
+     "¿Y luego? Durmió catorce horas seguidas… y se recuperó.",
+     "THE PLACE: a cozy bed with a fluffy pillow, moonlight through the window.\n\nFRAME: medium shot.\n\nMOMENT: Nico sleeps deeply and happily in bed, drool on the pillow, a big floating 'Zzz' above him.",
+     "only 'Zzz'"
+    ],
+    [
+     "Pero ese récord ya no se cuenta: es tan peligroso que Guinness dejó de registrarlo. Así que… a dormir.",
+     "THE PLACE: Nico's bedroom at night, lamp on.\n\nFRAME: medium shot.\n\nMOMENT: Nico in pajamas with a nightcap points at the camera with a stern finger like a teacher, then a big yawn, holding a pillow under his arm.",
+     ""
+    ]
+   ],
+   "fx": {
+    "punch": [
+     [
+      1,
+      "dormir"
+     ],
+     [
+      4,
+      "persona"
+     ],
+     [
+      6,
+      "11"
+     ]
+    ],
+    "shake": [
+     [
+      4,
+      0.4,
+      0.7
+     ]
+    ],
+    "flash": [
+     2,
+     6
+    ],
+    "lines": [
+     1
+    ],
+    "sticker": [
+     [
+      2,
+      1.2,
+      1.8,
+      "1964",
+      50,
+      55
+     ],
+     [
+      6,
+      0.3,
+      1.8,
+      "11 DÍAS",
+      50,
+      55
+     ],
+     [
+      8,
+      "Así",
+      2.2,
+      "canal/stickman/zzz.png",
+      55,
+      22
+     ]
+    ]
+   },
+   "sfx": {
+    "1": [
+     [
+      0.3,
+      "ding"
+     ],
+     [
+      1.8,
+      "tick"
+     ]
+    ],
+    "2": [
+     [
+      0.2,
+      "whoosh"
+     ],
+     [
+      1.2,
+      "pop"
+     ]
+    ],
+    "3": [
+     [
+      0.3,
+      "boing"
+     ]
+    ],
+    "4": [
+     [
+      0.3,
+      "step"
+     ],
+     [
+      1.5,
+      "boing"
+     ],
+     [
+      3.0,
+      "pop_hi"
+     ]
+    ],
+    "5": [
+     [
+      0.5,
+      "tick"
+     ],
+     [
+      1.5,
+      "tick"
+     ],
+     [
+      3.5,
+      "down"
+     ]
+    ],
+    "6": [
+     [
+      0.3,
+      "thud"
+     ],
+     [
+      1.0,
+      "pop"
+     ]
+    ],
+    "7": [
+     [
+      0.5,
+      "bubbles"
+     ],
+     [
+      1.6,
+      "sparkle"
+     ]
+    ],
+    "8": [
+     [
+      0.3,
+      "pop"
+     ],
+     [
+      2.5,
+      "ding"
+     ]
+    ]
+   },
+   "facebook": "11 días sin dormir: esto le pasó a su cerebro 😵 ¿Tu récord? #datoscuriosos #sueño"
+  },
+  {
+   "slug": "wombat-cubos-short",
+   "prefix": "w",
+   "titulo": "Este animal hace caca en CUBOS 💩",
+   "gancho": "¡CACA EN|FORMA DE CUBO!",
+   "miniatura": [
+    "¡CACA EN",
+    "CUBOS!"
+   ],
+   "musica": [
+    65,
+    108,
+    "lab"
+   ],
+   "descripcion": "El wombat hace caca en forma de cubo, y la ciencia tardó años en descubrir por qué. Ganó hasta un premio Ig Nobel.\n¿Lo sabías? Sí o No 👇",
+   "hashtags": "#shorts #wombat #animales #datoscuriosos #brainsnack",
+   "tiktok": "El wombat hace caca en forma de cubo 💩 ¿Lo sabías? #wombat #animales #datoscuriosos #animalesraros #brainsnack",
+   "comentario": "¿Sabías esto? Sí o no 👇",
+   "fuentes": [
+    "[Wombat (Wikipedia)](https://en.wikipedia.org/wiki/Wombat)",
+    "[Ig Nobel Prize 2019 (Wikipedia)](https://en.wikipedia.org/wiki/List_of_Ig_Nobel_Prize_winners)",
+    "[Yang et al. 2021, Soft Matter: How do wombats make cubed poo?](https://doi.org/10.1039/D0SM01230K)"
+   ],
+   "kling": [
+    1,
+    8
+   ],
+   "lineas": [
+    [
+     "Este animal hace caca… en forma de cubo.",
+     "THE PLACE: an Australian bush clearing at sunset, a big rock.\n\nFRAME: medium shot.\n\nMOMENT: Nico crouches next to a cute chubby cartoon wombat (stocky brown furry marsupial, small round ears), pointing in shock at a neat little stack of brown cubes on the rock; jaw dropped.",
+     ""
+    ],
+    [
+     "Es el wombat, un marsupial de Australia, y deja entre ochenta y cien cubitos por noche.",
+     "THE PLACE: the Australian bush at night, moonlight.\n\nFRAME: wide medium shot.\n\nMOMENT: the cute cartoon wombat walks proudly leaving a line of small brown cubes behind it; Nico follows counting them on his fingers, amazed.",
+     ""
+    ],
+    [
+     "¿Por qué cubos? Durante años nadie lo sabía.",
+     "THE PLACE: a cartoon science lab with a whiteboard.\n\nFRAME: medium shot.\n\nMOMENT: Nico in a lab coat scratches his head in front of a whiteboard covered in question marks and a drawing of a cube.",
+     ""
+    ],
+    [
+     "Hasta que unos científicos estudiaron sus intestinos… literalmente.",
+     "THE PLACE: the cartoon science lab.\n\nFRAME: medium shot.\n\nMOMENT: Nico in a lab coat and big goggles pulls a very long cartoon pink rubber tube (a stylised intestine) across a lab table, measuring it with a tape, grossed-out funny face.",
+     ""
+    ],
+    [
+     "Las paredes del intestino tienen zonas duras y zonas blandas, y van moldeando las esquinas.",
+     "THE PLACE: a clean cartoon diagram on a light blue background.\n\nFRAME: close shot, diagram style.\n\nMOMENT: a simple cartoon tube with stiff dark stripes and soft light stripes squeezing a brown blob into a cube shape step by step; Nico points at it with a pointer stick. Absolutely no labels, no words, no letters anywhere.",
+     ""
+    ],
+    [
+     "El descubrimiento ganó un premio Ig Nobel en dos mil diecinueve.",
+     "THE PLACE: a small stage with a spotlight and a red curtain.\n\nFRAME: medium shot.\n\nMOMENT: Nico holds up a shiny trophy shaped like a small brown cube, proud and laughing, confetti falling.",
+     ""
+    ],
+    [
+     "¿Y para qué? Los apila sobre piedras y troncos para marcar su territorio… y los cubos no ruedan.",
+     "THE PLACE: the Australian bush, a fallen log.\n\nFRAME: close medium shot.\n\nMOMENT: the cute cartoon wombat carefully places a brown cube on top of a log like a flag; Nico tries to roll a cube down the log and it does not roll, he looks surprised.",
+     ""
+    ],
+    [
+     "La naturaleza inventó los dados… y los hizo de caca.",
+     "THE PLACE: the Australian bush at sunset.\n\nFRAME: medium shot.\n\nMOMENT: Nico, holding his nose with one glove, looks at the camera with a disgusted but amused face while the cute wombat sits proudly next to a tidy pyramid of brown cubes.",
+     ""
+    ]
+   ],
+   "fx": {
+    "punch": [
+     [
+      1,
+      "cubo"
+     ],
+     [
+      6,
+      "Nobel"
+     ],
+     [
+      8,
+      "caca"
+     ]
+    ],
+    "shake": [
+     [
+      8,
+      0.5,
+      0.6
+     ]
+    ],
+    "flash": [
+     1,
+     6
+    ],
+    "lines": [
+     2
+    ],
+    "sticker": [
+     [
+      2,
+      2.5,
+      1.8,
+      "80-100",
+      50,
+      55
+     ],
+     [
+      6,
+      1.0,
+      1.8,
+      "IG NOBEL",
+      50,
+      55
+     ]
+    ]
+   },
+   "sfx": {
+    "1": [
+     [
+      0.3,
+      "boing"
+     ],
+     [
+      1.6,
+      "pop"
+     ]
+    ],
+    "2": [
+     [
+      0.5,
+      "pop"
+     ],
+     [
+      1.0,
+      "pop"
+     ],
+     [
+      1.5,
+      "pop_hi"
+     ]
+    ],
+    "3": [
+     [
+      0.4,
+      "tick"
+     ]
+    ],
+    "4": [
+     [
+      0.3,
+      "whoosh"
+     ],
+     [
+      1.8,
+      "splash"
+     ]
+    ],
+    "5": [
+     [
+      0.5,
+      "pop"
+     ],
+     [
+      2.0,
+      "clink"
+     ]
+    ],
+    "6": [
+     [
+      0.3,
+      "ding"
+     ],
+     [
+      1.0,
+      "sparkle"
+     ]
+    ],
+    "7": [
+     [
+      1.5,
+      "thud"
+     ],
+     [
+      3.0,
+      "boing"
+     ]
+    ],
+    "8": [
+     [
+      0.5,
+      "pop"
+     ],
+     [
+      2.0,
+      "boing"
+     ]
+    ]
+   },
+   "facebook": "Este animal hace caca en cubos 💩 ¿Lo sabías? #animales #datoscuriosos"
+  },
+  {
+   "slug": "cleopatra-iphone-short",
+   "prefix": "c",
+   "titulo": "Cleopatra vivió más cerca del iPhone 📱",
+   "gancho": "CLEOPATRA|¿MÁS CERCA DEL IPHONE?",
+   "miniatura": [
+    "CLEOPATRA",
+    "vs IPHONE"
+   ],
+   "musica": [
+    62,
+    96,
+    "sea"
+   ],
+   "descripcion": "Cleopatra vivió más cerca de nuestra época que de la construcción de las pirámides de Egipto. El tiempo es más largo de lo que crees.\n¿Qué dato de historia te voló la cabeza? 👇",
+   "hashtags": "#shorts #historia #cleopatra #datoscuriosos #brainsnack",
+   "tiktok": "Cleopatra vivió más cerca del iPhone que de las pirámides 😮 ¿Lo sabías? #historia #cleopatra #egipto #datoscuriosos #brainsnack",
+   "comentario": "¿Lo sabías? 👇",
+   "fuentes": [
+    "[Cleopatra (Wikipedia)](https://en.wikipedia.org/wiki/Cleopatra)",
+    "[Great Pyramid of Giza (Wikipedia)](https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza)",
+    "[Woolly mammoth: Wrangel Island (Wikipedia)](https://en.wikipedia.org/wiki/Woolly_mammoth)",
+    "[iPhone (1st generation) (Wikipedia)](https://en.wikipedia.org/wiki/IPhone_(1st_generation))"
+   ],
+   "kling": [
+    1,
+    8
+   ],
+   "lineas": [
+    [
+     "Cleopatra vivió más cerca del iPhone… que de las pirámides.",
+     "THE PLACE: the Egyptian desert with the pyramids of Giza far behind.\n\nFRAME: medium shot.\n\nMOMENT: Nico stands between a stickman Cleopatra (white ball head, black bob wig with a gold headband, white dress) and a giant floating modern smartphone with a blank screen; Nico looks shocked, pointing at both.",
+     ""
+    ],
+    [
+     "La Gran Pirámide se construyó hace unos cuatro mil quinientos años.",
+     "THE PLACE: ancient Egypt, the Great Pyramid half built, ramps and blocks.\n\nFRAME: wide shot.\n\nMOMENT: Nico wearing a tiny builder helmet pushes a huge stone block up a ramp, sweating, the unfinished pyramid behind him.",
+     ""
+    ],
+    [
+     "Cleopatra nació casi dos mil quinientos años después.",
+     "THE PLACE: a golden Egyptian palace hall with columns.\n\nFRAME: medium shot.\n\nMOMENT: the stickman Cleopatra sits on a throne, and Nico, as a palace visitor, gives her a birthday cake with candles, both smiling.",
+     ""
+    ],
+    [
+     "Y del iPhone la separan solo unos dos mil años.",
+     "THE PLACE: a modern city street at night with neon lights.\n\nFRAME: medium shot.\n\nMOMENT: the stickman Cleopatra holds a modern smartphone taking a selfie with Nico, both making peace signs, she looks delighted.",
+     ""
+    ],
+    [
+     "O sea, para ella las pirámides ya eran ruinas antiguas… como para nosotros los romanos.",
+     "THE PLACE: the pyramids of Giza, old and weathered, sand dunes.\n\nFRAME: medium shot.\n\nMOMENT: the stickman Cleopatra wears sunglasses and a tourist hat taking a photo of the old pyramids; Nico next to her holds a tourist map.",
+     ""
+    ],
+    [
+     "Y otra más rara: cuando se construían las pirámides, todavía había mamuts vivos.",
+     "THE PLACE: a snowy island with tundra.\n\nFRAME: wide medium shot.\n\nMOMENT: a big cartoon woolly mammoth stands in the snow; Nico, in a winter coat over his hoodie, stares up at it with his jaw dropped.",
+     ""
+    ],
+    [
+     "Ah, y Cleopatra ni siquiera era egipcia: su familia venía de Grecia.",
+     "THE PLACE: a Greek temple with white columns and blue sea.\n\nFRAME: medium shot.\n\nMOMENT: the stickman Cleopatra (same as before: plain white ball head like Nico, simple cartoon face, black bob wig with a gold headband, white dress) waves hello in front of the Greek temple; Nico holds a small Greek flag with a surprised face.",
+     ""
+    ],
+    [
+     "El tiempo es mucho más largo… de lo que crees.",
+     "THE PLACE: a very long road made of a timeline stretching to the horizon, with tiny pyramids far away at the start and a tiny phone at the end; the road has plain white dashed lines only, no numbers, no years, no writing.\n\nFRAME: wide shot.\n\nMOMENT: Nico stands in the middle of the endless timeline road with his hands on his head, overwhelmed, looking at how far everything is.",
+     ""
+    ]
+   ],
+   "fx": {
+    "punch": [
+     [
+      1,
+      "iPhone"
+     ],
+     [
+      3,
+      "2.500"
+     ],
+     [
+      6,
+      "mamuts"
+     ]
+    ],
+    "shake": [
+     [
+      6,
+      0.6,
+      0.6
+     ]
+    ],
+    "flash": [
+     1,
+     6
+    ],
+    "lines": [
+     2
+    ],
+    "sticker": [
+     [
+      3,
+      1.0,
+      1.8,
+      "2.500 AÑOS",
+      50,
+      55
+     ],
+     [
+      4,
+      1.0,
+      1.8,
+      "2.000 AÑOS",
+      50,
+      55
+     ]
+    ],
+    "caption_y": {
+     "8": 0.2
+    }
+   },
+   "sfx": {
+    "1": [
+     [
+      0.3,
+      "whoosh"
+     ],
+     [
+      1.8,
+      "ding"
+     ]
+    ],
+    "2": [
+     [
+      0.4,
+      "thud"
+     ],
+     [
+      1.6,
+      "thud"
+     ]
+    ],
+    "3": [
+     [
+      0.5,
+      "sparkle"
+     ],
+     [
+      2.0,
+      "pop"
+     ]
+    ],
+    "4": [
+     [
+      0.4,
+      "pop_hi"
+     ],
+     [
+      1.4,
+      "clink"
+     ]
+    ],
+    "5": [
+     [
+      0.5,
+      "pop"
+     ],
+     [
+      2.5,
+      "boing"
+     ]
+    ],
+    "6": [
+     [
+      0.5,
+      "thud"
+     ],
+     [
+      2.0,
+      "boing"
+     ]
+    ],
+    "7": [
+     [
+      0.4,
+      "pop"
+     ],
+     [
+      1.8,
+      "ding"
+     ]
+    ],
+    "8": [
+     [
+      0.3,
+      "whoosh"
+     ],
+     [
+      2.0,
+      "down"
+     ]
+    ]
+   },
+   "facebook": "Cleopatra está más cerca del iPhone que de las pirámides 😮 ¿Lo sabías? #historia #datoscuriosos"
+  },
+  {
+   "slug": "tiburones-arboles-short",
+   "prefix": "t",
+   "titulo": "Los tiburones son más VIEJOS que los árboles 🦈",
+   "gancho": "¿MÁS VIEJOS QUE|LOS ÁRBOLES?",
+   "miniatura": [
+    "MÁS VIEJOS",
+    "QUE LOS ÁRBOLES"
+   ],
+   "musica": [
+    57,
+    96,
+    "sea"
+   ],
+   "descripcion": "Los tiburones existen desde hace unos 450 millones de años; los primeros árboles, unos 385. Sobrevivieron a 4 extinciones masivas.\n¿Lo sabías? Sí o No 👇",
+   "hashtags": "#shorts #tiburones #animales #datoscuriosos #brainsnack",
+   "tiktok": "Los tiburones son más viejos que los árboles 🦈🌳 ¿Lo sabías? #tiburones #animales #datoscuriosos #naturaleza #brainsnack",
+   "comentario": "¿Lo sabías? Sí o no 👇",
+   "fuentes": [
+    "[Shark: evolution (Wikipedia)](https://en.wikipedia.org/wiki/Shark)",
+    "[Wattieza, early tree (Wikipedia)](https://en.wikipedia.org/wiki/Wattieza)",
+    "[Greenland shark (Wikipedia)](https://en.wikipedia.org/wiki/Greenland_shark)"
+   ],
+   "kling": [
+    1,
+    8
+   ],
+   "lineas": [
+    [
+     "Los tiburones son más viejos… que los árboles.",
+     "THE PLACE: a split scene: on the left a deep blue ocean, on the right a lonely tree on land.\n\nFRAME: medium shot.\n\nMOMENT: Nico stands in the middle in a diving mask, a friendly cartoon shark pokes out of the water on one side, Nico points from the shark to the tree, shocked.",
+     ""
+    ],
+    [
+     "Los primeros tiburones nadaban hace unos cuatrocientos cincuenta millones de años.",
+     "THE PLACE: a prehistoric ocean full of strange shells and jellyfish.\n\nFRAME: medium shot underwater.\n\nMOMENT: Nico in scuba gear swims next to a small primitive cartoon shark, waving at it with a big smile.",
+     ""
+    ],
+    [
+     "Los primeros árboles aparecieron hace unos trescientos ochenta y cinco millones.",
+     "THE PLACE: a bare rocky prehistoric land with the first strange tall fern-like trees.\n\nFRAME: medium shot.\n\nMOMENT: Nico waters a tiny strange tree with a watering can, proud gardener face.",
+     ""
+    ],
+    [
+     "O sea, durante más de sesenta millones de años hubo tiburones… y ni un solo árbol.",
+     "THE PLACE: a bare rocky prehistoric coast, no plants on land, a shark fin in the sea.\n\nFRAME: wide medium shot.\n\nMOMENT: Nico sits on a bare rock looking around for shade with a hand over his eyes, sweating, while a shark fin circles in the water behind him.",
+     ""
+    ],
+    [
+     "También son más viejos que los dinosaurios, por más de doscientos millones de años.",
+     "THE PLACE: a prehistoric beach with volcano in the distance.\n\nFRAME: medium shot.\n\nMOMENT: a cartoon dinosaur on the beach looks surprised at a cartoon shark that gives it a sly smile from the water; Nico between them laughing.",
+     ""
+    ],
+    [
+     "Y han sobrevivido a cuatro extinciones masivas.",
+     "THE PLACE: a dramatic sky with a falling meteor and volcanoes.\n\nFRAME: medium shot underwater looking up.\n\nMOMENT: a cool cartoon shark wearing sunglasses calmly swims while chaos happens above the water; Nico, in scuba gear, gives a thumbs up next to it.",
+     ""
+    ],
+    [
+     "Hay uno, el tiburón de Groenlandia, que puede vivir unos cuatrocientos años.",
+     "THE PLACE: a dark icy Arctic ocean.\n\nFRAME: medium shot underwater.\n\nMOMENT: a big slow grey Greenland shark with a tiny grey beard and a cane swims calmly; Nico swims next to it holding a birthday cake full of candles.",
+     ""
+    ],
+    [
+     "Así que ese tiburón… es más viejo que los bosques.",
+     "THE PLACE: a forest at the edge of the sea.\n\nFRAME: medium shot.\n\nMOMENT: Nico stands between the trees and the sea looking at a cartoon shark peeking out of the water and smiling; Nico bows to it respectfully.",
+     ""
+    ]
+   ],
+   "fx": {
+    "punch": [
+     [
+      1,
+      "árboles"
+     ],
+     [
+      2,
+      "450"
+     ],
+     [
+      6,
+      "extinciones"
+     ]
+    ],
+    "shake": [
+     [
+      6,
+      0.4,
+      0.7
+     ]
+    ],
+    "flash": [
+     1,
+     7
+    ],
+    "lines": [],
+    "sticker": [
+     [
+      2,
+      1.5,
+      1.8,
+      "450 M",
+      50,
+      55
+     ],
+     [
+      3,
+      1.5,
+      1.8,
+      "385 M",
+      50,
+      55
+     ]
+    ]
+   },
+   "sfx": {
+    "1": [
+     [
+      0.3,
+      "splash"
+     ],
+     [
+      1.8,
+      "ding"
+     ]
+    ],
+    "2": [
+     [
+      0.3,
+      "bubbles"
+     ],
+     [
+      1.5,
+      "pop"
+     ]
+    ],
+    "3": [
+     [
+      0.5,
+      "pop"
+     ],
+     [
+      2.0,
+      "sparkle"
+     ]
+    ],
+    "4": [
+     [
+      0.5,
+      "whoosh"
+     ],
+     [
+      2.5,
+      "boing"
+     ]
+    ],
+    "5": [
+     [
+      0.4,
+      "thud"
+     ],
+     [
+      2.0,
+      "pop_hi"
+     ]
+    ],
+    "6": [
+     [
+      0.3,
+      "thud"
+     ],
+     [
+      1.3,
+      "whoosh"
+     ]
+    ],
+    "7": [
+     [
+      0.3,
+      "bubbles"
+     ],
+     [
+      2.5,
+      "ding"
+     ]
+    ],
+    "8": [
+     [
+      0.5,
+      "splash"
+     ],
+     [
+      2.0,
+      "pop"
+     ]
+    ]
+   },
+   "facebook": "Los tiburones ya existían antes que los árboles 🦈 ¿Lo sabías? #animales #datoscuriosos"
+  },
+  {
+   "slug": "venus-dia-short",
+   "prefix": "v",
+   "titulo": "En Venus un día dura más que un AÑO 🪐",
+   "gancho": "EN VENUS 1 DÍA|DURA MÁS QUE 1 AÑO",
+   "miniatura": [
+    "1 DÍA >",
+    "1 AÑO"
+   ],
+   "musica": [
+    64,
+    100,
+    "lab"
+   ],
+   "descripcion": "En Venus, girar sobre sí mismo tarda 243 días y dar la vuelta al Sol, 225. Y ese no es el dato más raro de Venus.\n¿Vivirías en Venus? 👇",
+   "hashtags": "#shorts #venus #espacio #datoscuriosos #brainsnack",
+   "tiktok": "En Venus un día dura más que un año 🪐 ¿Vivirías ahí? #venus #espacio #astronomia #datoscuriosos #brainsnack",
+   "comentario": "¿Vivirías en Venus? 👇",
+   "fuentes": [
+    "[Venus (Wikipedia)](https://en.wikipedia.org/wiki/Venus)",
+    "[NASA: Venus facts](https://science.nasa.gov/venus/facts/)"
+   ],
+   "kling": [
+    1,
+    8
+   ],
+   "lineas": [
+    [
+     "En Venus un día dura más… que un año.",
+     "THE PLACE: outer space with stars, a big yellow-orange cloudy planet Venus.\n\nFRAME: medium shot.\n\nMOMENT: Nico in a cartoon astronaut suit with a clear bubble helmet floats in front of Venus, holding a calendar in one hand and a clock in the other, totally confused.",
+     ""
+    ],
+    [
+     "Venus tarda doscientos veinticinco días en dar la vuelta al Sol: ese es su año.",
+     "THE PLACE: space, the Sun on one side, Venus on a dotted orbit line.\n\nFRAME: wide shot.\n\nMOMENT: Nico rides on top of Venus like a carousel horse going around the Sun, holding on, hair flying.",
+     ""
+    ],
+    [
+     "Pero para girar una vez sobre sí mismo tarda doscientos cuarenta y tres.",
+     "THE PLACE: space near Venus, a big yellow-orange cloudy planet (NOT grey, NOT the Moon).\n\nFRAME: medium shot.\n\nMOMENT: Nico pushes the planet Venus with both hands to make it spin, straining, the planet barely moving, a slow snail drawn on its surface.",
+     ""
+    ],
+    [
+     "Y encima gira al revés: allí el Sol sale por el oeste.",
+     "THE PLACE: the orange rocky surface of Venus under thick yellow clouds, a dim sun rising.\n\nFRAME: medium shot.\n\nMOMENT: Nico stands on the surface holding a compass, looking at the rising sun, then at the compass, very confused, a big arrow pointing 'W'.",
+     "only 'W' on the compass"
+    ],
+    [
+     "Y no es buen sitio para vacaciones: la superficie está a unos cuatrocientos sesenta grados.",
+     "THE PLACE: the hot orange surface of Venus with heat waves.\n\nFRAME: medium shot.\n\nMOMENT: Nico in a beach chair with sunglasses and a drink, his astronaut suit smoking, a cartoon thermometer next to him bursting at the top.",
+     ""
+    ],
+    [
+     "Es más caliente que Mercurio, aunque está más lejos del Sol.",
+     "THE PLACE: space with the Sun, small grey Mercury and orange Venus.\n\nFRAME: wide shot.\n\nMOMENT: Nico stands between Mercury and Venus holding a thermometer toward each one; the one toward Venus is boiling red, Nico is surprised.",
+     ""
+    ],
+    [
+     "Y la presión es como estar a casi un kilómetro bajo el mar.",
+     "THE PLACE: the surface of Venus, heavy yellow air.\n\nFRAME: medium shot.\n\nMOMENT: Nico in his astronaut suit is squashed flat like a pancake by the heavy air, eyes bulging, a submarine floating oddly nearby.",
+     ""
+    ],
+    [
+     "Así que en Venus cumplirías años… antes de que se acabe el día.",
+     "THE PLACE: a small cozy base on Venus with a window to the orange sky.\n\nFRAME: medium shot.\n\nMOMENT: Nico in a party hat blows out candles on a birthday cake while a clock on the wall still shows noon; he shrugs at the camera, amused.",
+     ""
+    ]
+   ],
+   "fx": {
+    "punch": [
+     [
+      1,
+      "año"
+     ],
+     [
+      3,
+      "243"
+     ],
+     [
+      5,
+      "460"
+     ]
+    ],
+    "shake": [
+     [
+      7,
+      0.3,
+      0.7
+     ]
+    ],
+    "flash": [
+     1,
+     5
+    ],
+    "lines": [
+     2
+    ],
+    "sticker": [
+     [
+      2,
+      2.0,
+      1.8,
+      "225 DÍAS",
+      50,
+      55
+     ],
+     [
+      3,
+      1.5,
+      1.8,
+      "243 DÍAS",
+      50,
+      55
+     ]
+    ],
+    "hook_secs": 1.8
+   },
+   "sfx": {
+    "1": [
+     [
+      0.3,
+      "whoosh"
+     ],
+     [
+      1.8,
+      "ding"
+     ]
+    ],
+    "2": [
+     [
+      0.4,
+      "whoosh"
+     ],
+     [
+      2.0,
+      "pop"
+     ]
+    ],
+    "3": [
+     [
+      0.5,
+      "rattle"
+     ],
+     [
+      2.5,
+      "boing"
+     ]
+    ],
+    "4": [
+     [
+      0.5,
+      "pop"
+     ],
+     [
+      2.0,
+      "boing"
+     ]
+    ],
+    "5": [
+     [
+      0.3,
+      "sizzle"
+     ],
+     [
+      2.5,
+      "pop_hi"
+     ]
+    ],
+    "6": [
+     [
+      0.5,
+      "pop"
+     ],
+     [
+      2.0,
+      "sizzle"
+     ]
+    ],
+    "7": [
+     [
+      0.3,
+      "down"
+     ],
+     [
+      1.5,
+      "thud"
+     ]
+    ],
+    "8": [
+     [
+      0.5,
+      "sparkle"
+     ],
+     [
+      2.5,
+      "ding"
+     ]
+    ]
+   },
+   "facebook": "En Venus un día dura más que un año 🪐 ¿Vivirías ahí? #espacio #datoscuriosos"
+  },
+  {
+   "slug": "humanidad-azucar-short",
+   "prefix": "z",
+   "titulo": "Toda la humanidad cabe en un terrón de azúcar 🤯",
+   "gancho": "TODA LA HUMANIDAD|EN UN TERRÓN",
+   "miniatura": [
+    "TODA LA HUMANIDAD",
+    "EN UN TERRÓN"
+   ],
+   "musica": [
+    60,
+    104,
+    "lab"
+   ],
+   "descripcion": "Los átomos son casi todo vacío. Si quitáramos ese vacío, los 8.000 millones de personas cabríamos en un terrón de azúcar.\n¿Te lo crees? Sí o No 👇",
+   "hashtags": "#shorts #fisica #atomos #datoscuriosos #brainsnack",
+   "tiktok": "Toda la humanidad cabría en un terrón de azúcar 🤯 ¿Te lo crees? #fisica #atomos #ciencia #datoscuriosos #brainsnack",
+   "comentario": "¿Te lo crees? 👇",
+   "fuentes": [
+    "[Atomic nucleus (Wikipedia)](https://en.wikipedia.org/wiki/Atomic_nucleus)",
+    "[Nuclear matter density (Wikipedia)](https://en.wikipedia.org/wiki/Nuclear_matter)",
+    "[Neutron star (Wikipedia)](https://en.wikipedia.org/wiki/Neutron_star)"
+   ],
+   "kling": [
+    1,
+    8
+   ],
+   "lineas": [
+    [
+     "Toda la humanidad cabría… en un terrón de azúcar.",
+     "THE PLACE: a kitchen table with a cup of coffee.\n\nFRAME: close medium shot.\n\nMOMENT: Nico holds up a single white sugar cube between two gloved fingers, staring at it with huge eyes and his jaw dropped.",
+     ""
+    ],
+    [
+     "¿Cómo? Porque los átomos están casi vacíos.",
+     "THE PLACE: a dark blue background with a giant glowing cartoon atom.\n\nFRAME: medium shot.\n\nMOMENT: Nico floats inside a giant cartoon atom, tiny nucleus in the middle, electrons orbiting far away, Nico looking around at all the empty space.",
+     ""
+    ],
+    [
+     "Si el núcleo fuera una hormiga en el centro de un estadio, los electrones estarían en las gradas.",
+     "THE PLACE: a huge empty football stadium at night with lights on.\n\nFRAME: wide shot from the stands.\n\nMOMENT: a tiny ant stands alone in the center of the field; Nico sits up high in the stands with binoculars trying to see it.",
+     ""
+    ],
+    [
+     "Todo lo demás… es espacio vacío.",
+     "THE PLACE: the same empty stadium.\n\nFRAME: wide shot.\n\nMOMENT: Nico walks alone across the huge empty field, his footsteps echoing, looking around at the emptiness with a funny lonely face.",
+     ""
+    ],
+    [
+     "Si quitáramos ese vacío a los ocho mil millones de personas, quedaría algo del tamaño de un terrón.",
+     "THE PLACE: a giant crowd of stickman people on a big plain under the sky.\n\nFRAME: wide shot.\n\nMOMENT: a huge glowing funnel sucks the whole crowd into a tiny sugar cube on a pedestal; Nico holds his glasses, amazed.",
+     ""
+    ],
+    [
+     "Pero ese terrón pesaría más de quinientos millones de toneladas.",
+     "THE PLACE: a kitchen with a table.\n\nFRAME: medium shot.\n\nMOMENT: Nico tries to lift the tiny sugar cube with both hands, straining hard, face red, the table cracked and sinking under it.",
+     ""
+    ],
+    [
+     "Eso pasa de verdad en las estrellas de neutrones: una cucharadita pesa miles de millones de toneladas.",
+     "THE PLACE: outer space with a small blinding blue-white neutron star.\n\nFRAME: medium shot.\n\nMOMENT: Nico in an astronaut suit holds a tiny teaspoon with a glowing blue drop; the spoon bends him down to his knees.",
+     ""
+    ],
+    [
+     "Así que, técnicamente… eres casi todo vacío.",
+     "THE PLACE: a bathroom mirror.\n\nFRAME: medium shot.\n\nMOMENT: Nico looks at himself in the mirror and pokes his own belly with a finger, suspicious, the reflection shows him slightly see-through with tiny atoms.",
+     ""
+    ]
+   ],
+   "fx": {
+    "punch": [
+     [
+      1,
+      "azúcar"
+     ],
+     [
+      5,
+      "8.000"
+     ],
+     [
+      6,
+      "toneladas"
+     ]
+    ],
+    "shake": [
+     [
+      6,
+      0.5,
+      0.7
+     ]
+    ],
+    "flash": [
+     2,
+     7
+    ],
+    "lines": [
+     5
+    ],
+    "sticker": [
+     [
+      5,
+      2.0,
+      1.8,
+      "8.000 MILLONES",
+      50,
+      17
+     ],
+     [
+      6,
+      1.0,
+      1.8,
+      "500 MILLONES T",
+      50,
+      55
+     ]
+    ]
+   },
+   "sfx": {
+    "1": [
+     [
+      0.3,
+      "clink"
+     ],
+     [
+      1.8,
+      "ding"
+     ]
+    ],
+    "2": [
+     [
+      0.3,
+      "whoosh"
+     ],
+     [
+      1.5,
+      "sparkle"
+     ]
+    ],
+    "3": [
+     [
+      0.5,
+      "pop"
+     ],
+     [
+      3.0,
+      "pop_hi"
+     ]
+    ],
+    "4": [
+     [
+      0.3,
+      "step"
+     ],
+     [
+      0.9,
+      "step"
+     ],
+     [
+      1.5,
+      "step"
+     ]
+    ],
+    "5": [
+     [
+      0.5,
+      "whoosh"
+     ],
+     [
+      3.5,
+      "pop"
+     ]
+    ],
+    "6": [
+     [
+      0.4,
+      "thud"
+     ],
+     [
+      1.8,
+      "rattle"
+     ]
+    ],
+    "7": [
+     [
+      0.3,
+      "sizzle"
+     ],
+     [
+      2.5,
+      "thud"
+     ]
+    ],
+    "8": [
+     [
+      0.5,
+      "pop"
+     ],
+     [
+      2.0,
+      "boing"
+     ]
+    ]
+   },
+   "facebook": "8.000 millones de personas en un terrón de azúcar 🤯 ¿Te lo crees? #ciencia #datoscuriosos"
+  }
+ ]
+}

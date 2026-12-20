@@ -1,0 +1,219 @@
+{
+ "version": 2,
+ "name": "brainy",
+ "size": [
+  597,
+  637
+ ],
+ "feetY": 628,
+ "head": {
+  "center": [
+   279.0,
+   206.5
+  ],
+  "diameter": 504.0
+ },
+ "skin": "#fb88a1",
+ "layers": {
+  "armL": {
+   "file": "armL.png",
+   "box": [
+    8,
+    203,
+    111,
+    342
+   ],
+   "pivot": [
+    99.2,
+    235.2
+   ]
+  },
+  "armR": {
+   "file": "armR.png",
+   "box": [
+    480,
+    210,
+    109,
+    335
+   ],
+   "pivot": [
+    520.3,
+    242.8
+   ]
+  },
+  "legL": {
+   "file": "legL.png",
+   "box": [
+    108,
+    320,
+    185,
+    309
+   ],
+   "pivot": [
+    227.9,
+    359.7
+   ]
+  },
+  "legR": {
+   "file": "legR.png",
+   "box": [
+    305,
+    332,
+    185,
+    297
+   ],
+   "pivot": [
+    359.1,
+    374.6
+   ]
+  },
+  "body": {
+   "file": "body.png",
+   "box": [
+    26,
+    266,
+    503,
+    141
+   ],
+   "pivot": [
+    279.0,
+    381.2
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    26,
+    7,
+    507,
+    400
+   ],
+   "pivot": [
+    279.0,
+    381.2
+   ]
+  }
+ },
+ "order": [
+  "legL",
+  "legR",
+  "armL",
+  "armR",
+  "body",
+  "head"
+ ],
+ "eyes": [
+  {
+   "c": [
+    254.1,
+    161.1
+   ],
+   "r": 60.1
+  },
+  {
+   "c": [
+    384.7,
+    156.2
+   ],
+   "r": 56.3
+  }
+ ],
+ "faces": {
+  "happy": {
+   "file": "faces/happy.png",
+   "size": [
+    351,
+    276
+   ],
+   "pivot": [
+    175.5,
+    254.9
+   ],
+   "center": [
+    175.5,
+    137.0
+   ],
+   "diameter": 340.0
+  },
+  "nervous": {
+   "file": "faces/nervous.png",
+   "size": [
+    352,
+    277
+   ],
+   "pivot": [
+    176.0,
+    257.2
+   ],
+   "center": [
+    176.0,
+    139.0
+   ],
+   "diameter": 341.0
+  },
+  "shocked": {
+   "file": "faces/shocked.png",
+   "size": [
+    350,
+    284
+   ],
+   "pivot": [
+    174.5,
+    255.9
+   ],
+   "center": [
+    174.5,
+    138.0
+   ],
+   "diameter": 340.0
+  },
+  "shouting": {
+   "file": "faces/shouting.png",
+   "size": [
+    352,
+    279
+   ],
+   "pivot": [
+    176.0,
+    257.2
+   ],
+   "center": [
+    176.0,
+    139.0
+   ],
+   "diameter": 341.0
+  },
+  "confused": {
+   "file": "faces/confused.png",
+   "size": [
+    353,
+    279
+   ],
+   "pivot": [
+    176.5,
+    257.5
+   ],
+   "center": [
+    176.5,
+    139.0
+   ],
+   "diameter": 342.0
+  },
+  "neutral": {
+   "file": "faces/neutral.png",
+   "size": [
+    352,
+    279
+   ],
+   "pivot": [
+    175.5,
+    260.5
+   ],
+   "center": [
+    175.5,
+    142.0
+   ],
+   "diameter": 342.0
+  }
+ }
+}

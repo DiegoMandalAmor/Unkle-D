@@ -1,0 +1,501 @@
+{
+ "out": "final_raw.mp4",
+ "music_gain": 0.12,
+ "sfx_gain": 0.5,
+ "caption_y": 0.7,
+ "font": "Liberation Sans",
+ "font_size": 110,
+ "shots": [
+  {
+   "video": "clips/t01.mp4",
+   "vo": "vo/vo_01.wav",
+   "caption": "Los tiburones son más viejos que los árboles.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "Los",
+     0.0,
+     0.22
+    ],
+    [
+     "tiburones",
+     0.22,
+     0.66
+    ],
+    [
+     "son",
+     0.66,
+     0.94
+    ],
+    [
+     "más",
+     0.94,
+     1.3
+    ],
+    [
+     "viejos",
+     1.3,
+     1.84
+    ],
+    [
+     "que",
+     1.84,
+     2.26
+    ],
+    [
+     "los",
+     2.26,
+     2.44
+    ],
+    [
+     "árboles.",
+     2.44,
+     2.94
+    ]
+   ]
+  },
+  {
+   "video": "shots/t02.mp4",
+   "vo": "vo/vo_02.wav",
+   "caption": "Los primeros tiburones nadaban hace unos 450 millones de años.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "Los",
+     0.3,
+     0.52
+    ],
+    [
+     "primeros",
+     0.52,
+     0.88
+    ],
+    [
+     "tiburones",
+     0.88,
+     1.32
+    ],
+    [
+     "nadaban",
+     1.32,
+     1.74
+    ],
+    [
+     "hace",
+     1.74,
+     1.94
+    ],
+    [
+     "unos",
+     1.94,
+     2.1
+    ],
+    [
+     "450",
+     2.1,
+     2.84
+    ],
+    [
+     "millones",
+     2.84,
+     3.9
+    ],
+    [
+     "de",
+     3.9,
+     4.34
+    ],
+    [
+     "años.",
+     4.34,
+     4.58
+    ]
+   ]
+  },
+  {
+   "video": "shots/t03.mp4",
+   "vo": "vo/vo_03.wav",
+   "caption": "Los primeros árboles aparecieron hace unos 385 millones.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "Los",
+     0.29,
+     0.45
+    ],
+    [
+     "primeros",
+     0.45,
+     0.87
+    ],
+    [
+     "árboles",
+     0.87,
+     1.21
+    ],
+    [
+     "aparecieron",
+     1.21,
+     1.99
+    ],
+    [
+     "hace",
+     1.99,
+     2.15
+    ],
+    [
+     "unos",
+     2.15,
+     2.35
+    ],
+    [
+     "385",
+     2.35,
+     3.79
+    ],
+    [
+     "millones.",
+     3.79,
+     4.07
+    ]
+   ]
+  },
+  {
+   "video": "shots/t04.mp4",
+   "vo": "vo/vo_04.wav",
+   "caption": "O sea, durante más de 60 millones de años hubo tiburones y ni un solo árbol.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "O",
+     0.34,
+     0.48
+    ],
+    [
+     "sea,",
+     0.48,
+     0.68
+    ],
+    [
+     "durante",
+     1.16,
+     1.24
+    ],
+    [
+     "más",
+     1.24,
+     1.58
+    ],
+    [
+     "de",
+     1.58,
+     1.74
+    ],
+    [
+     "60",
+     1.74,
+     2.26
+    ],
+    [
+     "millones",
+     2.26,
+     2.76
+    ],
+    [
+     "de",
+     2.76,
+     2.96
+    ],
+    [
+     "años",
+     2.96,
+     3.28
+    ],
+    [
+     "hubo",
+     3.44,
+     3.76
+    ],
+    [
+     "tiburones",
+     3.76,
+     4.28
+    ],
+    [
+     "y",
+     4.28,
+     4.9
+    ],
+    [
+     "ni",
+     4.9,
+     5.1
+    ],
+    [
+     "un",
+     5.1,
+     5.38
+    ],
+    [
+     "solo",
+     5.38,
+     5.7
+    ],
+    [
+     "árbol.",
+     5.7,
+     6.16
+    ]
+   ]
+  },
+  {
+   "video": "shots/t05.mp4",
+   "vo": "vo/vo_05.wav",
+   "caption": "También son más viejos que los dinosaurios, por más de 200 millones de años.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "También",
+     0.26,
+     0.52
+    ],
+    [
+     "son",
+     0.52,
+     0.74
+    ],
+    [
+     "más",
+     0.74,
+     0.94
+    ],
+    [
+     "viejos",
+     0.94,
+     1.3
+    ],
+    [
+     "que",
+     1.3,
+     1.44
+    ],
+    [
+     "los",
+     1.44,
+     1.56
+    ],
+    [
+     "dinosaurios,",
+     1.56,
+     2.18
+    ],
+    [
+     "por",
+     2.34,
+     2.56
+    ],
+    [
+     "más",
+     2.56,
+     2.76
+    ],
+    [
+     "de",
+     2.76,
+     2.9
+    ],
+    [
+     "200",
+     2.9,
+     3.2
+    ],
+    [
+     "millones",
+     3.2,
+     4.08
+    ],
+    [
+     "de",
+     4.08,
+     4.28
+    ],
+    [
+     "años.",
+     4.28,
+     4.58
+    ]
+   ]
+  },
+  {
+   "video": "shots/t06.mp4",
+   "vo": "vo/vo_06.wav",
+   "caption": "Y han sobrevivido a 4 extinciones masivas.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "Y",
+     0.17,
+     0.43
+    ],
+    [
+     "han",
+     0.43,
+     0.53
+    ],
+    [
+     "sobrevivido",
+     0.53,
+     1.15
+    ],
+    [
+     "a",
+     1.15,
+     1.27
+    ],
+    [
+     "4",
+     1.35,
+     1.43
+    ],
+    [
+     "extinciones",
+     1.59,
+     2.19
+    ],
+    [
+     "masivas.",
+     2.19,
+     2.69
+    ]
+   ]
+  },
+  {
+   "video": "shots/t07.mp4",
+   "vo": "vo/vo_07.wav",
+   "caption": "Hay uno, el tiburón de Groenlandia, que puede vivir unos 400 años.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "Hay",
+     0.28,
+     0.54
+    ],
+    [
+     "uno,",
+     0.54,
+     0.76
+    ],
+    [
+     "el",
+     1.12,
+     1.22
+    ],
+    [
+     "tiburón",
+     1.22,
+     1.58
+    ],
+    [
+     "de",
+     1.58,
+     1.68
+    ],
+    [
+     "Groenlandia,",
+     1.68,
+     2.28
+    ],
+    [
+     "que",
+     2.28,
+     2.68
+    ],
+    [
+     "puede",
+     2.68,
+     2.88
+    ],
+    [
+     "vivir",
+     2.88,
+     3.14
+    ],
+    [
+     "unos",
+     3.14,
+     3.32
+    ],
+    [
+     "400",
+     3.32,
+     3.84
+    ],
+    [
+     "años.",
+     3.84,
+     4.6
+    ]
+   ]
+  },
+  {
+   "video": "clips/t08.mp4",
+   "vo": "vo/vo_08.wav",
+   "caption": "Así que ese tiburón es más viejo que los bosques.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "Así",
+     0.29,
+     0.53
+    ],
+    [
+     "que",
+     0.53,
+     0.73
+    ],
+    [
+     "ese",
+     0.73,
+     0.95
+    ],
+    [
+     "tiburón",
+     0.95,
+     1.47
+    ],
+    [
+     "es",
+     1.47,
+     1.93
+    ],
+    [
+     "más",
+     1.93,
+     2.25
+    ],
+    [
+     "viejo",
+     2.25,
+     2.79
+    ],
+    [
+     "que",
+     2.79,
+     2.89
+    ],
+    [
+     "los",
+     2.89,
+     3.05
+    ],
+    [
+     "bosques.",
+     3.05,
+     3.45
+    ]
+   ],
+   "tail": 0.8
+  }
+ ],
+ "music": "music.wav"
+}

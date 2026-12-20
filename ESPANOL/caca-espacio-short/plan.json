@@ -1,0 +1,318 @@
+{
+ "out": "final_raw.mp4",
+ "music_gain": 0.12,
+ "sfx_gain": 0.5,
+ "caption_y": 0.7,
+ "font": "Liberation Sans",
+ "font_size": 110,
+ "shots": [
+  {
+   "video": "shots/k01.mp4",
+   "vo": "vo/vo_01.wav",
+   "caption": "¿Sabes qué pasa si haces caca en el espacio?",
+   "src_in": 0.0,
+   "words": [
+    [
+     "¿Sabes",
+     0.0,
+     0.34
+    ],
+    [
+     "qué",
+     0.34,
+     0.48
+    ],
+    [
+     "pasa",
+     0.48,
+     0.78
+    ],
+    [
+     "si",
+     0.78,
+     0.98
+    ],
+    [
+     "haces",
+     0.98,
+     1.16
+    ],
+    [
+     "caca",
+     1.16,
+     1.46
+    ],
+    [
+     "en",
+     1.46,
+     1.58
+    ],
+    [
+     "el",
+     1.58,
+     1.7
+    ],
+    [
+     "espacio?",
+     1.7,
+     2.04
+    ]
+   ]
+  },
+  {
+   "video": "shots/k02.mp4",
+   "vo": "vo/vo_02.wav",
+   "caption": "Pues si no hay gravedad ¡flota!",
+   "src_in": 0.0,
+   "words": [
+    [
+     "Pues",
+     0.36,
+     0.42
+    ],
+    [
+     "si",
+     0.42,
+     0.6
+    ],
+    [
+     "no",
+     0.6,
+     0.74
+    ],
+    [
+     "hay",
+     0.74,
+     0.9
+    ],
+    [
+     "gravedad",
+     0.9,
+     1.44
+    ],
+    [
+     "¡flota!",
+     1.64,
+     2.02
+    ]
+   ]
+  },
+  {
+   "video": "shots/k03.mp4",
+   "vo": "vo/vo_03.wav",
+   "caption": "el baño es una aspiradora y tus líquidos",
+   "src_in": 0.0,
+   "words": [
+    [
+     "el",
+     0.29,
+     0.39
+    ],
+    [
+     "baño",
+     0.39,
+     0.65
+    ],
+    [
+     "es",
+     0.65,
+     0.77
+    ],
+    [
+     "una",
+     0.77,
+     0.89
+    ],
+    [
+     "aspiradora",
+     0.89,
+     1.43
+    ],
+    [
+     "y",
+     1.43,
+     1.65
+    ],
+    [
+     "tus",
+     1.65,
+     1.81
+    ],
+    [
+     "líquidos",
+     1.81,
+     2.31
+    ]
+   ]
+  },
+  {
+   "video": "shots/k04.mp4",
+   "vo": "vo/vo_04.wav",
+   "caption": "se reciclan en agua para beber.",
+   "src_in": 0.0,
+   "words": [
+    [
+     "se",
+     0.0,
+     0.18
+    ],
+    [
+     "reciclan",
+     0.18,
+     0.72
+    ],
+    [
+     "en",
+     0.72,
+     0.9
+    ],
+    [
+     "agua",
+     0.9,
+     1.2
+    ],
+    [
+     "para",
+     1.2,
+     1.44
+    ],
+    [
+     "beber.",
+     1.44,
+     1.76
+    ]
+   ]
+  },
+  {
+   "video": "shots/k05.mp4",
+   "vo": "vo/vo_05.wav",
+   "caption": "¡Los astronautas del Apolo dejaron",
+   "src_in": 0.0,
+   "words": [
+    [
+     "¡Los",
+     0.3,
+     0.36
+    ],
+    [
+     "astronautas",
+     0.36,
+     0.98
+    ],
+    [
+     "del",
+     0.98,
+     1.12
+    ],
+    [
+     "Apolo",
+     1.215,
+     1.31
+    ],
+    [
+     "dejaron",
+     1.5,
+     1.96
+    ]
+   ]
+  },
+  {
+   "video": "shots/k06.mp4",
+   "vo": "vo/vo_06.wav",
+   "caption": "96 bolsas de caca en la Luna!",
+   "src_in": 0.0,
+   "words": [
+    [
+     "96",
+     0.0,
+     1.04
+    ],
+    [
+     "bolsas",
+     1.04,
+     2.0
+    ],
+    [
+     "de",
+     2.0,
+     2.16
+    ],
+    [
+     "caca",
+     2.16,
+     2.46
+    ],
+    [
+     "en",
+     2.46,
+     2.6
+    ],
+    [
+     "la",
+     2.6,
+     2.7
+    ],
+    [
+     "Luna!",
+     2.7,
+     3.04
+    ]
+   ]
+  },
+  {
+   "video": "shots/k07.mp4",
+   "vo": "vo/vo_07.wav",
+   "caption": "Y ahora ¿te dan ganas de ir al espacio?",
+   "src_in": 0.0,
+   "words": [
+    [
+     "Y",
+     0.23,
+     0.35
+    ],
+    [
+     "ahora",
+     0.35,
+     0.59
+    ],
+    [
+     "¿te",
+     1.03,
+     1.17
+    ],
+    [
+     "dan",
+     1.17,
+     1.35
+    ],
+    [
+     "ganas",
+     1.35,
+     1.77
+    ],
+    [
+     "de",
+     1.77,
+     1.85
+    ],
+    [
+     "ir",
+     1.85,
+     1.93
+    ],
+    [
+     "al",
+     1.93,
+     2.03
+    ],
+    [
+     "espacio?",
+     2.03,
+     2.29
+    ]
+   ],
+   "tail": 0.8
+  }
+ ],
+ "music": "music.wav"
+}
