@@ -1,19 +1,18 @@
 # Las vacas tienen MEJOR AMIGA 🐄
 
-- **Formato:** stickman 3D, protagonista **Nico**. Narrador: **Fernando Martinez**.
+- **Formato:** stickman 3D, protagonista **Nico**. Narrador: **el creador del canal (voz propia)**.
 - **Gancho en pantalla (cuadro 0):** ¡TIENEN|MEJOR AMIGA!
 - **Semana:** 2026-W52
 
 ## Guion para grabar (todo seguido, en un solo archivo)
 
-Las vacas tienen mejor amiga.
-Pasan el día juntas, comen juntas y se lamen la cabeza.
-Una científica quiso comprobarlo y les midió el corazón.
-Junto a una vaca desconocida, su corazón se aceleraba.
-Junto a su mejor amiga, se calmaba.
-Igual que nosotros: con una amiga al lado, todo asusta menos.
-Y no se hacen amigas de cualquiera: eligen a una.
-Así que ya sabes… etiqueta a tu vaca favorita.
+¿Sabías que las vacas tienen mejor amiga?
+Comen juntas, pasean juntas y se lamen la cabeza.
+Una científica les midió el corazón…
+con una vaca desconocida, se estresaban.
+¡Con su mejor amiga, se calmaban!
+O sea… las vacas también tienen su mejor amiga del alma.
+Etiqueta a tu mejor amiga… la vaca.
 
 **Notas para la voz:** tono casual y rápido, sin pausas largas; pausita antes del remate final.
 
@@ -21,46 +20,41 @@ Así que ya sabes… etiqueta a tu vaca favorita.
 
 | # | Línea | Qué se ve |
 |---|---|---|
-| 1 | Las vacas tienen mejor amiga. | THE PLACE: a sunny green farm field with a red barn.
+| 1 | ¿Sabías que las vacas tienen mejor amiga? | THE PLACE: a sunny green cartoon farm meadow with a red barn.
+
+FRAME: close medium shot.
+
+MOMENT: two black-and-white cows stand cheek to cheek like best friends posing for a selfie; Nico between them holds the phone, eyes wide in surprise. |
+| 2 | Comen juntas, pasean juntas y se lamen la cabeza. | THE PLACE: a sunny green cartoon farm meadow with a red barn.
 
 FRAME: medium shot.
 
-MOMENT: two cute cartoon cows stand side by side with their heads touching, a small pink heart floating above them; Nico peeks over the fence with huge surprised eyes, mouth closed. |
-| 2 | Pasan el día juntas, comen juntas y se lamen la cabeza. | THE PLACE: the farm field.
+MOMENT: one cow lovingly licks the top of the other cow's head, making its fur stick up; Nico laughs, holding his belly. |
+| 3 | Una científica les midió el corazón… | THE PLACE: a cartoon barn interior.
 
 FRAME: medium shot.
 
-MOMENT: one cartoon cow gently licks the other's head while they graze together; Nico sits on the fence smiling tenderly. |
-| 3 | Una científica quiso comprobarlo y les midió el corazón. | THE PLACE: a clean barn.
+MOMENT: a stickman scientist in a lab coat listens to a cow's chest with a stethoscope while the cow looks embarrassed; Nico holds a clipboard. |
+| 4 | con una vaca desconocida, se estresaban. | THE PLACE: a sunny green cartoon farm meadow with a red barn.
 
 FRAME: medium shot.
 
-MOMENT: a generic cartoon stickwoman scientist with a clipboard checks a heart monitor strapped to a calm cow; Nico holds the monitor screen, curious. |
-| 4 | Junto a una vaca desconocida, su corazón se aceleraba. | THE PLACE: a barn pen.
+MOMENT: a cow stands next to a stranger cow wearing dark sunglasses; the first cow sweats, eyes huge, a red zig-zag heartbeat line above it; Nico bites his gloves nervously. |
+| 5 | ¡Con su mejor amiga, se calmaban! | THE PLACE: a sunny green cartoon farm meadow with a red barn.
 
 FRAME: medium shot.
 
-MOMENT: a nervous sweating cartoon cow stands next to a stranger cow; the heart monitor shows a fast jagged red line; Nico bites his glove, nervous. |
-| 5 | Junto a su mejor amiga, se calmaba. | THE PLACE: the same barn pen, warm light.
+MOMENT: the cow lies relaxed on the grass next to its best friend, eyes closed, little pink hearts floating above them; Nico sighs happily with hands on his cheeks. |
+| 6 | O sea… las vacas también tienen su mejor amiga del alma. | THE PLACE: a sunny green cartoon farm meadow with a red barn.
 
 FRAME: medium shot.
 
-MOMENT: the cow rests relaxed next to its best friend cow, eyes half closed; the heart monitor shows a slow calm green line; Nico sighs with relief, hand on his chest. |
-| 6 | Igual que nosotros: con una amiga al lado, todo asusta menos. | THE PLACE: a dark scary cartoon forest path at dusk.
+MOMENT: the two cows wear matching half-heart friendship necklaces; Nico wipes a tear, smiling. |
+| 7 | Etiqueta a tu mejor amiga… la vaca. | THE PLACE: a sunny green cartoon farm meadow with a red barn.
 
-FRAME: medium shot.
+FRAME: close medium shot.
 
-MOMENT: Nico walks bravely arm in arm with a cartoon cow, both looking a bit scared but calm together; spooky eyes in the bushes. |
-| 7 | Y no se hacen amigas de cualquiera: eligen a una. | THE PLACE: the farm field with a group of cows.
-
-FRAME: wide medium shot.
-
-MOMENT: one cow walks past several other cows straight towards one particular cow waiting with a flower in its mouth; Nico points at them, amazed. |
-| 8 | Así que ya sabes… etiqueta a tu vaca favorita. | THE PLACE: the farm field at golden hour.
-
-FRAME: medium shot.
-
-MOMENT: Nico takes a selfie with his phone, cheek to cheek with a happy cartoon cow; both smile, Nico winks. |
+MOMENT: Nico points straight at the camera with a cheeky grin, a cow sticking its head into the shot next to him, licking his hat. |
 
 ## Datos y fuentes
 - [Cattle: behaviour (Wikipedia)](https://en.wikipedia.org/wiki/Cattle#Behavior)

@@ -1,1 +1,1 @@
-{"punch": [[1, "amiga"], [4, "aceleraba"], [8, "etiqueta"]], "shake": [[4, 0.8, 0.6]], "flash": [1, 8], "sticker": [[5, "calmaba", 1.8, "CALMA", 50, 17]]}
+{"punch": [[1, "amiga"], [3, "corazón"], [5, "calmaban"], [6, "vacas"]], "shake": [[4, 0.0, 0.5], [7, 0.0, 0.5]], "flash": [1, 4, 6], "hook_secs": 1.8, "lines": [2, 5]}

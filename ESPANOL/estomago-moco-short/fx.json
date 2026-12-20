@@ -1,1 +1,1 @@
-{"punch": [[1, "comerse"], [3, "moco"], [8, "Nobel"]], "shake": [[2, 1.0, 0.6]], "flash": [1, 8], "sticker": [[8, "Nobel", 1.8, "PREMIO NOBEL", 50, 17]]}
+{"punch": [[1, "comerse"], [3, "carne"], [4, "moco"], [6, "Nobel"]], "shake": [[3, 0.0, 0.5], [5, 0.0, 0.5]], "flash": [1, 3, 6], "hook_secs": 1.8, "lines": [2, 5]}

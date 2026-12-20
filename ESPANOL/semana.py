@@ -47,7 +47,7 @@ def sheet(frames, out):
 
 
 def preparar(plan, base):
-    guiones, imgs = [f"# Guiones de la semana {plan['semana']}\n\nCada guion en un mp3 aparte, con Fernando. "
+    guiones, imgs = [f"# Guiones de la semana {plan['semana']}\n\nCada guion en un mp3 aparte. "
                      f"Guarda cada uno como `<slug>.mp3` en `oficina/semanas/{plan['semana']}/voces/`.\n"], {}
     for v in plan["videos"]:
         d = f"{ROOT}/ESPANOL/{v['slug']}"

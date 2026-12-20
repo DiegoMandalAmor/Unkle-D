@@ -1,1 +1,1 @@
-{"punch": [[1, "grises"], [6, "roja"], [8, "come"]], "shake": [[6, 1.0, 0.6]], "flash": [1, 6], "sticker": [[4, "tres", 1.8, "3 AÑOS", 50, 17]]}
+{"punch": [[1, "grises"], [3, "rosas"], [4, "destiñen"], [5, "roja"]], "shake": [[4, 0.0, 0.5], [6, 0.0, 0.5]], "flash": [1, 4, 7], "hook_secs": 1.8, "lines": [3, 5]}

@@ -1,1 +1,1 @@
-{"punch": [[1, "clavo"], [5, "segundo"], [8, "ferretería"]], "shake": [[5, 0.8, 0.6]], "flash": [1, 8], "sticker": [[5, "dos", 1.8, "2.000.000 / s", 50, 17]]}
+{"punch": [[1, "clavo"], [2, "sangre"], [4, "segundo"], [6, "ferretería"]], "shake": [[4, 0.0, 0.5], [5, 0.0, 0.5]], "flash": [1, 4, 6], "hook_secs": 1.8, "lines": [3, 4]}

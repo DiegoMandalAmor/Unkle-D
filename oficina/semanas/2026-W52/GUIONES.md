@@ -1,94 +1,87 @@
 # Guiones de la semana 2026-W52
 
-Cada guion en un mp3 aparte, con Fernando. Guarda cada uno como `<slug>.mp3` en `oficina/semanas/2026-W52/voces/`.
+Cada guion en un mp3 aparte. Guarda cada uno como `<slug>.mp3` en `oficina/semanas/2026-W52/voces/`.
 
 ## Los flamencos nacen GRISES 🦩  →  `flamencos-grises-short.mp3`
 
 ```
-Los flamencos no nacen rosas… nacen grises.
-Su color sale de lo que comen: algas y camarones diminutos.
-Tienen pigmentos naranjas, parecidos a los de la zanahoria.
-Tardan unos tres años en volverse rosas.
-Si dejan de comerlos… se destiñen.
-Y lo más raro: los papás alimentan a la cría con una leche roja que sale de su garganta.
-Tanto que, mientras crían, los papás se quedan casi blancos.
-O sea: un flamenco es literalmente lo que come.
+¿Sabías que los flamencos nacen grises?
+¡Sí, grises como una piedra!
+Se vuelven rosas por lo que comen: camarones y algas.
+Si dejan de comerlos… ¡se destiñen!
+Y los papás alimentan a la cría con una leche roja…
+que sale de su garganta.
+Así que si comes puras zanahorias… ¿te pondrías naranja?
 ```
 
 ## Tu estómago podría DIGERIRSE solo 🤢  →  `estomago-moco-short.mp3`
 
 ```
-Tu estómago tiene un ácido tan fuerte que podría comerse a sí mismo.
-Ese ácido deshace la carne que comes… y tu estómago también es carne.
-¿Por qué no se digiere? Por una capa de moco.
-Ese moco lo cubre todo por dentro, como un impermeable.
-Y las células de la pared se cambian cada pocos días.
-Si esa protección falla, aparece una úlcera, casi siempre por culpa de una bacteria.
-Un médico se bebió un vaso lleno de ellas para demostrarlo…
-y ganó el Premio Nobel. Gracias, moco.
+¿Sabías que tu estómago podría comerse a sí mismo?
+Su ácido es tan fuerte que deshace la carne…
+¡y tu estómago también es carne!
+Lo salva una capa de moco, como un impermeable.
+Y un médico se bebió un vaso lleno de bacterias…
+para demostrar que causaban úlceras… ¡y ganó el Nobel!
+¿Tú te tomarías ese vaso?
 ```
 
 ## Las vacas tienen MEJOR AMIGA 🐄  →  `vacas-amigas-short.mp3`
 
 ```
-Las vacas tienen mejor amiga.
-Pasan el día juntas, comen juntas y se lamen la cabeza.
-Una científica quiso comprobarlo y les midió el corazón.
-Junto a una vaca desconocida, su corazón se aceleraba.
-Junto a su mejor amiga, se calmaba.
-Igual que nosotros: con una amiga al lado, todo asusta menos.
-Y no se hacen amigas de cualquiera: eligen a una.
-Así que ya sabes… etiqueta a tu vaca favorita.
+¿Sabías que las vacas tienen mejor amiga?
+Comen juntas, pasean juntas y se lamen la cabeza.
+Una científica les midió el corazón…
+con una vaca desconocida, se estresaban.
+¡Con su mejor amiga, se calmaban!
+O sea… las vacas también tienen su mejor amiga del alma.
+Etiqueta a tu mejor amiga… la vaca.
 ```
 
 ## ¿Y si la Luna DESAPARECIERA? 🌑  →  `luna-desaparece-short.mp3`
 
 ```
-¿Y si esta noche la Luna desapareciera?
-Lo primero: las noches serían mucho más oscuras.
-Las mareas bajarían a un tercio de lo que son hoy.
-Y muchos animales que se guían por la Luna se perderían.
-Pero lo peor tardaría miles de años.
-La Luna mantiene estable la inclinación de la Tierra.
-Sin ella, el eje se tambalearía y las estaciones se volverían locas.
-Así que la próxima vez que veas la Luna… dale las gracias.
+¿Qué pasaría si esta noche la Luna desapareciera?
+Las noches serían oscurísimas.
+Las mareas bajarían muchísimo.
+Y lo peor: la Tierra se tambalearía como un trompo…
+y en millones de años, las estaciones se volverían locas.
+Así que la Luna no es adorno… ¡es el freno de la Tierra!
+¿Qué extrañarías más de la Luna?
 ```
 
 ## Las nutrias duermen de la MANO 🦦  →  `nutrias-manos-short.mp3`
 
 ```
-Las nutrias marinas duermen flotando… y a veces de la mano.
-Así la corriente no las separa mientras duermen.
-Otras se enrollan en algas, como si fueran una cobija.
-Y se juntan en grupos de hasta cien: se llaman balsas.
-Tienen el pelaje más denso del mundo animal.
-Y guardan su piedra favorita en un bolsillo de piel bajo el brazo.
-La usan para abrir conchas… y no la sueltan nunca.
-O sea, las nutrias tienen bolsillo, piedra favorita y alguien de la mano. Mejor que tú.
+¿Sabías que las nutrias duermen de la mano?
+¡Así la corriente no las separa!
+Y tienen un bolsillo de piel debajo del brazo…
+donde guardan su piedra favorita.
+La usan para romper conchas… y nunca la sueltan.
+O sea: bolsillo, piedra favorita y alguien de la mano…
+¡Mejor vida que tú! ¿A quién le darías la mano?
 ```
 
 ## Tu cuerpo tiene hierro para un CLAVO 🔩  →  `hierro-clavo-short.mp3`
 
 ```
-Dentro de ti hay hierro suficiente para hacer un clavo.
-Son unos cuatro gramos.
-Y casi todo está en tu sangre.
-Cada glóbulo rojo usa ese hierro para cargar oxígeno.
-Tu cuerpo fabrica más de dos millones de glóbulos rojos por segundo.
+¿Sabías que tu cuerpo tiene hierro para hacer un clavo?
+Unos cuatro gramos… casi todo en tu sangre.
+Lo usan tus glóbulos rojos para cargar oxígeno.
+¡Y fabricas dos millones de ellos por segundo!
 Si te falta hierro, te cansas y te pones pálido.
-Por eso existen las lentejas y las espinacas.
-Así que, técnicamente… eres un poquito de ferretería.
+Así que técnicamente… eres un poquito ferretería.
+¿Qué harías con tu clavo?
 ```
 
 ## ¿Y si dejaras de PARPADEAR? 👁️  →  `sin-parpadear-short.mp3`
 
 ```
-Intenta no parpadear hasta el final de este video.
-Parpadeas unas quince veces por minuto, sin darte cuenta.
-Cada parpadeo limpia el ojo y lo cubre de lágrima.
-Sin parpadear, en segundos el ojo arde y se pone rojo.
-La parte de delante del ojo no tiene vasos de sangre: respira gracias a la lágrima.
-Si aguantaras horas, se hincharía, verías borroso y podría infectarse.
-En total pasas con los ojos cerrados casi un diez por ciento del día despierto.
-¿Lo lograste? Ya puedes parpadear.
+¡Intenta no parpadear hasta el final del video!
+Parpadeas unas quince veces por minuto… sin darte cuenta.
+Cada parpadeo limpia el ojo como un limpiaparabrisas.
+Sin parpadear, en segundos tus ojos arden.
+¡Y en horas, se hinchan y lo ves todo borroso!
+En total, pasas casi el diez por ciento del día con los ojos cerrados.
+¿Lo lograste? ¡Ya puedes parpadear!
 ```

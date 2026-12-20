@@ -1,19 +1,18 @@
 # ¿Y si dejaras de PARPADEAR? 👁️
 
-- **Formato:** stickman 3D, protagonista **Nico**. Narrador: **Fernando Martinez**.
+- **Formato:** stickman 3D, protagonista **Nico**. Narrador: **el creador del canal (voz propia)**.
 - **Gancho en pantalla (cuadro 0):** ¿Y SI NO|PARPADEAS?
 - **Semana:** 2026-W52
 
 ## Guion para grabar (todo seguido, en un solo archivo)
 
-Intenta no parpadear hasta el final de este video.
-Parpadeas unas quince veces por minuto, sin darte cuenta.
-Cada parpadeo limpia el ojo y lo cubre de lágrima.
-Sin parpadear, en segundos el ojo arde y se pone rojo.
-La parte de delante del ojo no tiene vasos de sangre: respira gracias a la lágrima.
-Si aguantaras horas, se hincharía, verías borroso y podría infectarse.
-En total pasas con los ojos cerrados casi un diez por ciento del día despierto.
-¿Lo lograste? Ya puedes parpadear.
+¡Intenta no parpadear hasta el final del video!
+Parpadeas unas quince veces por minuto… sin darte cuenta.
+Cada parpadeo limpia el ojo como un limpiaparabrisas.
+Sin parpadear, en segundos tus ojos arden.
+¡Y en horas, se hinchan y lo ves todo borroso!
+En total, pasas casi el diez por ciento del día con los ojos cerrados.
+¿Lo lograste? ¡Ya puedes parpadear!
 
 **Notas para la voz:** tono casual y rápido, sin pausas largas; pausita antes del remate final.
 
@@ -21,46 +20,41 @@ En total pasas con los ojos cerrados casi un diez por ciento del día despierto.
 
 | # | Línea | Qué se ve |
 |---|---|---|
-| 1 | Intenta no parpadear hasta el final de este video. | THE PLACE: a dark room lit by a phone screen.
-
-FRAME: close-up of Nico's face.
-
-MOMENT: Nico stares straight at the camera with wide-open eyes, eyebrows raised in challenge, mouth closed, glasses reflecting the screen. |
-| 2 | Parpadeas unas quince veces por minuto, sin darte cuenta. | THE PLACE: a cartoon city street.
-
-FRAME: medium shot.
-
-MOMENT: Nico walks while a big counter above his head clicks up numbers; his eyes are mid-blink. |
-| 3 | Cada parpadeo limpia el ojo y lo cubre de lágrima. | THE PLACE: a cartoon close-up of a giant eye.
-
-FRAME: close shot.
-
-MOMENT: a giant cartoon eyelid sweeps down like a windshield wiper spreading a shiny blue tear layer; tiny Nico stands on the lower eyelash, holding on. |
-| 4 | Sin parpadear, en segundos el ojo arde y se pone rojo. | THE PLACE: Nico's room.
+| 1 | ¡Intenta no parpadear hasta el final del video! | THE PLACE: a cartoon game-show stage with bright spotlights.
 
 FRAME: close medium shot.
 
-MOMENT: Nico's eyes are red and watery, little flames drawn in them, he clenches his fists trying hard not to blink, sweating. |
-| 5 | La parte de delante del ojo no tiene vasos de sangre: respira gracias a la lágrima. | THE PLACE: a cartoon diagram of an eye, cut in half.
-
-FRAME: close diagram shot.
-
-MOMENT: the clear front dome of the eye glows blue with tiny oxygen bubbles coming from the tear layer; Nico points at it with a teacher stick. |
-| 6 | Si aguantaras horas, se hincharía, verías borroso y podría infectarse. | THE PLACE: Nico's room at night.
+MOMENT: Nico points two fingers at his own wide-open eyes and then at the camera, a challenging grin, a big stopwatch floating next to him. |
+| 2 | Parpadeas unas quince veces por minuto… sin darte cuenta. | THE PLACE: a cartoon game-show stage with bright spotlights.
 
 FRAME: medium shot.
 
-MOMENT: Nico sees everything blurry, bumping into a lamp, squinting; green cartoon germs grin at the edge of the frame. |
-| 7 | En total pasas con los ojos cerrados casi un diez por ciento del día despierto. | THE PLACE: a cartoon clock face split into slices.
+MOMENT: Nico blinks so fast his eyelids blur with motion lines, while he reads a book, not noticing; a small counter clicker in his glove. |
+| 3 | Cada parpadeo limpia el ojo como un limpiaparabrisas. | THE PLACE: a close cartoon view of a giant eye shaped like a car windscreen.
 
 FRAME: medium shot.
 
-MOMENT: Nico stands next to a giant clock where one thin slice is dark; he points at the dark slice, surprised. |
-| 8 | ¿Lo lograste? Ya puedes parpadear. | THE PLACE: the dark room lit by the phone screen.
+MOMENT: a cartoon eyelid sweeps across a big eye like a windscreen wiper, spraying tear drops; tiny Nico in a raincoat stands on the nose, getting splashed. |
+| 4 | Sin parpadear, en segundos tus ojos arden. | THE PLACE: a cartoon game-show stage with bright spotlights.
 
-FRAME: close-up of Nico's face.
+FRAME: close medium shot.
 
-MOMENT: Nico finally closes his eyes in huge relief, a happy tear rolling down his cheek, smiling. |
+MOMENT: Nico holds his eyes wide open with his gloves, his eyes bright red with little cartoon flames in them, sweating and shaking. |
+| 5 | ¡Y en horas, se hinchan y lo ves todo borroso! | THE PLACE: a cartoon game-show stage with bright spotlights.
+
+FRAME: medium shot.
+
+MOMENT: Nico with puffy swollen eyes walks with arms forward like a zombie, bumping into a lamp; the whole background is blurry. |
+| 6 | En total, pasas casi el diez por ciento del día con los ojos cerrados. | THE PLACE: a cozy cartoon bedroom.
+
+FRAME: medium shot.
+
+MOMENT: Nico sits at a table with a giant pie chart; one small slice is black with a closed-eye icon; Nico points at it, surprised. |
+| 7 | ¿Lo lograste? ¡Ya puedes parpadear! | THE PLACE: a cartoon game-show stage with bright spotlights.
+
+FRAME: close medium shot.
+
+MOMENT: Nico blows his referee whistle and gives a big wink to the camera with a thumbs up, confetti falling. |
 
 ## Datos y fuentes
 - [Blinking (Wikipedia)](https://en.wikipedia.org/wiki/Blinking)

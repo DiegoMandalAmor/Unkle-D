@@ -1,19 +1,18 @@
 # ¿Y si la Luna DESAPARECIERA? 🌑
 
-- **Formato:** stickman 3D, protagonista **Nico**. Narrador: **Fernando Martinez**.
+- **Formato:** stickman 3D, protagonista **Nico**. Narrador: **el creador del canal (voz propia)**.
 - **Gancho en pantalla (cuadro 0):** ¿Y SI LA LUNA|DESAPARECE?
 - **Semana:** 2026-W52
 
 ## Guion para grabar (todo seguido, en un solo archivo)
 
-¿Y si esta noche la Luna desapareciera?
-Lo primero: las noches serían mucho más oscuras.
-Las mareas bajarían a un tercio de lo que son hoy.
-Y muchos animales que se guían por la Luna se perderían.
-Pero lo peor tardaría miles de años.
-La Luna mantiene estable la inclinación de la Tierra.
-Sin ella, el eje se tambalearía y las estaciones se volverían locas.
-Así que la próxima vez que veas la Luna… dale las gracias.
+¿Qué pasaría si esta noche la Luna desapareciera?
+Las noches serían oscurísimas.
+Las mareas bajarían muchísimo.
+Y lo peor: la Tierra se tambalearía como un trompo…
+y en millones de años, las estaciones se volverían locas.
+Así que la Luna no es adorno… ¡es el freno de la Tierra!
+¿Qué extrañarías más de la Luna?
 
 **Notas para la voz:** tono casual y rápido, sin pausas largas; pausita antes del remate final.
 
@@ -21,46 +20,41 @@ Así que la próxima vez que veas la Luna… dale las gracias.
 
 | # | Línea | Qué se ve |
 |---|---|---|
-| 1 | ¿Y si esta noche la Luna desapareciera? | THE PLACE: a grassy hill at night under a starry sky with a big bright full Moon.
+| 1 | ¿Qué pasaría si esta noche la Luna desapareciera? | THE PLACE: a cartoon rooftop at night above a small town.
 
-FRAME: medium shot from behind and to the side.
+FRAME: close medium shot.
 
-MOMENT: Nico sits on the hill looking up at the Moon, which is starting to vanish with a cartoon 'poof' cloud; Nico's eyes are huge, mouth closed. |
-| 2 | Lo primero: las noches serían mucho más oscuras. | THE PLACE: the same hill, now pitch dark, only stars.
-
-FRAME: medium shot.
-
-MOMENT: Nico holds a small flashlight, its beam the only light, looking around nervously in the darkness. |
-| 3 | Las mareas bajarían a un tercio de lo que son hoy. | THE PLACE: a beach at night.
-
-FRAME: wide shot.
-
-MOMENT: Nico stands next to a tall tide-measuring pole; the water line is far below the old wet mark; he points at the old mark, surprised. |
-| 4 | Y muchos animales que se guían por la Luna se perderían. | THE PLACE: a sandy beach at night.
+MOMENT: Nico looks up at an empty dark sky with only a dotted outline where the Moon should be; his eyes are huge and his mouth drops open. |
+| 2 | Las noches serían oscurísimas. | THE PLACE: a cartoon rooftop at night above a small town, almost pitch black.
 
 FRAME: medium shot.
 
-MOMENT: tiny baby sea turtles walk in confused circles on the sand; Nico kneels, gently pointing them toward the sea, worried. |
-| 5 | Pero lo peor tardaría miles de años. | THE PLACE: space, the Earth seen from orbit.
-
-FRAME: wide shot.
-
-MOMENT: Nico floats in a little spacesuit next to the Earth, looking at a giant cartoon hourglass whose sand flows slowly. |
-| 6 | La Luna mantiene estable la inclinación de la Tierra. | THE PLACE: space.
-
-FRAME: wide diagram-like shot.
-
-MOMENT: the Earth tilted on its axis with a dotted line through it; the Moon nearby connected to Earth by a glowing rope that holds it steady; Nico points at the rope like a teacher. |
-| 7 | Sin ella, el eje se tambalearía y las estaciones se volverían locas. | THE PLACE: space.
-
-FRAME: wide shot.
-
-MOMENT: the Earth wobbles wildly like a spinning top, half covered in snow and half in desert; Nico clings to it with both gloves, dizzy. |
-| 8 | Así que la próxima vez que veas la Luna… dale las gracias. | THE PLACE: the grassy hill at night, the full Moon back in the sky.
+MOMENT: everything is very dark; only Nico's glasses and eyes glow; he holds a tiny flashlight that barely lights his scared face. |
+| 3 | Las mareas bajarían muchísimo. | THE PLACE: a cartoon beach at night.
 
 FRAME: medium shot.
 
-MOMENT: Nico waves up at the smiling cartoon Moon with a grateful happy face; the Moon winks back. |
+MOMENT: the sea has pulled far back, leaving boats stuck on the sand and a confused crab; Nico stands in his pajamas holding a little bucket, scratching his head. |
+| 4 | Y lo peor: la Tierra se tambalearía como un trompo… | THE PLACE: outer space.
+
+FRAME: wide shot.
+
+MOMENT: a cartoon Earth wobbles like a spinning top with dizzy spiral eyes and motion lines; tiny Nico clings to the top of it, nightcap flying. |
+| 5 | y en millones de años, las estaciones se volverían locas. | THE PLACE: a cartoon town street split in two halves.
+
+FRAME: medium shot.
+
+MOMENT: Nico stands in the middle: on one side snow falls on a palm tree, on the other side a snowman melts under a blazing sun; Nico wears sunglasses and a scarf at the same time, confused. |
+| 6 | Así que la Luna no es adorno… ¡es el freno de la Tierra! | THE PLACE: outer space.
+
+FRAME: wide shot.
+
+MOMENT: a smiling cartoon Moon holds the Earth steady with two hands like holding a steering wheel; tiny Nico gives a thumbs up from the Moon's surface. |
+| 7 | ¿Qué extrañarías más de la Luna? | THE PLACE: a cartoon rooftop at night above a small town with a big bright full Moon.
+
+FRAME: close medium shot.
+
+MOMENT: Nico hugs the glowing full Moon like a giant pillow, looking at the camera with a sleepy sheepish smile. |
 
 ## Datos y fuentes
 - [Moon (Wikipedia)](https://en.wikipedia.org/wiki/Moon)
