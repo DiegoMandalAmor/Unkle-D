@@ -144,13 +144,14 @@ subprocess.run([sys.executable, f"{SK}/assemble.py", f"{d}/plan.json"], check=Tr
 # hook card on the first seconds: "**Gancho en pantalla (cuadro 0):** LINE1|LINE2"
 hook = re.search(r"Gancho en pantalla[^:]*:\*\*\s*(.+)", txt).group(1).strip().split("|")
 font = "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
-hold = json.load(open(f"{d}/fx.json")).get("hook_secs", 2.8) if os.path.exists(f"{d}/fx.json") else 2.8
+fxj = json.load(open(f"{d}/fx.json")) if os.path.exists(f"{d}/fx.json") else {}
+hold, hook_y = fxj.get("hook_secs", 2.8), fxj.get("hook_y", 250)  # hook_y: move the title off Nico's face
 vf = []
 for j, h in enumerate(hook):
     tf = f"{d}/vo/hook{j}.txt"
     open(tf, "w", encoding="utf-8").write(h)
     vf.append(f"drawtext=fontfile={font}:textfile={tf}:expansion=none:fontsize={min(92, int(1000 / (0.62 * max(len(x) for x in hook))))}:fontcolor=0xFFD21F:"
-              f"borderw=8:bordercolor=black:x=(w-tw)/2:y={250 + j * 115}:enable='lt(t,{hold})'")
+              f"borderw=8:bordercolor=black:x=(w-tw)/2:y={hook_y + j * 115}:enable='lt(t,{hold})'")
 # optional synthesized SFX (stickman_sfx.py -> sfx.wav), mixed under the voice
 if os.path.exists(f"{d}/sfx.json"):
     subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "stickman_sfx.py"), d], check=True)
