@@ -6,9 +6,9 @@
 
 ## Guion para grabar (todo seguido, en un solo archivo)
 
-¿Qué pasa si haces caca en el espacio?
+¿Sabes qué pasa si haces caca en el espacio?
 Pues si no hay gravedad… ¡flota!
-¡Y el baño es una aspiradora!
+el baño es una aspiradora
 y tus líquidos se reciclan en agua para beber.
 ¡Los astronautas del Apolo dejaron…
 96 bolsas de caca en la Luna!
@@ -20,7 +20,7 @@ Y ahora… ¿te dan ganas de ir al espacio?
 
 | # | Línea | Qué se ve |
 |---|---|---|
-| 1 | ¿Qué pasa si haces caca en el espacio? | THE PLACE: inside a bright cartoon space station module, laptops and cables velcroed to the walls, Earth in a round window.
+| 1 | ¿Sabes qué pasa si haces caca en el espacio? | THE PLACE: inside a bright cartoon space station module, laptops and cables velcroed to the walls, Earth in a round window.
 
 FRAME: close medium shot.
 
@@ -30,7 +30,7 @@ MOMENT: Nico floats upside down holding his belly with both gloves, eyes huge, a
 FRAME: medium shot.
 
 MOMENT: a small cartoon brown blob with tiny stink lines floats gently through the air between floating pencils; Nico, floating, pinches his nose and leans away, eyes wide. |
-| 3 | ¡Y el baño es una aspiradora! | THE PLACE: a cartoon space toilet: a small metal seat with a funnel, a hose and leg straps, mounted on the wall.
+| 3 | el baño es una aspiradora | THE PLACE: a cartoon space toilet: a small metal seat with a funnel, a hose and leg straps, mounted on the wall.
 
 FRAME: medium shot.
 
