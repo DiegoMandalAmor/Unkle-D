@@ -1,4 +1,4 @@
-# Textos para publicar: los 10 videos
+# Textos para publicar: todos los videos
 
 Marca siempre "contenido generado con IA" al subir.
 
@@ -291,3 +291,58 @@ Toda la humanidad cabría en un terrón de azúcar 🤯 ¿Te lo crees? #fisica #
 ## Comentario para fijar
 ¿Te lo crees? 👇
 
+---
+
+# ¿Qué pasa REALMENTE si tragas chicle? 😱
+## YouTube Shorts
+**Título:** ¿Qué pasa REALMENTE si tragas chicle? 😱
+
+**Descripción:**
+```
+¿El chicle se queda 7 años en el estómago? Es un mito: tu cuerpo no lo digiere, pero lo saca en unos días.
+¿Cuántos chicles te has tragado tú? 👇
+
+Fuentes: Chewing gum: health effects (Wikipedia), Milov et al. 1998, Pediatrics: chewing gum bezoars in children.
+#shorts #chicle #mitos #datoscuriosos #brainsnack
+```
+
+## TikTok
+```
+¿Qué pasa REALMENTE si te tragas un chicle? 😱 ¿Cuántos te has tragado tú? #chicle #mitos #cuerpohumano #datoscuriosos #brainsnack
+```
+
+## Facebook
+```
+¿El chicle se queda 7 años en tu estómago? 😱 ¿Cuántos te has tragado? #mitos #datoscuriosos
+```
+
+## Comentario para fijar
+¿Cuántos chicles te has tragado tú? 👇
+
+---
+
+# ¿Qué pasa si haces caca en el espacio? 🚀
+## YouTube Shorts
+**Título:** ¿Qué pasa si haces caca en el espacio? 🚀
+
+**Descripción:**
+```
+¿Qué pasa si haces caca en el espacio? Sin gravedad flota, el baño es una aspiradora y tus líquidos se reciclan en agua para beber. ¡Los astronautas del Apolo dejaron 96 bolsas de caca en la Luna!
+¿Te dan ganas de ir al espacio? 👇
+
+Fuentes: NASA: Universal Waste Management System, the ISS toilet, NASA 2023: ISS recovers 98% of water, urine included, Apollo left 96 bags of human waste on the Moon (NASA).
+#shorts #espacio #astronautas #datoscuriosos #brainsnack
+```
+
+## TikTok
+```
+Esto es lo que pasa si haces caca en el espacio 🚀 ¿Te dan ganas de ir al espacio? #espacio #astronautas #ciencia #datoscuriosos #brainsnack
+```
+
+## Facebook
+```
+¿Sabías que en el espacio la caca flota? 🚀 ¿Te dan ganas de ir al espacio? #espacio #datoscuriosos
+```
+
+## Comentario para fijar
+¿Te dan ganas de ir al espacio? 👇

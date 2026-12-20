@@ -12,3 +12,5 @@ Cada archivo trae el título y la descripción de YouTube, el texto de TikTok y 
 8. [Los tiburones son más viejos que los árboles 🦈](tiburones-arboles-short.md)
 9. [En Venus un día dura más que un año 🪐](venus-dia-short.md)
 10. [Toda la humanidad en un terrón de azúcar 🤯](humanidad-azucar-short.md)
+11. [¿Qué pasa REALMENTE si tragas chicle? 😱](chicle-tragado-short.md)
+12. [¿Qué pasa si haces caca en el espacio? 🚀](caca-espacio-short.md)
