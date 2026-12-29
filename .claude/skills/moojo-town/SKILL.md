@@ -82,9 +82,12 @@ White word-by-word captions burned in, 1–3 words at a time, Poppins Bold, whit
 Always give the **full package** for each video, in the format in `references/packaging.md` (3 title options + pick, description in a code block, main and extra hashtags, tags, notes). Never a short list.
 
 Thumbnail rules:
-- Readable in under 1 second on a phone; no clutter, clean background.
+- **Crop safe zone (most important):** the channel page shows Shorts thumbnails cropped to about 2:3, cutting roughly the **top 20% and bottom 20%** of the 9:16 image. Put every word and every character's head and feet inside the **middle 60%**. Start the headline at least ~5% below the crop line, keep it smaller than feels natural, with margin left and right. Always check a crop preview (crop the image to width / 0.69 height, centered) before showing a thumbnail.
+- Image generators tend to push text back to the very top and make it huge. If that happens, generate the scene with no text and draw the headline yourself at an exact position.
+- Match the channel's existing look: bright, saturated, colorful scene, a big expressive Moojo, a bold white headline with a thick black outline, and a small handwritten white sub-caption with a curved arrow pointing at the key thing (e.g. "...but mine grow HERE?!"). Avoid dark, plain designs.
+- Readable in under 1 second on a phone; no clutter.
 - **One main subject (usually Moojo) + one unexpected thing right next to it** — a curiosity gap.
-- **2–4 giant high-contrast words**, never a repeat of the title.
+- **Short headline: 2–5 words on up to 3 lines**, high contrast, never a word-for-word repeat of the title.
 - Make 2–3 versions so the user can A/B test them with YouTube Studio's Test & Compare where it's available (it's built for long videos and may not be offered for Shorts).
 
 Titles: keep the "In This Town" brand but use words kids actually type into search ("monster", "shadow", "if you…", "rule").
