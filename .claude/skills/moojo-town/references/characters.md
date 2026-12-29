@@ -9,9 +9,8 @@ Paste these descriptions word for word into every clip's `characters` list. Chan
 | **Dad** | broad-shouldered classic blocky Roblox avatar, short black hair, short black beard, navy-blue polo shirt, tan khaki pants, brown shoes, peach-yellow skin, simple 2D decal face with thick eyebrows and a friendly grin |
 | **Mom** | tall classic blocky Roblox avatar, long wavy chestnut-brown hair, red cardigan over a white shirt, blue jeans, brown ankle boots, peach-yellow skin, simple 2D decal face with eyelashes and a warm smile |
 | **Grandma** | short classic blocky Roblox avatar, curly silver-white hair in a bun, round glasses, lavender cardigan over a flowered dress, white sneakers, peach-yellow skin, simple 2D decal face with rosy cheeks and a sharp knowing look |
-| **Mayor Horse** | tall brown cartoon horse standing upright in Roblox blocky style, grey overcoat, orange scarf, small black top hat |
-| **Lulu** (little sister) | small classic blocky Roblox avatar girl, about 6, two short pigtails, pastel-pink pajamas or pink hoodie, peach-yellow skin, simple 2D decal face with big curious eyes |
+| **Mayor Horse** | tall brown cartoon horse standing upright in blocky Roblox style, blocky horse head with a white blaze and a dark mane, grey knee-length overcoat, orange scarf, small black top hat, simple 2D decal eyes |
+| **Lulu** (little sister) | small classic blocky Roblox avatar girl about 6 years old, half Moojo's height, two short brown pigtails with pink bobbles, pastel-pink pajamas with small white stars, fluffy pink bunny slippers, peach-yellow skin, simple 2D decal face with big round curious eyes and rosy cheeks |
 
 Notes:
-- Lulu and Mayor Horse were described loosely so far; on their first full use, write a fixed description like the others and add it here.
 - Secondary characters (townspeople, teachers, monsters) get a fixed description in the episode's own bible.
