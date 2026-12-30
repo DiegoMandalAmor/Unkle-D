@@ -71,6 +71,8 @@ Lighter comedy episodes may compress beats 3–6, but always keep: rule + stakes
 
 ## Characters
 
+Scripts saved for later are in `references/saved-scripts.md`.
+
 The full Character Bible (exact descriptions to paste into prompts) is in `references/characters.md`. Core cast: Moojo, Mom, Dad, Grandma, Mayor Horse, little sister Lulu. Seasonal outfits get their own entries (e.g. winter versions) so other episodes stay unchanged.
 
 ## Captions (finished video)
