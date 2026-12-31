@@ -71,6 +71,8 @@ Lighter comedy episodes may compress beats 3–6, but always keep: rule + stakes
 
 ## Characters
 
+Scripts saved for later are in `references/saved-scripts.md`.
+
 The full Character Bible (exact descriptions to paste into prompts) is in `references/characters.md`. Core cast: Moojo, Mom, Dad, Grandma, Mayor Horse, little sister Lulu. Seasonal outfits get their own entries (e.g. winter versions) so other episodes stay unchanged.
 
 ## Captions (finished video)
@@ -82,8 +84,9 @@ White word-by-word captions burned in, 1–3 words at a time, Poppins Bold, whit
 Always give the **full package** for each video, in the format in `references/packaging.md` (3 title options + pick, description in a code block, main and extra hashtags, tags, notes). Never a short list.
 
 Thumbnail rules:
+- **Zero credits, always.** Never use any paid or credit-based image generator for thumbnails (Higgsfield, ElevenLabs, the Gemini API key, Canva AI or similar). Build them free: frames from the user's uploaded video (pick the best 4K moments with ffmpeg) composited and graded locally with PIL/ffmpeg (headline, sub-caption, arrows, glow, color grade, vignette, sparkles). If a brand-new scene is needed, write the user a prompt for them to generate free in the Gemini app or Google AI Studio (with a Moojo screenshot as reference), or use a Roblox Studio screenshot they upload, then finish it locally.
 - **Crop safe zone (most important):** the channel page shows Shorts thumbnails cropped to about 2:3, cutting roughly the **top 20% and bottom 20%** of the 9:16 image. Put every word and every character's head and feet inside the **middle 60%**. Start the headline at least ~5% below the crop line, keep it smaller than feels natural, with margin left and right. Always check a crop preview (crop the image to width / 0.69 height, centered) before showing a thumbnail.
-- Image generators tend to push text back to the very top and make it huge. If that happens, generate the scene with no text and draw the headline yourself at an exact position.
+- When the user supplies a generated scene: image generators tend to push text back to the very top and make it huge. If that happens, generate the scene with no text and draw the headline yourself at an exact position.
 - Match the channel's existing look: bright, saturated, colorful scene, a big expressive Moojo, a bold white headline with a thick black outline, and a small handwritten white sub-caption with a curved arrow pointing at the key thing (e.g. "...but mine grow HERE?!"). Avoid dark, plain designs.
 - Readable in under 1 second on a phone; no clutter.
 - **One main subject (usually Moojo) + one unexpected thing right next to it** — a curiosity gap.
