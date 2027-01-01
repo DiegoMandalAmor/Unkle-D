@@ -1,0 +1,49 @@
+{
+ "version": 2,
+ "name": "o_abanico",
+ "size": [
+  500,
+  320
+ ],
+ "feetY": 320,
+ "head": {
+  "center": [
+   250.0,
+   160.0
+  ],
+  "diameter": 500.0
+ },
+ "layers": {
+  "body": {
+   "file": "body.png",
+   "box": [
+    248,
+    316,
+    4,
+    4
+   ],
+   "pivot": [
+    250.0,
+    320
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    0,
+    0,
+    500,
+    320
+   ],
+   "pivot": [
+    250.0,
+    320
+   ]
+  }
+ },
+ "order": [
+  "body",
+  "head"
+ ],
+ "faces": {}
+}

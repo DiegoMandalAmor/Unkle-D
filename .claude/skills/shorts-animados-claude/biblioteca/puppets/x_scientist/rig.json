@@ -1,0 +1,155 @@
+{
+ "version": 2,
+ "name": "x_scientist",
+ "size": [
+  302,
+  766
+ ],
+ "feetY": 759,
+ "head": {
+  "center": [
+   158.5,
+   100.0
+  ],
+  "diameter": 250.0
+ },
+ "skin": "#eebca0",
+ "layers": {
+  "legL": {
+   "file": "legL.png",
+   "box": [
+    58,
+    474,
+    65,
+    287
+   ],
+   "pivot": [
+    112.0,
+    484.1
+   ]
+  },
+  "legR": {
+   "file": "legR.png",
+   "box": [
+    179,
+    474,
+    65,
+    287
+   ],
+   "pivot": [
+    189.3,
+    484.9
+   ]
+  },
+  "armL": {
+   "file": "armL.png",
+   "box": [
+    6,
+    306,
+    45,
+    159
+   ],
+   "pivot": [
+    38.3,
+    317.7
+   ]
+  },
+  "armR": {
+   "file": "armR.png",
+   "box": [
+    255,
+    321,
+    41,
+    144
+   ],
+   "pivot": [
+    267.0,
+    332.3
+   ]
+  },
+  "body": {
+   "file": "body.png",
+   "box": [
+    35,
+    196,
+    237,
+    288
+   ],
+   "pivot": [
+    150.6,
+    484.5
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    33,
+    5,
+    252,
+    213
+   ],
+   "pivot": [
+    151.5,
+    218.0
+   ]
+  }
+ },
+ "order": [
+  "legL",
+  "legR",
+  "armL",
+  "armR",
+  "body",
+  "head"
+ ],
+ "faces": {
+  "neutral": {
+   "file": "faces/neutral.png",
+   "size": [
+    252,
+    213
+   ],
+   "pivot": [
+    118.5,
+    213.0
+   ],
+   "center": [
+    125.5,
+    95.0
+   ],
+   "diameter": 250.0
+  },
+  "happy": {
+   "file": "faces/happy.png",
+   "size": [
+    252,
+    213
+   ],
+   "pivot": [
+    118.5,
+    213.0
+   ],
+   "center": [
+    125.5,
+    95.0
+   ],
+   "diameter": 250.0
+  },
+  "shocked": {
+   "file": "faces/shocked.png",
+   "size": [
+    252,
+    213
+   ],
+   "pivot": [
+    118.5,
+    213.0
+   ],
+   "center": [
+    125.5,
+    95.0
+   ],
+   "diameter": 250.0
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "version": 2,
+ "name": "o_earth",
+ "size": [
+  700,
+  700
+ ],
+ "feetY": 700,
+ "head": {
+  "center": [
+   350.0,
+   350.0
+  ],
+  "diameter": 700.0
+ },
+ "layers": {
+  "body": {
+   "file": "body.png",
+   "box": [
+    348,
+    696,
+    4,
+    4
+   ],
+   "pivot": [
+    350.0,
+    700
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    0,
+    0,
+    700,
+    700
+   ],
+   "pivot": [
+    350.0,
+    700
+   ]
+  }
+ },
+ "order": [
+  "body",
+  "head"
+ ],
+ "faces": {
+  "sobrado": {
+   "file": "faces/sobrado.png",
+   "size": [
+    700,
+    700
+   ],
+   "pivot": [
+    350.0,
+    700
+   ],
+   "center": [
+    350.0,
+    350.0
+   ],
+   "diameter": 700.0
+  }
+ }
+}

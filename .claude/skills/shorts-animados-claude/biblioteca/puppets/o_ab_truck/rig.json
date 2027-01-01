@@ -1,0 +1,66 @@
+{
+ "version": 2,
+ "name": "o_ab_truck",
+ "size": [
+  1400,
+  760
+ ],
+ "feetY": 760,
+ "head": {
+  "center": [
+   700.0,
+   380.0
+  ],
+  "diameter": 1400.0
+ },
+ "layers": {
+  "body": {
+   "file": "body.png",
+   "box": [
+    698,
+    756,
+    4,
+    4
+   ],
+   "pivot": [
+    700.0,
+    760
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    0,
+    0,
+    1400,
+    760
+   ],
+   "pivot": [
+    700.0,
+    760
+   ]
+  }
+ },
+ "order": [
+  "body",
+  "head"
+ ],
+ "faces": {
+  "achoo": {
+   "file": "faces/achoo.png",
+   "size": [
+    1400,
+    760
+   ],
+   "pivot": [
+    700.0,
+    760
+   ],
+   "center": [
+    700.0,
+    380.0
+   ],
+   "diameter": 1400.0
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "version": 2,
+ "name": "o_ab_basket",
+ "size": [
+  760,
+  560
+ ],
+ "feetY": 560,
+ "head": {
+  "center": [
+   380.0,
+   280.0
+  ],
+  "diameter": 760.0
+ },
+ "layers": {
+  "body": {
+   "file": "body.png",
+   "box": [
+    378,
+    556,
+    4,
+    4
+   ],
+   "pivot": [
+    380.0,
+    560
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    0,
+    0,
+    760,
+    560
+   ],
+   "pivot": [
+    380.0,
+    560
+   ]
+  }
+ },
+ "order": [
+  "body",
+  "head"
+ ],
+ "faces": {
+  "empty": {
+   "file": "faces/empty.png",
+   "size": [
+    760,
+    560
+   ],
+   "pivot": [
+    380.0,
+    560
+   ],
+   "center": [
+    380.0,
+    280.0
+   ],
+   "diameter": 760.0
+  }
+ }
+}

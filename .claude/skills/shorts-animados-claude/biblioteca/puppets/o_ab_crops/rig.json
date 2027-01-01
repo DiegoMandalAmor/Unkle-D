@@ -1,0 +1,66 @@
+{
+ "version": 2,
+ "name": "o_ab_crops",
+ "size": [
+  1000,
+  1000
+ ],
+ "feetY": 1000,
+ "head": {
+  "center": [
+   500.0,
+   500.0
+  ],
+  "diameter": 1000.0
+ },
+ "layers": {
+  "body": {
+   "file": "body.png",
+   "box": [
+    498,
+    996,
+    4,
+    4
+   ],
+   "pivot": [
+    500.0,
+    1000
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    0,
+    0,
+    1000,
+    1000
+   ],
+   "pivot": [
+    500.0,
+    1000
+   ]
+  }
+ },
+ "order": [
+  "body",
+  "head"
+ ],
+ "faces": {
+  "react": {
+   "file": "faces/react.png",
+   "size": [
+    1000,
+    1000
+   ],
+   "pivot": [
+    500.0,
+    1000
+   ],
+   "center": [
+    500.0,
+    500.0
+   ],
+   "diameter": 1000.0
+  }
+ }
+}

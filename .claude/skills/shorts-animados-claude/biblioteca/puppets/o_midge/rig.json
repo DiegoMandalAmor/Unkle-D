@@ -1,0 +1,66 @@
+{
+ "version": 2,
+ "name": "o_midge",
+ "size": [
+  420,
+  400
+ ],
+ "feetY": 400,
+ "head": {
+  "center": [
+   210.0,
+   200.0
+  ],
+  "diameter": 420.0
+ },
+ "layers": {
+  "body": {
+   "file": "body.png",
+   "box": [
+    208,
+    396,
+    4,
+    4
+   ],
+   "pivot": [
+    210.0,
+    400
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    0,
+    0,
+    420,
+    400
+   ],
+   "pivot": [
+    210.0,
+    400
+   ]
+  }
+ },
+ "order": [
+  "body",
+  "head"
+ ],
+ "faces": {
+  "proud": {
+   "file": "faces/proud.png",
+   "size": [
+    420,
+    400
+   ],
+   "pivot": [
+    210.0,
+    400
+   ],
+   "center": [
+    210.0,
+    200.0
+   ],
+   "diameter": 420.0
+  }
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "version": 2,
+ "name": "o_ab_held",
+ "size": [
+  420,
+  420
+ ],
+ "feetY": 420,
+ "head": {
+  "center": [
+   210.0,
+   210.0
+  ],
+  "diameter": 420.0
+ },
+ "layers": {
+  "body": {
+   "file": "body.png",
+   "box": [
+    208,
+    416,
+    4,
+    4
+   ],
+   "pivot": [
+    210.0,
+    420
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    0,
+    0,
+    420,
+    420
+   ],
+   "pivot": [
+    210.0,
+    420
+   ]
+  }
+ },
+ "order": [
+  "body",
+  "head"
+ ],
+ "faces": {
+  "baguette": {
+   "file": "faces/baguette.png",
+   "size": [
+    420,
+    420
+   ],
+   "pivot": [
+    210.0,
+    420
+   ],
+   "center": [
+    210.0,
+    210.0
+   ],
+   "diameter": 420.0
+  },
+  "cup": {
+   "file": "faces/cup.png",
+   "size": [
+    420,
+    420
+   ],
+   "pivot": [
+    210.0,
+    420
+   ],
+   "center": [
+    210.0,
+    210.0
+   ],
+   "diameter": 420.0
+  },
+  "choco": {
+   "file": "faces/choco.png",
+   "size": [
+    420,
+    420
+   ],
+   "pivot": [
+    210.0,
+    420
+   ],
+   "center": [
+    210.0,
+    210.0
+   ],
+   "diameter": 420.0
+  },
+  "brush": {
+   "file": "faces/brush.png",
+   "size": [
+    420,
+    420
+   ],
+   "pivot": [
+    210.0,
+    420
+   ],
+   "center": [
+    210.0,
+    210.0
+   ],
+   "diameter": 420.0
+  },
+  "honey": {
+   "file": "faces/honey.png",
+   "size": [
+    420,
+    420
+   ],
+   "pivot": [
+    210.0,
+    420
+   ],
+   "center": [
+    210.0,
+    210.0
+   ],
+   "diameter": 420.0
+  },
+  "honey_empty": {
+   "file": "faces/honey_empty.png",
+   "size": [
+    420,
+    420
+   ],
+   "pivot": [
+    210.0,
+    420
+   ],
+   "center": [
+    210.0,
+    210.0
+   ],
+   "diameter": 420.0
+  }
+ }
+}

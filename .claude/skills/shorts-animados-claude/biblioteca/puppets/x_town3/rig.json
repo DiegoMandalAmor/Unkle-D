@@ -1,0 +1,155 @@
+{
+ "version": 2,
+ "name": "x_town3",
+ "size": [
+  299,
+  799
+ ],
+ "feetY": 791,
+ "head": {
+  "center": [
+   148.5,
+   147.0
+  ],
+  "diameter": 286.0
+ },
+ "skin": "#e8cf8f",
+ "layers": {
+  "legL": {
+   "file": "legL.png",
+   "box": [
+    83,
+    716,
+    57,
+    77
+   ],
+   "pivot": [
+    120.5,
+    726.3
+   ]
+  },
+  "legR": {
+   "file": "legR.png",
+   "box": [
+    160,
+    716,
+    57,
+    77
+   ],
+   "pivot": [
+    178.5,
+    726.3
+   ]
+  },
+  "armL": {
+   "file": "armL.png",
+   "box": [
+    31,
+    309,
+    33,
+    89
+   ],
+   "pivot": [
+    47.2,
+    360.7
+   ]
+  },
+  "armR": {
+   "file": "armR.png",
+   "box": [
+    237,
+    311,
+    29,
+    73
+   ],
+   "pivot": [
+    249.4,
+    352.6
+   ]
+  },
+  "body": {
+   "file": "body.png",
+   "box": [
+    11,
+    223,
+    277,
+    502
+   ],
+   "pivot": [
+    149.5,
+    726.3
+   ]
+  },
+  "head": {
+   "file": "head.png",
+   "box": [
+    6,
+    6,
+    287,
+    240
+   ],
+   "pivot": [
+    151.0,
+    246.0
+   ]
+  }
+ },
+ "order": [
+  "legL",
+  "legR",
+  "armL",
+  "armR",
+  "body",
+  "head"
+ ],
+ "faces": {
+  "neutral": {
+   "file": "faces/neutral.png",
+   "size": [
+    287,
+    240
+   ],
+   "pivot": [
+    145.0,
+    240.0
+   ],
+   "center": [
+    142.5,
+    141.0
+   ],
+   "diameter": 286.0
+  },
+  "happy": {
+   "file": "faces/happy.png",
+   "size": [
+    287,
+    240
+   ],
+   "pivot": [
+    145.0,
+    240.0
+   ],
+   "center": [
+    142.5,
+    141.0
+   ],
+   "diameter": 286.0
+  },
+  "shocked": {
+   "file": "faces/shocked.png",
+   "size": [
+    287,
+    240
+   ],
+   "pivot": [
+    145.0,
+    240.0
+   ],
+   "center": [
+    142.5,
+    141.0
+   ],
+   "diameter": 286.0
+  }
+ }
+}
