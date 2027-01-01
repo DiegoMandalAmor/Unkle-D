@@ -1,0 +1,10 @@
+{"title":"How did people keep food cold before refrigerators?","fps":30,"shots":[
+{"scene":"kitchen","dur":3.0,"zoom":[1.0,1.06],"at":[0.5,0.38],"lines":["How did people keep food cold","before *refrigerators*?"]},
+{"scene":"spoiled","dur":3.0,"zoom":[1.08,1.02],"at":[0.55,0.4],"lines":["In summer, fresh milk","could *go bad* in a day."]},
+{"scene":"lake","dur":3.0,"zoom":[1.0,1.07],"at":[0.38,0.5],"lines":["So in winter, they went","to the *frozen lake*."]},
+{"scene":"sawing","dur":3.0,"zoom":[1.08,1.02],"at":[0.5,0.5],"lines":["They *sawed* the ice","into heavy blocks."]},
+{"scene":"icehouse","dur":3.0,"zoom":[1.0,1.07],"at":[0.3,0.55],"lines":["Then they packed it","in *straw and sawdust*."]},
+{"scene":"summer","dur":3.0,"zoom":[1.07,1.0],"at":[0.6,0.6],"lines":["It could last all the way","*into summer*!"]},
+{"scene":"cellar","dur":3.0,"zoom":[1.0,1.07],"at":[0.6,0.5],"lines":["Underground *cellars*","stayed cool, too."]},
+{"scene":"icebox","dur":3.75,"zoom":[1.0,1.05],"at":[0.45,0.4],"lines":["Later came the *icebox*:","ice on top, food below."]},
+{"scene":"fridge","dur":4.0,"zoom":[1.0,1.06],"at":[0.6,0.45],"lines":["No electricity.","*Just ice.*"]}]}
