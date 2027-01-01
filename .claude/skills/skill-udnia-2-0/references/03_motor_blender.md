@@ -41,6 +41,11 @@ relleno.data.color, relleno.data.energy = (0.55, 0.76, 1.0), 120.0
 bpy.ops.object.camera_add(location=(0, -8, 2.2))
 cam = bpy.context.active_object
 escena.camera = cam
+guia = bpy.data.objects.new("Guia", None)  # sin esto la camara mira al suelo y la imagen sale vacia
+guia.location = (0, 0, 1.8)
+escena.collection.objects.link(guia)
+seguir = cam.constraints.new("TRACK_TO")
+seguir.target, seguir.track_axis, seguir.up_axis = guia, "TRACK_NEGATIVE_Z", "UP_Y"
 cam.keyframe_insert(data_path="location", frame=1)
 cam.location = (1.4, -6.2, 2.6)
 cam.keyframe_insert(data_path="location", frame=150)
