@@ -9,7 +9,7 @@ Uso (PY = Python del kit):
       cuando venza, el script lo avisa y basta con repetir "login".)
   PY subir_youtube.py subir <video.mp4> <SCRIPT.md o titulo.txt> [--programar 2026-11-21T18:00] [--miniatura img.png]
       Sube en PRIVADO con titulo y descripcion. Con --programar queda privado y YouTube lo publica
-      solo a esa hora (hora de Peru, UTC-5). Usa --programar unicamente con el "si" explicito del usuario.
+      solo a esa hora (hora del Este de EE. UU.; otra zona: YT_ZONA=America/Chicago). Usa --programar unicamente con el "si" explicito del usuario.
   PY subir_youtube.py publicar <video_id>      -> lo pone publico YA (solo con el "si" del usuario)
   PY subir_youtube.py estado <video_id>        -> muestra privacidad y fecha programada
   PY subir_youtube.py miniatura <video_id> <img> -> cambia la miniatura de un video ya subido
@@ -18,6 +18,7 @@ import datetime as dt
 import os
 import re
 import sys
+from zoneinfo import ZoneInfo
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # los emojis del titulo rompian la consola de Windows
 
@@ -38,7 +39,7 @@ CARPETA = os.path.join(os.path.expanduser("~"), "shorts-subidas")
 SECRETO = os.path.join(CARPETA, os.environ.get("YT_SECRET", "client_secret.json"))  # otro canal: YT_SECRET=client_secret_canal2.json
 TOKEN = os.path.join(CARPETA, os.environ.get("YT_TOKEN", "token.json"))  # otro canal: YT_TOKEN=token_canal2.json
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube"]
-PERU = dt.timezone(dt.timedelta(hours=-5))
+ZONA = os.environ.get("YT_ZONA", "America/New_York")  # ajusta solo el horario de verano; en Windows: pip install tzdata
 
 
 def credenciales(forzar_login=False):
@@ -84,7 +85,7 @@ def subir(video, fuente, programar=None, miniatura=None):
     if programar:
         cuando = dt.datetime.fromisoformat(programar)
         if cuando.tzinfo is None:
-            cuando = cuando.replace(tzinfo=PERU)
+            cuando = cuando.replace(tzinfo=ZoneInfo(ZONA))
         estado["publishAt"] = cuando.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     # categoria: 17 = Deportes, 27 = Educacion (cambiala segun tu canal)
     categoria = os.environ.get("YT_CATEGORIA", "27")
@@ -103,7 +104,7 @@ def subir(video, fuente, programar=None, miniatura=None):
     print("SUBIDO EN PRIVADO:", titulo)
     print("  id:", vid, "->", f"https://youtu.be/{vid}")
     if programar:
-        print("  PROGRAMADO para:", programar, "(hora Peru)")
+        print("  PROGRAMADO para:", cuando.strftime("%Y-%m-%d %H:%M"), f"({cuando.tzname()})")
     if miniatura:
         try:
             s.thumbnails().set(videoId=vid, media_body=MediaFileUpload(miniatura)).execute()

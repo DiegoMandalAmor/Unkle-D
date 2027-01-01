@@ -19,10 +19,10 @@ PY _kit\herramientas\subir_youtube.py login
 ```
 
 ## Subir siempre en privado y programar con `publishAt`
-Todo video se sube inicialmente con `privacyStatus = "private"`. Solo si el usuario confirma fecha y hora con su "sí", se añade `publishAt` en formato ISO 8601 con zona horaria (ejemplo: `2026-06-15T18:00:00-05:00`).
+Todo video se sube inicialmente con `privacyStatus = "private"`. Solo si el usuario confirma fecha y hora con su "sí", se añade `publishAt` en hora del Este de EE. UU. sin escribir la zona (ejemplo: `2026-06-15T18:00`; el script ajusta solo el horario de verano).
 
 ```powershell
-PY _kit\herramientas\subir_youtube.py subir salida\video.mp4 salida\youtube.txt --programar 2026-06-15T18:00:00-05:00 --miniatura salida\miniatura.jpg
+PY _kit\herramientas\subir_youtube.py subir salida\video.mp4 salida\youtube.txt --programar 2026-06-15T18:00 --miniatura salida\miniatura.jpg
 PY _kit\herramientas\subir_youtube.py estado <VIDEO_ID>
 ```
 
