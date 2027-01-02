@@ -1,6 +1,6 @@
 # How People Kept Food Cold Before Refrigerators
 
-Narrator script, draft 1. 1,312 words, between 8:10 and 8:45 depending on the voice (160 to 150 words per minute). Bill is an invented character; the history around him is real.
+Narrator script, approved. 1,312 words, between 8:10 and 8:45 depending on the voice (160 to 150 words per minute). Bill is an invented character; the history around him is real.
 
 ## 1. The Race Against Heat
 *Starts around 0:00. On screen: Bill's hot kitchen, spoiled milk, germs under a magnifying glass, a thermometer diagram.*
