@@ -179,7 +179,7 @@ s('and that s a story',3,'DUD','Wide shot at night. DUD sits wrapped in a thick 
 
 R=[ # references to make first
 ('DUD','Your main character',1,'Redraw the attached character DUD exactly, with no changes. Full body, standing, facing the viewer, deadpan expression, centred on a plain warm cream background (#FEF7EE).'),
-('R1','1850s farmhouse kitchen',2,'Wide view of an 1850s American farmhouse kitchen in summer: wooden table and benches, shelves with clay crocks, open window with green fields, plank floor. No people, no stove fire.'),
+('R1','1850s farmhouse kitchen',2,'Wide view of an 1850s American farmhouse kitchen in summer: wooden table and benches, shelves with clay crocks, open window with green fields, plank floor, open stone hearth with no fire. Strictly 1850s: no tap, no sink, no pipes, no light switch, no glass light, nothing electric, nothing modern. No people.'),
 ('R2','Inside the spring house',2,'Wide view inside a small stone spring house: rough stone walls, a shallow channel of clear running water in the stone floor, clay crocks standing in the water, one wooden shelf, a small window, cool dim light. No people.'),
 ('R3','Inside the root cellar',2,'Wide view inside a root cellar: stone and earth walls, low log ceiling, wooden steps down from a door at the back, wooden bins of potatoes, cabbages and carrots in sand, one lantern. No people.'),
 ('R4','The frozen lake',6,'Wide view of a frozen lake in winter daylight with snowy pine hills, part of the ice cut into a grid, a dark open water channel, a wooden ramp on the shore. No people.'),
