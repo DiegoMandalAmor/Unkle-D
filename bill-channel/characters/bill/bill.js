@@ -24,7 +24,7 @@ const extra={
 const hat=`<path d="M78-30L92-30Q96-6 86 10L76-4z" fill="#4a3022" ${ink} stroke-width="5"/><path d="M-88-26Q-92-84 0-90Q92-84 88-26L78-4Q74-24 66-36Q58-30 50-28Q46-40 36-50Q24-36 6-31Q8-42 0-52Q-16-34-38-29Q-36-40-42-48Q-54-28-68-20Q-68-30-72-36Q-78-20-80-2z" fill="#4a3022" ${ink} stroke-width="6"/><g transform="translate(0,-19) translate(0,-50) scale(.9,.7) translate(0,50)"><path d="M-98-50Q-108-142-20-144Q-4-156 12-144Q104-140 98-50z" fill="#8a6446" ${ink}/><path d="M-64-112l8 18M-34-128l6 18M4-130l0 18M40-126l-6 18M70-108l-8 18M-50-88l4 10M22-98l-2 12" ${ink} stroke-width="4" opacity=".5"/><path d="M-106 -49Q-91 -67 -76 -60Q-61 -77 -46 -68Q-31 -84 -16 -73Q-1 -86 14 -73Q29 -84 44 -69Q59 -78 74 -60Q89 -68 104 -50Q124 -30 106 -15Q91 -7 76 -25Q61 -16 46 -33Q31 -22 16 -37Q1 -24 -14 -38Q-29 -22 -44 -33Q-59 -16 -74 -25Q-89 -7 -104 -15Q-124 -30 -106 -48z" fill="#c39a6f" ${ink}/><path d="M-76-38l8 12M-40-50l4 13M0-56l0 13M40-50l-4 13M76-38l-8 12" ${ink} stroke-width="4" opacity=".4"/></g>`;
 const bagArt=`<path d="M-30 14L46 190" stroke="#8a5a33" stroke-width="13"/><path d="M26 176h52v46h-52z" fill="#b07a45" ${ink}/><path d="M26 192h52" ${ink} stroke-width="5"/>`;
 const neckerchief=`<path d="M-46 2L46 2 4 62z" fill="#d1493f" ${ink}/><circle cx="-14" cy="17" r="4" fill="#fff"/><circle cx="12" cy="17" r="4" fill="#fff"/><circle cx="2" cy="36" r="4" fill="#fff"/>`;
-// each pose: [left arm path, hand x, hand y, right arm path, hand x, hand y]
+// each pose: [left arm path, hand x, hand y, right arm path, hand x, hand y, legs path (optional)]
 const poses={
  stand:['M0 40Q-60 74-62 150',-62,150,'M0 40Q60 74 62 150',62,150],
  present:['M0 40Q-70 60-44 140',-44,140,'M0 40Q60 74 100 36',100,36],
@@ -35,9 +35,9 @@ const limb=d=>`<path d="${d}" fill="none" stroke="${K}" stroke-width="11" stroke
 const hand=(x,y)=>`<circle cx="${x}" cy="${y}" r="15" fill="${K}"/>`;
 function bill({face:f='calm',pose='stand',bag=false}={}){
  const p=poses[pose];
- return `<g>${limb('M0 0V210M0 210Q-26 290-42 384L-66 388M0 210Q26 290 42 384L66 388')}${limb(p[0])}${limb(p[3])}${hand(p[1],p[2])}${hand(p[4],p[5])}${bag?bagArt:''}${neckerchief}<g transform="translate(0,-84)">${head(f)}</g></g>`;
+ return `<g>${limb('M0 0V210'+(p[6]||'M0 210Q-26 290-42 384L-66 388M0 210Q26 290 42 384L66 388'))}${limb(p[0])}${limb(p[3])}${hand(p[1],p[2])}${hand(p[4],p[5])}${bag?bagArt:''}${neckerchief}<g transform="translate(0,-84)">${head(f)}</g></g>`;
 }
-module.exports={bill,head,poses,faces:Object.keys(face)};
+module.exports={bill,head,poses,face,limb,hand,faces:Object.keys(face)};
 if(require.main===module)(async()=>{
  const b=await require('playwright').chromium.launch(),pg=await b.newPage({viewport:{width:360,height:660},deviceScaleFactor:2});
  const faceName={wow:'surprised',worry:'worried',stern:"serious",cold:"freezing"};

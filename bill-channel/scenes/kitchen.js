@@ -50,4 +50,4 @@ out.kitchen=wall()+window_(200,150,400,320)+shelf()+bill(960,520,1.25,{face:'con
  o+=P('M1510 240L1690 200V516L1510 480z','#a06a3b',6)+P('M1534 262L1664 234V480L1534 454z','#c9d3da',4)+P('M1510 520L1690 500V960L1510 900z','#a06a3b',6)+P('M1534 544L1664 528V924L1534 878z','#c9d3da',4)+rect(1672,350,14,40,'#e0b84a',4)+rect(1672,700,14,40,'#e0b84a',4);
  for(const [x,y] of [[1000,560],[1500,600],[1040,250]])o+=L(`M${x-60} ${y+20}q20-20 40 0t40 0`,6,'#8fc8e6',.9);
  o+=bill(720,530,1.2,{face:'happy',pose:'present'});out.fridge=o+glow('k5',1260,500,600,'#bfe6ff',.3)+vig(.28)}
-module.exports=out;
+module.exports={...out,helpers:{milk,cheese,meat,eggs,wall,window_,table,shelf}};
