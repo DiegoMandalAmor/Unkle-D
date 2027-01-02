@@ -190,7 +190,11 @@ R=[ # references to make first
 ]
 import importlib.util
 _sp=importlib.util.spec_from_file_location('base',os.path.join(H,'..','shots_cold_open.py'));_b=importlib.util.module_from_spec(_sp);_sp.loader.exec_module(_b)
-STYLE=_b.STYLE
+# Tested wording: the older STYLE text gave painted, realistic backgrounds in Canva; this one matched the reference.
+STYLE=('Draw a new frame for the SAME animated cartoon as the attached STYLE image, by the same artist, in the same ink-and-flat-colour technique, background included. '
+'Every object, including trees, bushes, fences, grass clumps, clouds and wall boards, has a clean, smooth, continuous dark ink outline. Inside the outlines use flat cartoon colour with only one simple shadow tone. '
+'Wood grain is a few thin clean drawn lines, not texture. Muted, warm, slightly greyed colours. NOT painterly, NOT realistic, no photo texture, no brush strokes, no scratchy weathered surfaces, no soft blur, no light gradients. '
+'Copy only the drawing technique of the STYLE image, not its objects or layout. 16:9 landscape. Nothing that did not exist in the period shown. No text, letters, numbers, logos, watermark or border.')
 eyes='a simple round face, small solid black dot eyes'
 WHO={'DUD':_b.CH['DUD'],
 'THE GRANDMOTHER':f'THE GRANDMOTHER is a small old farm woman with {eyes}, grey hair in a bun, round glasses, a long dark-blue dress and a white apron, fully drawn clothed body.',
