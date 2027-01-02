@@ -19,7 +19,7 @@ const card=x=>{const L=x.lines.map(l=>`<div>${esc(l)}</div>`).join(''),h=x.head?
 const bg={1:'#d9b98a',2:'#b98f6a',3:'#5b6c98',4:'#FDF6EC',5:'#a98a70',6:'#cfd3df'};
 const dud=n=>fs.readFileSync(path.join(H,'../character',`${n}.svg`),'utf8').replace(/<rect width="1920"[^>]*>/g,'').replace('<svg ','<svg viewBox="420 0 1080 1080" class="d" style="height:760px" ');
 const D=dud('dud_reference');
-const ph=x=>`<div class="ph" style="background:${bg[x.sty]}">${x.refs.includes('DUD')?D:''}<div class="n">${x.id}</div><div class="t">${esc(x.scene)}</div></div>`;
+const ph=x=>`<div class="ph" style="background:${bg[x.sty]}">${x.refs.includes('DUD')?D:''}<div class="n">${x.id}</div><div class="t">${esc(x.scene||x.was||'Reuses '+x.same)}</div></div>`;
 (async()=>{fs.mkdirSync(out,{recursive:true});const b=await chromium.launch();let i=0;
 await Promise.all([0,1,2].map(async()=>{const p=await b.newPage({viewport:{width:1920,height:1080}});await p.setContent(`<style>${css}</style><main></main>`);await p.evaluate(()=>document.fonts.load('20px Hand').then(()=>Promise.all(['Type','BB','BM'].map(f=>document.fonts.load('20px '+f)))));
  while(i<plan.length){const x=plan[i++];await p.evaluate(h=>document.querySelector('main').innerHTML=h,x.kind=='label'?`<div class="lab"><div>${esc(x.title)}</div><small>${esc(x.sub)}</small></div>`:x.kind=='card'?card(x):ph(x));

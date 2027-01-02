@@ -188,6 +188,18 @@ R=[ # references to make first
 ('R7','The Ice King, Frederick Tudor',2,'TUDOR, full body, standing, on a plain warm cream background (#FEF7EE).'),
 ('R8','The ice man',2,'THE ICEMAN, full body, standing, holding iron ice tongs, on a plain warm cream background (#FEF7EE).'),
 ]
+# Shots that reuse another picture instead of a new one: shot -> (source image, centre x, centre y, zoom). x and y are 0-1.
+# Zoom 1 shows the whole picture. Adjust the crop once the source picture exists.
+REUSE={'005':('006',.5,.5,1),'012':('ref_R1',.16,.42,2.4),'014':('013',.50,.30,2.2),'027':('026',.5,.6,1.5),'032':('031',.5,.55,1.7),
+'034':('ref_R2',.5,.5,1),'042':('040',.5,.5,1.6),'043':('039',.5,.5,1.5),'049':('048',.5,.75,1.8),'052':('048',.75,.5,1.7),'053':('047',.5,.5,1.3),
+'059':('058',.5,.5,1.5),'063':('060',.5,.35,1.7),'065':('061',.5,.5,1.4),'067':('057',.5,.5,1.4),'069':('010',.49,.79,1.9),'073':('070',.5,.4,1.7),
+'074':('080',.5,.5,1.3),'082':('081',.5,.65,1.7),'085':('077',.5,.3,1.9),'088':('089',.5,.5,1.5),'093':('010',.5,.5,1.25),
+'098':('096',.5,.5,2),'099':('096',.5,.5,1),'101':('ref_R5',.5,.5,1),'103':('095',.5,.4,1.6),'108':('107',.5,.45,1.6),'114':('110',.5,.35,1.6),
+'117':('ref_R6',.5,.5,1),'118':('ref_R6',.5,.5,1.6),'122':('121',.5,.5,1.25),'123':('120',.5,.35,1.6),'124':('090',.5,.5,1.3),
+'127':('128',.5,.35,1.8),'129':('128',.5,.5,1.2),'133':('134',.5,.35,1.5),'142':('140',.5,.5,1),'144':('143',.5,.35,1.8),
+'146':('056',.5,.5,1.3),'147':('140',.5,.5,1.3),'151':('078',.5,.4,1.8),'152':('143',.5,.5,1.15)}
+# Pictures that stand in for a separate reference image
+SWAP={'R4':'071','R7':'110','R8':'125'};R=[r for r in R if r[0] not in SWAP]
 import importlib.util
 _sp=importlib.util.spec_from_file_location('base',os.path.join(H,'..','shots_cold_open.py'));_b=importlib.util.module_from_spec(_sp);_sp.loader.exec_module(_b)
 # Tested wording: the older STYLE text gave painted, realistic backgrounds in Canva; this one matched the reference.
@@ -196,7 +208,7 @@ STYLE=('Draw a new frame for the SAME animated cartoon as the attached STYLE ima
 'Wood grain is a few thin clean drawn lines, not texture. Muted, warm, slightly greyed colours. NOT painterly, NOT realistic, no photo texture, no brush strokes, no scratchy weathered surfaces, no soft blur, no light gradients. '
 'Copy only the drawing technique of the STYLE image, not its objects or layout. 16:9 landscape. Nothing that did not exist in the period shown. No text, letters, numbers, logos, watermark or border.')
 eyes='a simple round face, small solid black dot eyes'
-WHO={'DUD':_b.CH['DUD'],
+WHO={'DUD':'DUD is exactly the stick figure in the attached DUD image: large round off-white head at a slight 3/4 angle, small black oval eyes with flat tired lids, thin straight eyebrows, short thin line mouth, no nose, no ears, jagged dark-brown hair, mustard-brown ribbed beanie with a grey-teal pompom and one burnt matchstick in the cuff, short grey-teal scarf. Body, arms and legs are single thin black lines. Exactly two arms and two legs. Hands are solid black circles, feet are small black ovals. No torso, no clothes.',
 'THE GRANDMOTHER':f'THE GRANDMOTHER is a small old farm woman with {eyes}, grey hair in a bun, round glasses, a long dark-blue dress and a white apron, fully drawn clothed body.',
 'THE ICE CREW':f'THE ICE CREW are 1850s workers with {eyes}, fully drawn bodies, thick dark wool coats, flat caps, mittens and heavy boots.',
 'TUDOR':f'TUDOR is a slim gentleman of the early 1800s with {eyes}, wavy brown hair, side whiskers, a dark-green tailcoat, a high white collar and cravat, fully drawn clothed body, proud expression.',
@@ -217,6 +229,15 @@ def timeline():
     end=round((W[-1]['e']+TAIL)*FPS);f=[0]+[max(0,round((W[i]['s']-LEAD)*FPS)) for i in ix[1:]]+[end]
     for n,x in enumerate(S):
         x.update(id=f'{n+1:03d}',f0=f[n],f1=f[n+1],t=f[n]/FPS,d=(f[n+1]-f[n])/FPS,text=''.join(w['w'] for w in W[ix[n]:(ix[n+1] if n+1<len(S) else None)]).strip())
+    for x in S:
+        x['refs']=[SWAP.get(r,r) for r in x['refs'] if SWAP.get(r,r)!=x['id']]
+        if x['id'] in REUSE: x.update(was=x['scene'],scene=None,same=REUSE[x['id']][0],crop=REUSE[x['id']][1:])
+    by={x['id']:x for x in S}
+    for x in S: # a reuse of a reuse points at the original picture
+        while x.get('same') in by and by[x['same']].get('same'): y=by[x['same']];x.update(same=y['same'],crop=x.get('crop') or y.get('crop') or (.5,.5,1))
+    for x in S: # a reused picture must be one that gets made
+        if x.get('same') and not x['same'].startswith('ref_'): assert by[x['same']]['scene'],(x['id'],x['same'])
+        for r in x['refs'] if x['scene'] else []: assert not r.isdigit() or by[r]['scene'],(x['id'],r)
     assert ix[0]==0
     return S
 if __name__=='__main__':
@@ -226,6 +247,6 @@ if __name__=='__main__':
     print('mean %.2f median %.2f min %.2f max %.2f total %.1f'%(d.mean(),np.median(d),d.min(),d.max(),T[-1]['f1']/FPS))
     print('long',[(x['id'],round(x['d'],1),x['text'][:70]) for x in T if x['d']>5.8]);print('short',[(x['id'],round(x['d'],2),x['text']) for x in T if x['d']<.8])
     for x in T:
-        if x.get('same'): print(x['id'],x['text'],'->',x['same'],by[x['same']]['scene'][:60])
+        if x.get('same'): print(x['id'],x['text'],'->',x['same'])
         for r in x['refs']:
-            if r.isdigit(): assert r<x['id']; print(x['id'],'uses',r,by[r]['scene'][:70])
+            if r.isdigit() and x['scene']: print(x['id'],'uses',r,by[r]['scene'][:70])

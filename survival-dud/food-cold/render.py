@@ -7,16 +7,19 @@ os.makedirs(B,exist_ok=True);os.makedirs(O,exist_ok=True)
 T=timeline();run=lambda c,**k:sp.run(c,check=True,**k)
 def img(i):
     g=[f for f in glob.glob(f'{H}/images/{i}.*') if f.lower().endswith(('.png','.jpg','.jpeg','.webp'))];return g[0] if g else None
-miss=[x['id'] for x in T if x['scene'] and not img(x['id'])]
+src=lambda x:x.get('same') or x['id']
+miss=sorted({src(x) for x in T if not x.get('card') and not img(src(x))})
 if miss and not draft: sys.exit('Missing images: '+' '.join(miss))
 plan=[]
 for x in T:
     if x.get('card'): plan.append({**x,'kind':'card','file':x['id']+'.png'})
-    elif x['scene'] and not img(x['id']): plan.append({**x,'kind':'ph','file':x['id']+'.png'})
+    elif not img(src(x)): plan.append({**x,'kind':'ph','file':x['id']+'.png'})
     if x.get('label'): plan.append(dict(kind='label',title=x['label'][0],sub=x['label'][1],file='L'+x['id']+'.png'))
 json.dump(plan,open(B+'/plan.json','w'));run(['node',H+'/cards.js',B+'/plan.json',B],env={**os.environ,'NODE_PATH':sp.getoutput('npm root -g')})
 def fit(x):
-    if img(x['id']): run(['ffmpeg','-v','error','-y','-i',img(x['id']),'-vf','scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080','-frames:v','1',f"{B}/{x['id']}.png"])
+    if x.get('card') or not img(src(x)): return
+    cx,cy,z=x.get('crop',(.5,.5,1));w,h=1920/z,1080/z;X=min(max(cx*1920-w/2,0),1920-w);Y=min(max(cy*1080-h/2,0),1080-h)
+    run(['ffmpeg','-v','error','-y','-i',img(src(x)),'-vf',f'scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,crop={w:.0f}:{h:.0f}:{X:.0f}:{Y:.0f},scale=1920:1080:flags=lanczos','-frames:v','1',f"{B}/{x['id']}.png"])
 if '--audio' not in sys.argv:
     with ThreadPoolExecutor(4) as e: list(e.map(fit,T))
 # --audio only redoes the sound. audio: voice to -14.7 LUFS (measured in stereo), steady low wind at -44 dBFS with the reference's octave levels
@@ -30,7 +33,7 @@ sf.write(B+'/mix.wav',np.repeat((v+w)[:,None],2,1),sr)
 # picture: constant frames per still, rendered in 4 parallel parts cut on shot boundaries
 def part(k):
     X=T[k*len(T)//4:(k+1)*len(T)//4];z=X[0]['f0'];inp=[];fc=[]
-    for x in X: inp+=['-i',f"{B}/{x.get('same') or x['id']}.png"]
+    for x in X: inp+=['-i',f"{B}/{x['id']}.png"]
     fc=''.join(f"[{i}:v]scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setsar=1,loop={x['f1']-x['f0']-1}:1:0,settb=1/30,setpts=N[a{i}];" for i,x in enumerate(X))+''.join(f'[a{i}]' for i in range(len(X)))+f'concat=n={len(X)}:v=1:a=0[c0]';cur='c0';n=len(X);m=0
     for x in X:
         if x.get('label'):
